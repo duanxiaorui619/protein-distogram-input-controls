@@ -1,0 +1,16 @@
+{
+  "role": "pairtrack_constant",
+  "seed": 20261023,
+  "input_mode": "constant",
+  "arch": "pairtrack",
+  "bins": 90,
+  "d": 64,
+  "n_layers": 2,
+  "pairtrack": true,
+  "aux_contact": true,
+  "use_tokens": true,
+  "use_comp": false,
+  "vocab": 21,
+  "checkpoint": "pairtrack_constant_seed20261023.pt",
+  "archive_checkpoint": "checkpoints/pairtrack_constant_seed20261023.pt"
+}

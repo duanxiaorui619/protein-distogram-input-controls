@@ -1,0 +1,5 @@
+python==3.11.13
+numpy==2.3.2
+matplotlib==3.10.6
+torch==2.5.0+cu124 (CPU; model checks only)
+Renderer (NOT bundled): LibreOffice Kit >= 24.x for RUN_DOCUMENTS.ps1

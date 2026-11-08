@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Large or transient artifacts (keep the repository small)
+*.zip
+*.npz
+*.log
+*.pt.tmp
+.dsh-office-*/
+**/predictions/
+**/data_bundle/

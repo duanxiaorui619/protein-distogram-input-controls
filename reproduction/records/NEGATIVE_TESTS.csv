@@ -1,0 +1,7 @@
+test,exit,expected_nonzero,pass_
+bad_argument,2,True,True
+missing_required_input,2,True,True
+corrupt_reference_cache,2,True,True
+missing_weight,1,True,True
+moved_root,1,True,True
+bad_output_cache_manifest,2,True,True

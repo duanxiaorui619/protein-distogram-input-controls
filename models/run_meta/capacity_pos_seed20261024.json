@@ -1,0 +1,12 @@
+{
+  "input_mode": "pos",
+  "seed": 20261024,
+  "budget": 20,
+  "params": 203597,
+  "device": "cuda",
+  "created": "2026-11-01T23:49:20.482046+08:00",
+  "architecture": "same pair-track skeleton as pairtrack_train1024_e20; token embedding reused as composition dictionary (comp) or unused (pos)",
+  "protocol_sha256": "d453b03f318711b485804811ea1df485c20bd6b690481caf3b8274a140a02c10",
+  "torch": "2.5.0+cu124",
+  "cuda": true
+}

@@ -1,0 +1,16 @@
+{
+  "role": "capacity_pos",
+  "seed": 20261023,
+  "input_mode": "pos",
+  "arch": "pos",
+  "bins": 90,
+  "d": 64,
+  "n_layers": 2,
+  "pairtrack": false,
+  "aux_contact": false,
+  "use_tokens": false,
+  "use_comp": false,
+  "vocab": 21,
+  "checkpoint": "capacity_pos_seed20261023.pt",
+  "archive_checkpoint": "checkpoints/capacity_pos_seed20261023.pt"
+}

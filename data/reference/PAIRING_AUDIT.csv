@@ -1,0 +1,4 @@
+﻿family,n_expected,n_actual,seeds_expected,seeds_actual,n_pair_differences,missing,duplicate_or_conflicting_keys,status
+P1_FHS_fullAA_constant,512,512,3,3,1536,0,0,COMPLETE_SCALAR_PAIRING
+P2_FHS_whole_shuffle,512,512,3,3,1536,0,0,COMPLETE_SCALAR_PAIRING
+P3_recentPDB300_fullAA_constant,300,300,3,3,900,0,0,COMPLETE_SCALAR_PAIRING

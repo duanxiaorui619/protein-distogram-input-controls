@@ -1,0 +1,239 @@
+{
+  "created": "2026-11-06T20:23:26.123371+08:00",
+  "binary": {
+    "path": "D:\\protein_recovery_work\\protein_distance_study\\A1P_20261106_AUTONOMOUS_PROGRAM_run_out\\tools\\mmseqs-v18\\mmseqs\\bin\\mmseqs.exe",
+    "bytes": 27416134,
+    "sha256": "ad319fc9fc67500ca2da9b9247d9611d2113e66cb800c15b603949f5652e2a0b",
+    "version": "8cc5ce367b5638c4306c2d7cfc652dd099a4643f"
+  },
+  "params": [
+    "--min-seq-id",
+    "0.3",
+    "-c",
+    "0.0",
+    "--cov-mode",
+    "0",
+    "--alignment-mode",
+    "3",
+    "-s",
+    "7.5",
+    "-e",
+    "100",
+    "--max-seqs",
+    "10000",
+    "--threads",
+    "4"
+  ],
+  "n_candidates": 587,
+  "n_guard": 67879,
+  "n_cg_rows": 112111,
+  "n_gc_rows": 370465,
+  "n_cc_rows": 5177,
+  "truncation": {
+    "cg": {
+      "tag": "cg",
+      "tsv": "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\cg.tsv",
+      "tsv_sha": "42c37111bb05c62343c698dfacb686b790a94ff312aec8264c6f6cbe68382554",
+      "n_rows": 112111,
+      "max_hits_per_query": 2388,
+      "truncated_initial": false,
+      "retried_50000": false
+    },
+    "gc": {
+      "tag": "gc",
+      "tsv": "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\gc.tsv",
+      "tsv_sha": "85aa134c5eeee537ddb14de22e7bf7603d9ec61eb84461e50eda33ad8e6df298",
+      "n_rows": 370465,
+      "max_hits_per_query": 60,
+      "truncated_initial": false,
+      "retried_50000": false
+    },
+    "cc": {
+      "tag": "cc",
+      "tsv": "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\cc.tsv",
+      "tsv_sha": "1d4cb0c4d14188638622f63a9de973adf4e1123c5617cd2a52fdc9fbb50f9eac",
+      "n_rows": 5177,
+      "max_hits_per_query": 43,
+      "truncated_initial": false,
+      "retried_50000": false
+    }
+  },
+  "n_excluded": 523,
+  "n_remaining": 64,
+  "n_main": 472,
+  "n_conservative": 523,
+  "n_overlap_main_cons": 472,
+  "n_clusters": 55,
+  "n_top32": 32,
+  "edge_sources": {
+    "sequence": 20,
+    "same_pdb": 0,
+    "shared_uniprot": 6
+  },
+  "gate_min": 32,
+  "gate_pass": true,
+  "logs": [
+    {
+      "cmd": [
+        "D:\\protein_recovery_work\\protein_distance_study\\A1P_20261106_AUTONOMOUS_PROGRAM_run_out\\tools\\mmseqs-v18\\mmseqs\\bin\\mmseqs.exe",
+        "createdb",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\data\\a1p\\s3_source\\CANDIDATE_ENTITIES_MERGED.fasta",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\candDB"
+      ],
+      "exit": 0,
+      "seconds": 0.54,
+      "stdout": "/cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/candDB exists and will be overwritten\ncreatedb D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\data\\a1p\\s3_source\\CANDIDATE_ENTITIES_MERGED.fasta D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\candDB \n\nMMseqs Version:                    \t8cc5ce367b5638c4306c2d7cfc652dd099a4643f\nDatabase type                      \t0\nShuffle input database             \ttrue\nCreatedb mode                      \t0\nWrite lookup file                  \t1\nOffset of numeric ids              \t0\nThreads                            \t32\nCompressed                         \t0\nMask residues                      \t0\nMask residues probability          \t0.9\nMask lower case residues           \t0\nMask lower letter repeating N times\t0\nUse GPU                            \t0\nVerbosity                          \t3\n\nConverting sequences\n[\nTime for merging to candDB_h: 0h 0m 0s 103ms\nTime for merging to candDB: 0h 0m 0s 98ms\nDatabase type: Aminoacid\nTime for processing: 0h 0m 0s 504ms\n",
+      "stderr": ""
+    },
+    {
+      "cmd": [
+        "D:\\protein_recovery_work\\protein_distance_study\\A1P_20261106_AUTONOMOUS_PROGRAM_run_out\\tools\\mmseqs-v18\\mmseqs\\bin\\mmseqs.exe",
+        "createdb",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\data\\a1p\\s3_source\\GUARD.fasta",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\guardDB"
+      ],
+      "exit": 0,
+      "seconds": 0.97,
+      "stdout": "/cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/guardDB exists and will be overwritten\ncreatedb D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\data\\a1p\\s3_source\\GUARD.fasta D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\guardDB \n\nMMseqs Version:                    \t8cc5ce367b5638c4306c2d7cfc652dd099a4643f\nDatabase type                      \t0\nShuffle input database             \ttrue\nCreatedb mode                      \t0\nWrite lookup file                  \t1\nOffset of numeric ids              \t0\nThreads                            \t32\nCompressed                         \t0\nMask residues                      \t0\nMask residues probability          \t0.9\nMask lower case residues           \t0\nMask lower letter repeating N times\t0\nUse GPU                            \t0\nVerbosity                          \t3\n\nConverting sequences\n[======\nTime for merging to guardDB_h: 0h 0m 0s 160ms\nTime for merging to guardDB: 0h 0m 0s 156ms\nDatabase type: Aminoacid\nTime for processing: 0h 0m 0s 932ms\n",
+      "stderr": ""
+    },
+    {
+      "cmd": [
+        "D:\\protein_recovery_work\\protein_distance_study\\A1P_20261106_AUTONOMOUS_PROGRAM_run_out\\tools\\mmseqs-v18\\mmseqs\\bin\\mmseqs.exe",
+        "search",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\candDB",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\guardDB",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\cg",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\tmp_cg",
+        "--min-seq-id",
+        "0.3",
+        "-c",
+        "0.0",
+        "--cov-mode",
+        "0",
+        "--alignment-mode",
+        "3",
+        "-s",
+        "7.5",
+        "-e",
+        "100",
+        "--max-seqs",
+        "10000",
+        "--threads",
+        "4"
+      ],
+      "exit": 0,
+      "seconds": 7.16,
+      "stdout": "tart with latest tmp          \tfalse\nRemove temporary files                 \tfalse\nTranslation mode                       \t0\n\nprefilter /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/candDB /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/guardDB /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/tmp_cg/2370129314554941979/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 10000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 4 --compressed 0 -v 3 -s 7.5 \n\nQuery database size: 587 type: Aminoacid\nEstimated memory consumption: 1G\nTarget database size: 67879 type: Aminoacid\nIndex table k-mer threshold: 96 at k-mer size 6 \nIndex table: counting k-mers\n[=================================================================] 67.88K 0s 436ms\nIndex table: Masked residues: 199361\nIndex table: fill\n[=================================================================] 67.88K 0s 573ms\nIndex statistics\nEntries:          16380794\nDB size:          582 MB\nAvg k-mer size:   0.255950\nTop 10 k-mers\n    SSLPSH\t1797\n    SGVRHM\t1743\n    VKYPVT\t801\n    LGLKFP\t795\n    VHFAQS\t774\n    SGLSHT\t774\n    FPPTWN\t765\n    WNGLGV\t760\n    CLKYEP\t759\n    LYLSTV\t754\nTime for index table init: 0h 0m 1s 351ms\nProcess prefiltering step 1 of 1\n\nk-mer similarity threshold: 96\nStarting prefiltering scores calculation (step 1 of 1)\nQuery db start 1 to 587\nTarget db start 1 to 67879\n[=================================================================] 587 1s 502ms\n\n1698.477240 k-mers per position\n75666 DB matches per sequence\n0 overflows\n1365 sequences passed prefiltering per query sequence\n1265 median result list length\n0 sequences with 0 size result lists\nTime for merging to pref_0: 0h 0m 0s 49ms\nTime for processing: 0h 0m 3s 602ms\nalign /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/candDB /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/guardDB /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/tmp_cg/2370129314554941979/pref_0 /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/cg --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 100 --min-seq-id 0.3 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 4 --compressed 0 -v 3 \n\nCompute score, coverage and sequence identity\nQuery database size: 587 type: Aminoacid\nTarget database size: 67879 type: Aminoacid\nCalculation of alignments\n[=================================================================] 587 3s 258ms\nTime for merging to cg: 0h 0m 0s 39ms\n801827 alignments calculated\n112111 sequence pairs passed the thresholds (0.139819 of overall calculated)\n190.989777 hits per query sequence\nTime for processing: 0h 0m 3s 391ms\n",
+      "stderr": ""
+    },
+    {
+      "cmd": [
+        "D:\\protein_recovery_work\\protein_distance_study\\A1P_20261106_AUTONOMOUS_PROGRAM_run_out\\tools\\mmseqs-v18\\mmseqs\\bin\\mmseqs.exe",
+        "convertalis",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\candDB",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\guardDB",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\cg",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\cg.tsv",
+        "--format-output",
+        "query,target,fident,alnlen,qcov,tcov,qstart,qend,tstart,tend,evalue,bits"
+      ],
+      "exit": 0,
+      "seconds": 2.12,
+      "stdout": "convertalis D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\candDB D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\guardDB D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\cg D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\cg.tsv --format-output query,target,fident,alnlen,qcov,tcov,qstart,qend,tstart,tend,evalue,bits \n\nMMseqs Version:        \t8cc5ce367b5638c4306c2d7cfc652dd099a4643f\nSubstitution matrix    \taa:blosum62.out,nucl:nucleotide.out\nAlignment format       \t0\nFormat alignment output\tquery,target,fident,alnlen,qcov,tcov,qstart,qend,tstart,tend,evalue,bits\nTranslation table      \t1\nGap open cost          \taa:11,nucl:5\nGap extension cost     \taa:1,nucl:2\nDatabase output        \tfalse\nPreload mode           \t0\nSearch type            \t0\nThreads                \t32\nCompressed             \t0\nVerbosity              \t3\n\n[=================================================================] 587 1s 757ms\nTime for merging to cg.tsv: 0h 0m 0s 150ms\nTime for processing: 0h 0m 2s 84ms\n",
+      "stderr": ""
+    },
+    {
+      "cmd": [
+        "D:\\protein_recovery_work\\protein_distance_study\\A1P_20261106_AUTONOMOUS_PROGRAM_run_out\\tools\\mmseqs-v18\\mmseqs\\bin\\mmseqs.exe",
+        "search",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\guardDB",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\candDB",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\gc",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\tmp_gc",
+        "--min-seq-id",
+        "0.3",
+        "-c",
+        "0.0",
+        "--cov-mode",
+        "0",
+        "--alignment-mode",
+        "3",
+        "-s",
+        "7.5",
+        "-e",
+        "100",
+        "--max-seqs",
+        "10000",
+        "--threads",
+        "4"
+      ],
+      "exit": 0,
+      "seconds": 263.14,
+      "stdout": "         \t\nForce restart with latest tmp          \tfalse\nRemove temporary files                 \tfalse\nTranslation mode                       \t0\n\nprefilter /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/guardDB /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/candDB /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/tmp_gc/1145067081939129499/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 10000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 4 --compressed 0 -v 3 -s 7.5 \n\nQuery database size: 67879 type: Aminoacid\nEstimated memory consumption: 978M\nTarget database size: 587 type: Aminoacid\nIndex table k-mer threshold: 96 at k-mer size 6 \nIndex table: counting k-mers\n[=================================================================] 587 0s 3ms\nIndex table: Masked residues: 1770\nIndex table: fill\n[=================================================================] 587 0s 3ms\nIndex statistics\nEntries:          89366\nDB size:          488 MB\nAvg k-mer size:   0.001396\nTop 10 k-mers\n    ETATGV\t23\n    MVVNDL\t22\n    SGVRHM\t22\n    AKRGDA\t21\n    TGGLFA\t21\n    TEKVGA\t21\n    DTGESA\t21\n    YGPISA\t21\n    AINKED\t21\n    DSRQID\t21\nTime for index table init: 0h 0m 0s 293ms\nProcess prefiltering step 1 of 1\n\nk-mer similarity threshold: 96\nStarting prefiltering scores calculation (step 1 of 1)\nQuery db start 1 to 67879\nTarget db start 1 to 587\n[=================================================================] 67.88K 4m 17s 291ms\n\n1662.195152 k-mers per position\n654 DB matches per sequence\n0 overflows\n12 sequences passed prefiltering per query sequence\n9 median result list length\n5856 sequences with 0 size result lists\nTime for merging to pref_0: 0h 0m 0s 56ms\nTime for processing: 0h 4m 18s 333ms\nalign /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/guardDB /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/candDB /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/tmp_gc/1145067081939129499/pref_0 /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/gc --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 100 --min-seq-id 0.3 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 4 --compressed 0 -v 3 \n\nCompute score, coverage and sequence identity\nQuery database size: 67879 type: Aminoacid\nTarget database size: 587 type: Aminoacid\nCalculation of alignments\n[=================================================================] 67.88K 4s 517ms\nTime for merging to gc: 0h 0m 0s 52ms\n822776 alignments calculated\n370465 sequence pairs passed the thresholds (0.450262 of overall calculated)\n5.457726 hits per query sequence\nTime for processing: 0h 0m 4s 636ms\n",
+      "stderr": ""
+    },
+    {
+      "cmd": [
+        "D:\\protein_recovery_work\\protein_distance_study\\A1P_20261106_AUTONOMOUS_PROGRAM_run_out\\tools\\mmseqs-v18\\mmseqs\\bin\\mmseqs.exe",
+        "convertalis",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\guardDB",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\candDB",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\gc",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\gc.tsv",
+        "--format-output",
+        "query,target,fident,alnlen,qcov,tcov,qstart,qend,tstart,tend,evalue,bits"
+      ],
+      "exit": 0,
+      "seconds": 6.94,
+      "stdout": "convertalis D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\guardDB D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\candDB D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\gc D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\gc.tsv --format-output query,target,fident,alnlen,qcov,tcov,qstart,qend,tstart,tend,evalue,bits \n\nMMseqs Version:        \t8cc5ce367b5638c4306c2d7cfc652dd099a4643f\nSubstitution matrix    \taa:blosum62.out,nucl:nucleotide.out\nAlignment format       \t0\nFormat alignment output\tquery,target,fident,alnlen,qcov,tcov,qstart,qend,tstart,tend,evalue,bits\nTranslation table      \t1\nGap open cost          \taa:11,nucl:5\nGap extension cost     \taa:1,nucl:2\nDatabase output        \tfalse\nPreload mode           \t0\nSearch type            \t0\nThreads                \t32\nCompressed             \t0\nVerbosity              \t3\n\n[=================================================================] 67.88K 6s 331ms\nTime for merging to gc.tsv: 0h 0m 0s 339ms\nTime for processing: 0h 0m 6s 903ms\n",
+      "stderr": ""
+    },
+    {
+      "cmd": [
+        "D:\\protein_recovery_work\\protein_distance_study\\A1P_20261106_AUTONOMOUS_PROGRAM_run_out\\tools\\mmseqs-v18\\mmseqs\\bin\\mmseqs.exe",
+        "search",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\candDB",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\candDB",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\cc",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\tmp_cc",
+        "--min-seq-id",
+        "0.3",
+        "-c",
+        "0.0",
+        "--cov-mode",
+        "0",
+        "--alignment-mode",
+        "3",
+        "-s",
+        "7.5",
+        "-e",
+        "100",
+        "--max-seqs",
+        "10000",
+        "--threads",
+        "4"
+      ],
+      "exit": 0,
+      "seconds": 1.99,
+      "stdout": "runner                             \t\nForce restart with latest tmp          \tfalse\nRemove temporary files                 \tfalse\nTranslation mode                       \t0\n\nprefilter /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/candDB /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/candDB /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/tmp_cc/9587241727084519648/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 10000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 4 --compressed 0 -v 3 -s 7.5 \n\nQuery database size: 587 type: Aminoacid\nEstimated memory consumption: 978M\nTarget database size: 587 type: Aminoacid\nIndex table k-mer threshold: 96 at k-mer size 6 \nIndex table: counting k-mers\n[=================================================================] 587 0s 3ms\nIndex table: Masked residues: 1770\nIndex table: fill\n[=================================================================] 587 0s 3ms\nIndex statistics\nEntries:          89366\nDB size:          488 MB\nAvg k-mer size:   0.001396\nTop 10 k-mers\n    ETATGV\t23\n    MVVNDL\t22\n    SGVRHM\t22\n    AKRGDA\t21\n    TGGLFA\t21\n    TEKVGA\t21\n    DTGESA\t21\n    YGPISA\t21\n    AINKED\t21\n    DSRQID\t21\nTime for index table init: 0h 0m 0s 293ms\nProcess prefiltering step 1 of 1\n\nk-mer similarity threshold: 96\nStarting prefiltering scores calculation (step 1 of 1)\nQuery db start 1 to 587\nTarget db start 1 to 587\n[=================================================================] 587 0s 785ms\n\n1698.477240 k-mers per position\n858 DB matches per sequence\n0 overflows\n13 sequences passed prefiltering per query sequence\n11 median result list length\n0 sequences with 0 size result lists\nTime for merging to pref_0: 0h 0m 0s 28ms\nTime for processing: 0h 0m 1s 676ms\nalign /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/candDB /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/candDB /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/tmp_cc/9587241727084519648/pref_0 /cygdrive/d/protein_recovery_work/protein_distance_study/A1R_20261106_FIXED_BUDGET_RECOVERY_run_out/s3_recheck/cc --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 100 --min-seq-id 0.3 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 4 --compressed 0 -v 3 \n\nCompute score, coverage and sequence identity\nQuery database size: 587 type: Aminoacid\nTarget database size: 587 type: Aminoacid\nCalculation of alignments\n[=================================================================] 587 0s 54ms\nTime for merging to cc: 0h 0m 0s 21ms\n7856 alignments calculated\n5177 sequence pairs passed the thresholds (0.658987 of overall calculated)\n8.819421 hits per query sequence\nTime for processing: 0h 0m 0s 112ms\n",
+      "stderr": ""
+    },
+    {
+      "cmd": [
+        "D:\\protein_recovery_work\\protein_distance_study\\A1P_20261106_AUTONOMOUS_PROGRAM_run_out\\tools\\mmseqs-v18\\mmseqs\\bin\\mmseqs.exe",
+        "convertalis",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\candDB",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\candDB",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\cc",
+        "D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\cc.tsv",
+        "--format-output",
+        "query,target,fident,alnlen,qcov,tcov,qstart,qend,tstart,tend,evalue,bits"
+      ],
+      "exit": 0,
+      "seconds": 0.41,
+      "stdout": "convertalis D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\candDB D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\candDB D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\cc D:\\protein_recovery_work\\protein_distance_study\\A1R_20261106_FIXED_BUDGET_RECOVERY_run_out\\s3_recheck\\cc.tsv --format-output query,target,fident,alnlen,qcov,tcov,qstart,qend,tstart,tend,evalue,bits \n\nMMseqs Version:        \t8cc5ce367b5638c4306c2d7cfc652dd099a4643f\nSubstitution matrix    \taa:blosum62.out,nucl:nucleotide.out\nAlignment format       \t0\nFormat alignment output\tquery,target,fident,alnlen,qcov,tcov,qstart,qend,tstart,tend,evalue,bits\nTranslation table      \t1\nGap open cost          \taa:11,nucl:5\nGap extension cost     \taa:1,nucl:2\nDatabase output        \tfalse\nPreload mode           \t0\nSearch type            \t0\nThreads                \t32\nCompressed             \t0\nVerbosity              \t3\n\n====[=============================================================] 587 0s 93ms\nTime for merging to cc.tsv: 0h 0m 0s 120ms\nTime for processing: 0h 0m 0s 380ms\n",
+      "stderr": ""
+    }
+  ]
+}

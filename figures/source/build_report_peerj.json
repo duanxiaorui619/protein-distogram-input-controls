@@ -1,0 +1,141 @@
+{
+ "produced": "2026-11-08T15:53:42",
+ "source_data": {
+  "Figure1_data.csv": {
+   "columns_used": [
+    "family",
+    "mean_difference"
+   ],
+   "rows": 1324
+  },
+  "Figure2_data.csv": {
+   "columns_used": [
+    "family",
+    "seed",
+    "mean_difference"
+   ],
+   "rows": 9
+  },
+  "interval_endpoints": "main-text Table 2 (unchanged)"
+ },
+ "spec": {
+  "pdf_page_pt": [
+   612.0,
+   792.0
+  ],
+  "content_width_in": 6.5,
+  "min_margin_pt": 70.87,
+  "png_width_px": 3000,
+  "png_dpi": 461.538
+ },
+ "peerj_in_figure_rules": {
+  "figure_title_removed": true,
+  "bottom_legend_blocks_removed": true,
+  "fig2_inferred_row_note_removed": true,
+  "kept_panel_letters_and_family_names": true,
+  "kept_axis_titles": true,
+  "kept_inset_full_range_log10_count": true
+ },
+ "figures": [
+  {
+   "figure": "Figure 1",
+   "pdf": "D:\\protein_recovery_work\\submission_staging\\peerj_upload\\figures\\Figure 1.pdf",
+   "png": "D:\\protein_recovery_work\\submission_staging\\peerj_upload\\figures\\Figure 1.png",
+   "svg": "D:\\protein_recovery_work\\submission_staging\\github_repo\\protein-distogram-input-controls\\figures\\source\\Figure1.svg",
+   "page_pt": [
+    612.0,
+    792.0
+   ],
+   "content_placement_pt": [
+    72.0,
+    286.5,
+    540.0,
+    505.5
+   ],
+   "ink_bbox_pt": [
+    79.11,
+    290.76,
+    538.86,
+    498.19
+   ],
+   "margins_pt": {
+    "left": 79.11,
+    "right": 73.14,
+    "top": 290.76,
+    "bottom": 293.81
+   },
+   "margins_ok_ge_2_5cm": true,
+   "vector_drawings": 173,
+   "raster_images_in_pdf": 0,
+   "text_spans": 65,
+   "fonts_embedded": [
+    "Arial Bold",
+    "Arial Regular"
+   ],
+   "png_size_px": [
+    3000,
+    1404
+   ],
+   "png_width_ok_3000": true,
+   "png_dpi": 461.538,
+   "audit_text_overlaps": 0
+  },
+  {
+   "figure": "Figure 2",
+   "pdf": "D:\\protein_recovery_work\\submission_staging\\peerj_upload\\figures\\Figure 2.pdf",
+   "png": "D:\\protein_recovery_work\\submission_staging\\peerj_upload\\figures\\Figure 2.png",
+   "svg": "D:\\protein_recovery_work\\submission_staging\\github_repo\\protein-distogram-input-controls\\figures\\source\\Figure2.svg",
+   "page_pt": [
+    612.0,
+    792.0
+   ],
+   "content_placement_pt": [
+    72.0,
+    311.0,
+    540.0,
+    481.0
+   ],
+   "ink_bbox_pt": [
+    86.6,
+    329.0,
+    534.0,
+    472.69
+   ],
+   "margins_pt": {
+    "left": 86.6,
+    "right": 78.0,
+    "top": 329.0,
+    "bottom": 319.31
+   },
+   "margins_ok_ge_2_5cm": true,
+   "vector_drawings": 35,
+   "raster_images_in_pdf": 0,
+   "text_spans": 15,
+   "fonts_embedded": [
+    "Arial Bold",
+    "Arial Regular"
+   ],
+   "png_size_px": [
+    3000,
+    1090
+   ],
+   "png_width_ok_3000": true,
+   "png_dpi": 461.538,
+   "audit_text_overlaps": 0
+  }
+ ],
+ "layout_audit_figure1": {
+  "figure": "Figure 1",
+  "n_text": 60,
+  "overlaps": [],
+  "out_of_page": [],
+  "line_crossings": []
+ },
+ "layout_audit_figure2": {
+  "figure": "Figure 2",
+  "n_text": 12,
+  "overlaps": [],
+  "out_of_page": [],
+  "line_crossings": []
+ }
+}

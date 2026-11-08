@@ -1,0 +1,14 @@
+{
+  "created": "2026-11-06T19:47:59.816713+08:00",
+  "n_tasks": 2016,
+  "n_with_step_return": 2016,
+  "missing_pairing": 0,
+  "step_return_vs_true": {
+    "max_abs": 6.672786375734079,
+    "median_abs": 6.291912198187061e-06,
+    "n_gt_1e-9": 1547
+  },
+  "terminal_failures": 0,
+  "nonfinite": 0,
+  "note": "F_final_true recomputed at saved final X; step_return fields are the old optimizer returns"
+}

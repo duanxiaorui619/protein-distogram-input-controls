@@ -1,0 +1,10 @@
+{
+  "created": "2026-11-06T19:43:16.840268+08:00",
+  "n_calibration": 8,
+  "proteins_capacity_ok": 8,
+  "gate_min": 7,
+  "gate_denominator": 8,
+  "gate_pass": true,
+  "rows": 144,
+  "expected_rows": 144
+}

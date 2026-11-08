@@ -1,0 +1,16 @@
+{
+  "created": "2026-11-06T19:43:16.827266+08:00",
+  "n_candidates": 20,
+  "n_by_eta": {
+    "0.001": 6,
+    "0.002": 7,
+    "0.005": 11,
+    "0.01": 11
+  },
+  "eta_selected": null,
+  "proteins_with_candidate": 13,
+  "n_selected": 0,
+  "gate_min": 24,
+  "gate_denominator": 48,
+  "gate_pass": false
+}

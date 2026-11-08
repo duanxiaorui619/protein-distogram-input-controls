@@ -1,0 +1,8 @@
+{
+  "python_miniconda": "Python 3.11.13",
+  "python_gpu": "Python 3.11.13",
+  "torch": "2.5.0+cu124",
+  "numpy": "2.3.2",
+  "matplotlib": "3.10.6",
+  "note": "NOT SELF-CONTAINED: this package does not embed a Python runtime, wheels or LibreOffice. L1 replay ran in the clean room using the hosts pre-existing Python + NumPy/Matplotlib; L2 checks used the hosts pre-existing PyTorch; document regeneration requires LibreOffice Kit."
+}

@@ -1,0 +1,16 @@
+{
+  "role": "capacity_comp",
+  "seed": 20261025,
+  "input_mode": "comp",
+  "arch": "comp",
+  "bins": 90,
+  "d": 64,
+  "n_layers": 2,
+  "pairtrack": false,
+  "aux_contact": false,
+  "use_tokens": true,
+  "use_comp": false,
+  "vocab": 21,
+  "checkpoint": "capacity_comp_seed20261025.pt",
+  "archive_checkpoint": "checkpoints/capacity_comp_seed20261025.pt"
+}

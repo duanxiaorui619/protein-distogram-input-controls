@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and the archived release."
+title: "Code and saved scalar data for: How evaluation choices reshape input-control contrasts in protein distograms"
+type: software
+authors:
+  - family-names: Duan
+    given-names: Rui
+    orcid: "https://orcid.org/0009-0002-4968-3546"
+    affiliation: "College of Chemistry, Beijing Normal University, Beijing, China"
+repository-code: "https://github.com/REPLACE-WITH-ACCOUNT/protein-distogram-input-controls"
+version: "1.0.0"
+date-released: "2026-11-08"
+license: MIT
+keywords:
+  - protein distance prediction
+  - distogram
+  - input controls
+  - evaluation sensitivity
+  - reproducibility

@@ -1,0 +1,29 @@
+{
+  "created": "2026-11-06T19:38:27.296765+08:00",
+  "n_proteins": 48,
+  "n_outputs": 864,
+  "n_outputs_changed": 90,
+  "dependency_review_required": [
+    "PDB__1QGP__chA__b99308d69a9d",
+    "PDB__2G8H__chA__b666e9ab16a0",
+    "PDB__2H9U__chA__626fff45c8b0",
+    "PDB__2O4X__chB__194ee99c28c2",
+    "PDB__5LBH__chA__a6c80c2b5def"
+  ],
+  "n_dependency_proteins": 5,
+  "nodes_not_identity": [
+    "PDB__1QGP__chA__b99308d69a9d",
+    "PDB__2G8H__chA__b666e9ab16a0",
+    "PDB__2H9U__chA__626fff45c8b0",
+    "PDB__2O4X__chB__194ee99c28c2",
+    "PDB__5LBH__chA__a6c80c2b5def"
+  ],
+  "ij_not_equal": [
+    "PDB__1QGP__chA__b99308d69a9d",
+    "PDB__2G8H__chA__b666e9ab16a0",
+    "PDB__2H9U__chA__626fff45c8b0",
+    "PDB__2O4X__chB__194ee99c28c2",
+    "PDB__5LBH__chA__a6c80c2b5def"
+  ],
+  "builds_used": 90
+}

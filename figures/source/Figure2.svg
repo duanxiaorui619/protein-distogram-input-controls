@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="468.000pt" height="170.000pt" viewBox="0 0 468.000 170.000">
+<rect x="0" y="0" width="468.000" height="170.000" fill="#FFFFFF"/>
+<line x1="192.000" y1="18.000" x2="192.000" y2="136.000" stroke="#F1F1F1" stroke-width="0.500" stroke-linecap="butt"/>
+<line x1="264.000" y1="18.000" x2="264.000" y2="136.000" stroke="#F1F1F1" stroke-width="0.500" stroke-linecap="butt"/>
+<line x1="336.000" y1="18.000" x2="336.000" y2="136.000" stroke="#F1F1F1" stroke-width="0.500" stroke-linecap="butt"/>
+<line x1="408.000" y1="18.000" x2="408.000" y2="136.000" stroke="#F1F1F1" stroke-width="0.500" stroke-linecap="butt"/>
+<rect x="179.400" y="29.400" width="99.720" height="9.200" fill="#DDDDDD"/>
+<line x1="179.400" y1="29.000" x2="179.400" y2="39.000" stroke="#666666" stroke-width="0.550" stroke-linecap="butt"/>
+<line x1="279.120" y1="29.000" x2="279.120" y2="39.000" stroke="#666666" stroke-width="0.550" stroke-linecap="butt"/>
+<line x1="228.446" y1="23.000" x2="228.446" y2="45.000" stroke="#1A1A1A" stroke-width="1.150" stroke-linecap="butt"/>
+<circle cx="195.487" cy="34.000" r="3.100" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.700"/>
+<rect x="256.904" y="30.900" width="6.200" height="6.200" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.700"/>
+<polygon points="229.847,30.435 233.319,36.635 226.375,36.635" fill="#0072B2" stroke="#FFFFFF" stroke-width="0.700" stroke-linejoin="round"/>
+<text xml:space="preserve" x="36.774" y="36.450" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A" font-weight="bold">A</text>
+<text xml:space="preserve" x="45.330" y="36.450" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">FHS constant − fullAA</text>
+<line x1="120.000" y1="34.000" x2="117.600" y2="34.000" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<rect x="252.480" y="71.400" width="51.120" height="9.200" fill="#DDDDDD"/>
+<line x1="252.480" y1="71.000" x2="252.480" y2="81.000" stroke="#666666" stroke-width="0.550" stroke-linecap="butt"/>
+<line x1="303.600" y1="71.000" x2="303.600" y2="81.000" stroke="#666666" stroke-width="0.550" stroke-linecap="butt"/>
+<line x1="278.704" y1="65.000" x2="278.704" y2="87.000" stroke="#1A1A1A" stroke-width="1.150" stroke-linecap="butt"/>
+<circle cx="260.767" cy="76.000" r="3.100" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.700"/>
+<rect x="290.616" y="72.900" width="6.200" height="6.200" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.700"/>
+<polygon points="281.629,72.435 285.101,78.635 278.157,78.635" fill="#E69F00" stroke="#FFFFFF" stroke-width="0.700" stroke-linejoin="round"/>
+<text xml:space="preserve" x="34.437" y="78.450" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A" font-weight="bold">B</text>
+<text xml:space="preserve" x="42.992" y="78.450" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">FHS shuffled − original</text>
+<line x1="120.000" y1="76.000" x2="117.600" y2="76.000" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<rect x="300.720" y="113.400" width="110.520" height="9.200" fill="#DDDDDD"/>
+<line x1="300.720" y1="113.000" x2="300.720" y2="123.000" stroke="#666666" stroke-width="0.550" stroke-linecap="butt"/>
+<line x1="411.240" y1="113.000" x2="411.240" y2="123.000" stroke="#666666" stroke-width="0.550" stroke-linecap="butt"/>
+<line x1="351.742" y1="107.000" x2="351.742" y2="129.000" stroke="#1A1A1A" stroke-width="1.150" stroke-linecap="butt"/>
+<circle cx="338.190" cy="118.000" r="3.100" fill="#FFFFFF" stroke="#AD678E" stroke-width="0.950"/>
+<rect x="390.282" y="114.900" width="6.200" height="6.200" fill="#FFFFFF" stroke="#AD678E" stroke-width="0.950"/>
+<polygon points="323.653,114.435 327.125,120.635 320.181,120.635" fill="#FFFFFF" stroke="#AD678E" stroke-width="0.950" stroke-linejoin="round"/>
+<text xml:space="preserve" x="14.595" y="120.450" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A" font-weight="bold">C</text>
+<text xml:space="preserve" x="23.150" y="120.450" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">recent-PDB constant − fullAA</text>
+<line x1="120.000" y1="118.000" x2="117.600" y2="118.000" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<line x1="120.000" y1="136.000" x2="462.000" y2="136.000" stroke="#212121" stroke-width="0.700" stroke-linecap="butt"/>
+<line x1="120.000" y1="18.000" x2="120.000" y2="136.000" stroke="#212121" stroke-width="0.700" stroke-linecap="butt"/>
+<line x1="120.000" y1="136.000" x2="120.000" y2="138.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="113.188" y="146.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0.00</text>
+<line x1="192.000" y1="136.000" x2="192.000" y2="138.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="185.188" y="146.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0.02</text>
+<line x1="264.000" y1="136.000" x2="264.000" y2="138.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="257.188" y="146.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0.04</text>
+<line x1="336.000" y1="136.000" x2="336.000" y2="138.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="329.188" y="146.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0.06</text>
+<line x1="408.000" y1="136.000" x2="408.000" y2="138.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="401.188" y="146.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0.08</text>
+<text xml:space="preserve" x="236.973" y="160.000" font-family="Arial, Helvetica, sans-serif" font-size="8.000" fill="#1A1A1A">saved seed-mean effect (nats)</text>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "role": "pairtrack_fullAA",
+  "seed": 20261025,
+  "input_mode": "fullAA",
+  "arch": "pairtrack",
+  "bins": 90,
+  "d": 64,
+  "n_layers": 2,
+  "pairtrack": true,
+  "aux_contact": true,
+  "use_tokens": true,
+  "use_comp": false,
+  "vocab": 21,
+  "checkpoint": "pairtrack_fullAA_seed20261025.pt",
+  "archive_checkpoint": "checkpoints/pairtrack_fullAA_seed20261025.pt"
+}

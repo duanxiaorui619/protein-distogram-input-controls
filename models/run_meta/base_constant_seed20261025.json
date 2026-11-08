@@ -1,0 +1,20 @@
+{
+  "variant": "base",
+  "mode": "constant",
+  "seed": 20261025,
+  "budget": 20,
+  "device": "cuda",
+  "params": 88362,
+  "base_params": 88362,
+  "train_manifest": "D:\\protein_recovery_work\\peerj_revision_20261030\\phase2\\data\\train1024_manifest.json",
+  "train_n": 1024,
+  "dev_manifest": "D:\\protein_recovery_work\\peerj_revision_20261030\\phase2\\data\\dev66_manifest.json",
+  "dev_n": 66,
+  "bins": 90,
+  "dropout": 0.0,
+  "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+  "created": "2026-10-31T14:53:58.550244+08:00",
+  "runtime_seconds": 1132.884094953537,
+  "torch": "2.5.0+cu124",
+  "cuda": true
+}

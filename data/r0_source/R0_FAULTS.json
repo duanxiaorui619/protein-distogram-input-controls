@@ -1,0 +1,25 @@
+{
+  "created": "2026-11-06T19:49:42.875620+08:00",
+  "n_tests": 16,
+  "n_pass": 16,
+  "gate_pass": true,
+  "classes": [
+    "success",
+    "valid_SKIP",
+    "exit7",
+    "changed_output",
+    "changed_args",
+    "changed_dependency",
+    "same_basename_diff_dirs",
+    "missing_input",
+    "failed_receipt",
+    "half_written_output",
+    "timeout_tree_kill",
+    "orphan_recovery",
+    "source_change_during_run",
+    "readonly_old_state_boundary",
+    "science_false_nonzero",
+    "inner_dependency_invalidation"
+  ],
+  "note": "synthetic files only; no model/forward/optimisation calls consumed"
+}

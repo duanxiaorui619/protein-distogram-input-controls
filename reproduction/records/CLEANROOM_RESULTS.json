@@ -1,0 +1,51 @@
+{
+  "clean_path": "D:\\\u684c\u9762\\MINT clean \u6838\u9a8c\\PROTEIN_PAPER_PORTABLE",
+  "cwd_outside": "D:\\\u684c\u9762\\MINT clean \u6838\u9a8c\\outside_cwd",
+  "runs": {
+    "T6_RUN_REPRODUCE": {
+      "exit": 0,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"comparisons\": [\n    {\n      \"family\": \"P1_FHS_fullAA_constant\",\n      \"mean\": 0.03012382171841132,\n      \"ci_low\": 0.016489880348257546,\n      \"ci_high\": 0.04422380048257225,\n      \"reference_mean\": 0.03012382171841132,\n      \"reference_ci_low\": 0.016489880348257546,\n      \"reference_ci_high\": 0.04422380048257227,\n      \"bootstrap_max_abs_diff\": 7.632783294297951e-17,\n      \"status\": \"PASS\"\n    },\n    {\n      \"family\": \"P2_FHS_whole_shuffle\",\n      \"mean\": 0.044084417459563555,\n      \"ci_low\": 0.0368021973611002,\n      \"ci_high\": 0.0510374872015875,\n      \"reference_mean\": 0.044084417459563555,\n      \"reference_ci_low\": 0.03680219736110019,\n      \"reference_ci_high\": 0.051037487201587524,\n      \"bootstrap_max_abs_diff\": 8.326672684688674e-17,\n      \"status\": \"PASS\"\n    },\n    {\n      \"family\": \"P3_recentPDB300_fullAA_constant\",\n      \"mean\": 0.06437275025579665,\n      \"ci_low\": 0.05023177894729157,\n      \"ci_high\": 0.08094866743021542,\n      \"reference_mean\": 0.06437275025579665,\n      \"reference_ci_low\": 0.050231778947291576,\n      \"reference_ci_high\": 0.08094866743021542,\n      \"bootstrap_max_abs_diff\": 5.551115123125783e-17,\n      \"status\": \"PASS\"\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    "T6_RUN_MODELS": {
+      "exit": 0,
+      "stdout": "{\"status\": \"PASS\", \"forwards\": 18, \"relocation_identical\": true}\n",
+      "stderr": ""
+    },
+    "T6_RUN_DOCUMENTS": {
+      "exit": 0,
+      "stdout": "be4c619932a583cef5cb6d2278053d0623c055fd21b937ecc3de8\"\n    },\n    {\n      \"path\": \"01_paper\\\\SUPPLEMENT_INTEGRATED.docx\",\n      \"bytes\": 416467,\n      \"sha256\": \"0c5d0635b4eeadf285e7fd08be60339d836df3030ca86a1c7b1d956ac5c0b37f\"\n    },\n    {\n      \"path\": \"01_paper\\\\SUPPLEMENT_INTEGRATED_LINENO.docx\",\n      \"bytes\": 416506,\n      \"sha256\": \"6e9aca8c71793f5b44a28e86a229f355b112ef452bba84a9fd139d50c50a91ce\"\n    },\n    {\n      \"path\": \"01_paper\\\\TABLES_INTEGRATED.docx\",\n      \"bytes\": 40578,\n      \"sha256\": \"840dc1bdfeb3c5bdf25886c5beddea77a8025ed471a7be79ca3a32d49eb8319a\"\n    },\n    {\n      \"path\": \"01_paper\\\\TABLES_INTEGRATED_LINENO.docx\",\n      \"bytes\": 40609,\n      \"sha256\": \"2806b4a53bea65e7451b90da508b3ee752b46ee3170181fefbb16a3b1c1ad851\"\n    }\n  ],\n  \"renderer_bundled\": false,\n  \"status\": \"DOCUMENTS_PRESENT_RENDERER_NOT_BUNDLED\",\n  \"message\": \"PDF/DOCX files are present and byte-identified; regenerating them requires LibreOffice Kit, which is not bundled in this partial package.\"\n}\n",
+      "stderr": ""
+    }
+  },
+  "negative_tests": {
+    "bad_argument": {
+      "exit": 2,
+      "pass_": true
+    },
+    "missing_required_input": {
+      "exit": 2,
+      "pass_": true
+    },
+    "corrupt_reference_cache": {
+      "exit": 2,
+      "pass_": true
+    },
+    "missing_weight": {
+      "exit": 1,
+      "pass_": true
+    },
+    "moved_root": {
+      "exit": 1,
+      "pass_": true
+    },
+    "bad_output_cache_manifest": {
+      "exit": 2,
+      "pass_": true
+    }
+  },
+  "l1_pass": true,
+  "l2_functional_pass": true,
+  "l3": "NOT_AVAILABLE",
+  "status": "PARTIAL_INTEGRATION"
+}

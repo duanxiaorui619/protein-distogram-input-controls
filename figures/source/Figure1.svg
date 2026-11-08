@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="468.000pt" height="219.000pt" viewBox="0 0 468.000 219.000">
+<rect x="0" y="0" width="468.000" height="219.000" fill="#FFFFFF"/>
+<text xml:space="preserve" x="44.000" y="11.500" font-family="Arial, Helvetica, sans-serif" font-size="8.000" fill="#1A1A1A" font-weight="bold">A</text>
+<text xml:space="preserve" x="53.777" y="11.500" font-family="Arial, Helvetica, sans-serif" font-size="8.000" fill="#1A1A1A">FHS constant − fullAA</text>
+<text xml:space="preserve" x="44.000" y="22.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">n = 512; full range [−1.188, 1.401]</text>
+<line x1="44.000" y1="187.000" x2="171.333" y2="187.000" stroke="#E6E6E6" stroke-width="0.400" stroke-linecap="butt"/>
+<line x1="44.000" y1="150.538" x2="171.333" y2="150.538" stroke="#E6E6E6" stroke-width="0.400" stroke-linecap="butt"/>
+<line x1="44.000" y1="114.077" x2="171.333" y2="114.077" stroke="#E6E6E6" stroke-width="0.400" stroke-linecap="butt"/>
+<line x1="44.000" y1="77.615" x2="171.333" y2="77.615" stroke="#E6E6E6" stroke-width="0.400" stroke-linecap="butt"/>
+<line x1="44.000" y1="41.154" x2="171.333" y2="41.154" stroke="#E6E6E6" stroke-width="0.400" stroke-linecap="butt"/>
+<rect x="111.168" y="29.000" width="5.879" height="158.000" fill="#DDDDDD"/>
+<rect x="52.709" y="184.569" width="3.804" height="2.431" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="56.953" y="184.569" width="3.804" height="2.431" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="69.687" y="184.569" width="3.804" height="2.431" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="73.931" y="185.785" width="3.804" height="1.215" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="78.176" y="184.569" width="3.804" height="2.431" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="82.420" y="184.569" width="3.804" height="2.431" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="86.664" y="185.785" width="3.804" height="1.215" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="90.909" y="183.354" width="3.804" height="3.646" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="95.153" y="174.846" width="3.804" height="12.154" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="99.398" y="154.185" width="3.804" height="32.815" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="103.642" y="81.262" width="3.804" height="105.738" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="107.887" y="44.800" width="3.804" height="142.200" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="112.131" y="86.123" width="3.804" height="100.877" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="116.376" y="135.954" width="3.804" height="51.046" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="120.620" y="161.477" width="3.804" height="25.523" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="124.864" y="149.323" width="3.804" height="37.677" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="129.109" y="161.477" width="3.804" height="25.523" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="133.353" y="180.923" width="3.804" height="6.077" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="137.598" y="173.631" width="3.804" height="13.369" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="141.842" y="178.492" width="3.804" height="8.508" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="146.087" y="177.277" width="3.804" height="9.723" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="150.331" y="182.138" width="3.804" height="4.862" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="154.576" y="179.708" width="3.804" height="7.292" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="158.820" y="184.569" width="3.804" height="2.431" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<rect x="163.064" y="182.138" width="3.804" height="4.862" fill="#73B1D5" stroke="#2687BE" stroke-width="0.300"/>
+<line x1="111.168" y1="29.000" x2="111.168" y2="187.000" stroke="#666666" stroke-width="0.500" stroke-linecap="butt" stroke-dasharray="2.0 1.6"/>
+<line x1="117.047" y1="29.000" x2="117.047" y2="187.000" stroke="#666666" stroke-width="0.500" stroke-linecap="butt" stroke-dasharray="2.0 1.6"/>
+<line x1="114.060" y1="29.000" x2="114.060" y2="187.000" stroke="#1A1A1A" stroke-width="1.150" stroke-linecap="butt"/>
+<rect x="44.000" y="29.000" width="127.333" height="158.000" fill="none" stroke="#212121" stroke-width="0.600"/>
+<line x1="44.000" y1="187.000" x2="44.000" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="37.091" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">−0.3</text>
+<line x1="65.222" y1="187.000" x2="65.222" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="58.313" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">−0.2</text>
+<line x1="86.444" y1="187.000" x2="86.444" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="79.535" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">−0.1</text>
+<line x1="107.667" y1="187.000" x2="107.667" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="105.720" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0</text>
+<line x1="128.889" y1="187.000" x2="128.889" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="124.023" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0.1</text>
+<line x1="150.111" y1="187.000" x2="150.111" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="145.246" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0.2</text>
+<line x1="171.333" y1="187.000" x2="171.333" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="166.468" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0.3</text>
+<line x1="44.000" y1="187.000" x2="41.600" y2="187.000" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="36.507" y="189.450" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0</text>
+<line x1="44.000" y1="150.538" x2="41.600" y2="150.538" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="32.614" y="152.988" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">30</text>
+<line x1="44.000" y1="114.077" x2="41.600" y2="114.077" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="32.614" y="116.527" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">60</text>
+<line x1="44.000" y1="77.615" x2="41.600" y2="77.615" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="32.614" y="80.065" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">90</text>
+<line x1="44.000" y1="41.154" x2="41.600" y2="41.154" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="28.721" y="43.604" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">120</text>
+<text xml:space="preserve" x="13.450" y="116.562" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A" transform="rotate(-90 13.450 116.562)">count</text>
+<rect x="47.000" y="33.000" width="56.000" height="46.000" fill="#FFFFFF" stroke="#8C8C8C" stroke-width="0.500"/>
+<rect x="52.120" y="62.969" width="3.260" height="3.031" fill="#61A8CF"/>
+<rect x="59.120" y="59.939" width="3.260" height="6.061" fill="#61A8CF"/>
+<rect x="62.620" y="58.166" width="3.260" height="7.834" fill="#61A8CF"/>
+<rect x="66.120" y="55.932" width="3.260" height="10.068" fill="#61A8CF"/>
+<rect x="69.620" y="41.522" width="3.260" height="24.478" fill="#61A8CF"/>
+<rect x="73.120" y="37.407" width="3.260" height="28.593" fill="#61A8CF"/>
+<rect x="76.620" y="50.582" width="3.260" height="15.418" fill="#61A8CF"/>
+<rect x="80.120" y="62.969" width="3.260" height="3.031" fill="#61A8CF"/>
+<rect x="87.120" y="62.969" width="3.260" height="3.031" fill="#61A8CF"/>
+<rect x="97.620" y="62.969" width="3.260" height="3.031" fill="#61A8CF"/>
+<line x1="52.000" y1="66.000" x2="101.000" y2="66.000" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<line x1="55.500" y1="66.000" x2="55.500" y2="67.800" stroke="#212121" stroke-width="0.400" stroke-linecap="butt"/>
+<text xml:space="preserve" x="48.591" y="74.200" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">−1.0</text>
+<line x1="73.000" y1="66.000" x2="73.000" y2="67.800" stroke="#212121" stroke-width="0.400" stroke-linecap="butt"/>
+<text xml:space="preserve" x="71.053" y="74.200" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">0</text>
+<line x1="90.500" y1="66.000" x2="90.500" y2="67.800" stroke="#212121" stroke-width="0.400" stroke-linecap="butt"/>
+<text xml:space="preserve" x="85.635" y="74.200" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">1.0</text>
+<text xml:space="preserve" x="47.000" y="87.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">full range</text>
+<text xml:space="preserve" x="47.000" y="96.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">log10 count</text>
+<text xml:space="preserve" x="189.333" y="11.500" font-family="Arial, Helvetica, sans-serif" font-size="8.000" fill="#1A1A1A" font-weight="bold">B</text>
+<text xml:space="preserve" x="199.111" y="11.500" font-family="Arial, Helvetica, sans-serif" font-size="8.000" fill="#1A1A1A">FHS shuffled − original</text>
+<text xml:space="preserve" x="189.333" y="22.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">n = 512; full range [−0.915, 0.410]</text>
+<line x1="189.333" y1="187.000" x2="316.667" y2="187.000" stroke="#E6E6E6" stroke-width="0.400" stroke-linecap="butt"/>
+<line x1="189.333" y1="145.421" x2="316.667" y2="145.421" stroke="#E6E6E6" stroke-width="0.400" stroke-linecap="butt"/>
+<line x1="189.333" y1="103.842" x2="316.667" y2="103.842" stroke="#E6E6E6" stroke-width="0.400" stroke-linecap="butt"/>
+<line x1="189.333" y1="62.263" x2="316.667" y2="62.263" stroke="#E6E6E6" stroke-width="0.400" stroke-linecap="butt"/>
+<rect x="260.810" y="29.000" width="3.014" height="158.000" fill="#DDDDDD"/>
+<rect x="189.553" y="186.168" width="3.804" height="0.832" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="206.531" y="186.168" width="3.804" height="0.832" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="219.264" y="186.168" width="3.804" height="0.832" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="236.242" y="185.337" width="3.804" height="1.663" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="240.487" y="184.505" width="3.804" height="2.495" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="244.731" y="182.011" width="3.804" height="4.989" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="248.976" y="178.684" width="3.804" height="8.316" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="253.220" y="152.074" width="3.804" height="34.926" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="257.464" y="43.137" width="3.804" height="143.863" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="261.709" y="58.105" width="3.804" height="128.895" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="265.953" y="142.926" width="3.804" height="44.074" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="270.198" y="168.705" width="3.804" height="18.295" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="274.442" y="173.695" width="3.804" height="13.305" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="278.687" y="178.684" width="3.804" height="8.316" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="282.931" y="184.505" width="3.804" height="2.495" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="287.176" y="186.168" width="3.804" height="0.832" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="291.420" y="184.505" width="3.804" height="2.495" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="295.664" y="186.168" width="3.804" height="0.832" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="299.909" y="186.168" width="3.804" height="0.832" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="304.153" y="186.168" width="3.804" height="0.832" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<rect x="308.398" y="186.168" width="3.804" height="0.832" fill="#F1CA73" stroke="#EAAE26" stroke-width="0.300"/>
+<line x1="260.810" y1="29.000" x2="260.810" y2="187.000" stroke="#666666" stroke-width="0.500" stroke-linecap="butt" stroke-dasharray="2.0 1.6"/>
+<line x1="263.823" y1="29.000" x2="263.823" y2="187.000" stroke="#666666" stroke-width="0.500" stroke-linecap="butt" stroke-dasharray="2.0 1.6"/>
+<line x1="262.356" y1="29.000" x2="262.356" y2="187.000" stroke="#1A1A1A" stroke-width="1.150" stroke-linecap="butt"/>
+<rect x="189.333" y="29.000" width="127.333" height="158.000" fill="none" stroke="#212121" stroke-width="0.600"/>
+<line x1="189.333" y1="187.000" x2="189.333" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="182.424" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">−0.3</text>
+<line x1="210.556" y1="187.000" x2="210.556" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="203.646" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">−0.2</text>
+<line x1="231.778" y1="187.000" x2="231.778" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="224.868" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">−0.1</text>
+<line x1="253.000" y1="187.000" x2="253.000" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="251.053" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0</text>
+<line x1="274.222" y1="187.000" x2="274.222" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="269.357" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0.1</text>
+<line x1="295.444" y1="187.000" x2="295.444" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="290.579" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0.2</text>
+<line x1="316.667" y1="187.000" x2="316.667" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="311.801" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0.3</text>
+<line x1="189.333" y1="187.000" x2="186.933" y2="187.000" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="181.840" y="189.450" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0</text>
+<line x1="189.333" y1="145.421" x2="186.933" y2="145.421" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="177.947" y="147.871" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">50</text>
+<line x1="189.333" y1="103.842" x2="186.933" y2="103.842" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="174.054" y="106.292" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">100</text>
+<line x1="189.333" y1="62.263" x2="186.933" y2="62.263" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="174.054" y="64.713" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">150</text>
+<rect x="192.333" y="33.000" width="56.000" height="46.000" fill="#FFFFFF" stroke="#8C8C8C" stroke-width="0.500"/>
+<rect x="197.453" y="62.969" width="5.885" height="3.031" fill="#F0C461"/>
+<rect x="209.703" y="62.969" width="5.885" height="3.031" fill="#F0C461"/>
+<rect x="215.828" y="58.166" width="5.885" height="7.834" fill="#F0C461"/>
+<rect x="221.953" y="49.454" width="5.885" height="16.546" fill="#F0C461"/>
+<rect x="228.078" y="35.994" width="5.885" height="30.006" fill="#F0C461"/>
+<rect x="234.203" y="55.932" width="5.885" height="10.068" fill="#F0C461"/>
+<rect x="240.328" y="59.939" width="5.885" height="6.061" fill="#F0C461"/>
+<line x1="197.333" y1="66.000" x2="246.333" y2="66.000" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<line x1="203.458" y1="66.000" x2="203.458" y2="67.800" stroke="#212121" stroke-width="0.400" stroke-linecap="butt"/>
+<text xml:space="preserve" x="196.549" y="74.200" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">−0.8</text>
+<line x1="227.958" y1="66.000" x2="227.958" y2="67.800" stroke="#212121" stroke-width="0.400" stroke-linecap="butt"/>
+<text xml:space="preserve" x="226.012" y="74.200" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">0</text>
+<line x1="240.208" y1="66.000" x2="240.208" y2="67.800" stroke="#212121" stroke-width="0.400" stroke-linecap="butt"/>
+<text xml:space="preserve" x="235.343" y="74.200" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">0.4</text>
+<text xml:space="preserve" x="192.333" y="87.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">full range</text>
+<text xml:space="preserve" x="192.333" y="96.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">log10 count</text>
+<text xml:space="preserve" x="334.667" y="11.500" font-family="Arial, Helvetica, sans-serif" font-size="8.000" fill="#1A1A1A" font-weight="bold">C</text>
+<text xml:space="preserve" x="344.444" y="11.500" font-family="Arial, Helvetica, sans-serif" font-size="8.000" fill="#1A1A1A">recent-PDB constant − fullAA</text>
+<text xml:space="preserve" x="334.667" y="22.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">n = 300; full range [−0.265, 1.395]</text>
+<line x1="334.667" y1="187.000" x2="462.000" y2="187.000" stroke="#E6E6E6" stroke-width="0.400" stroke-linecap="butt"/>
+<line x1="334.667" y1="141.857" x2="462.000" y2="141.857" stroke="#E6E6E6" stroke-width="0.400" stroke-linecap="butt"/>
+<line x1="334.667" y1="96.714" x2="462.000" y2="96.714" stroke="#E6E6E6" stroke-width="0.400" stroke-linecap="butt"/>
+<line x1="334.667" y1="51.571" x2="462.000" y2="51.571" stroke="#E6E6E6" stroke-width="0.400" stroke-linecap="butt"/>
+<rect x="408.987" y="29.000" width="6.515" height="158.000" fill="#DDDDDD"/>
+<rect x="339.131" y="184.743" width="3.804" height="2.257" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="351.864" y="184.743" width="3.804" height="2.257" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="360.353" y="184.743" width="3.804" height="2.257" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="364.598" y="184.743" width="3.804" height="2.257" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="368.842" y="184.743" width="3.804" height="2.257" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="373.087" y="184.743" width="3.804" height="2.257" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="377.331" y="184.743" width="3.804" height="2.257" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="385.820" y="175.714" width="3.804" height="11.286" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="390.064" y="166.686" width="3.804" height="20.314" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="394.309" y="117.029" width="3.804" height="69.971" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="398.553" y="44.800" width="3.804" height="142.200" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="402.798" y="51.571" width="3.804" height="135.429" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="407.042" y="128.314" width="3.804" height="58.686" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="411.287" y="139.600" width="3.804" height="47.400" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="415.531" y="153.143" width="3.804" height="33.857" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="419.776" y="150.886" width="3.804" height="36.114" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="424.020" y="171.200" width="3.804" height="15.800" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="428.264" y="171.200" width="3.804" height="15.800" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="432.509" y="173.457" width="3.804" height="13.543" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="436.753" y="177.971" width="3.804" height="9.029" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="440.998" y="177.971" width="3.804" height="9.029" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="445.242" y="182.486" width="3.804" height="4.514" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="449.487" y="182.486" width="3.804" height="4.514" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="453.731" y="184.743" width="3.804" height="2.257" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<rect x="457.976" y="184.743" width="3.804" height="2.257" fill="#E3B5CF" stroke="#D48DB4" stroke-width="0.300"/>
+<line x1="408.987" y1="29.000" x2="408.987" y2="187.000" stroke="#666666" stroke-width="0.500" stroke-linecap="butt" stroke-dasharray="2.0 1.6"/>
+<line x1="415.502" y1="29.000" x2="415.502" y2="187.000" stroke="#666666" stroke-width="0.500" stroke-linecap="butt" stroke-dasharray="2.0 1.6"/>
+<line x1="411.995" y1="29.000" x2="411.995" y2="187.000" stroke="#1A1A1A" stroke-width="1.150" stroke-linecap="butt"/>
+<rect x="334.667" y="29.000" width="127.333" height="158.000" fill="none" stroke="#212121" stroke-width="0.600"/>
+<line x1="334.667" y1="187.000" x2="334.667" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="327.757" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">−0.3</text>
+<line x1="355.889" y1="187.000" x2="355.889" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="348.979" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">−0.2</text>
+<line x1="377.111" y1="187.000" x2="377.111" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="370.202" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">−0.1</text>
+<line x1="398.333" y1="187.000" x2="398.333" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="396.387" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0</text>
+<line x1="419.556" y1="187.000" x2="419.556" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="414.690" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0.1</text>
+<line x1="440.778" y1="187.000" x2="440.778" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="435.912" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0.2</text>
+<line x1="462.000" y1="187.000" x2="462.000" y2="189.400" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="457.135" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0.3</text>
+<line x1="334.667" y1="187.000" x2="332.267" y2="187.000" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="327.174" y="189.450" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">0</text>
+<line x1="334.667" y1="141.857" x2="332.267" y2="141.857" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="323.281" y="144.307" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">20</text>
+<line x1="334.667" y1="96.714" x2="332.267" y2="96.714" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="323.281" y="99.164" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">40</text>
+<line x1="334.667" y1="51.571" x2="332.267" y2="51.571" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<text xml:space="preserve" x="323.281" y="54.021" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#1A1A1A">60</text>
+<rect x="337.667" y="33.000" width="56.000" height="46.000" fill="#FFFFFF" stroke="#8C8C8C" stroke-width="0.500"/>
+<rect x="342.787" y="59.939" width="5.204" height="6.061" fill="#DFACC8"/>
+<rect x="348.231" y="45.865" width="5.204" height="20.135" fill="#DFACC8"/>
+<rect x="353.676" y="39.288" width="5.204" height="26.712" fill="#DFACC8"/>
+<rect x="359.120" y="50.847" width="5.204" height="15.153" fill="#DFACC8"/>
+<rect x="364.564" y="56.908" width="5.204" height="9.092" fill="#DFACC8"/>
+<rect x="370.009" y="62.969" width="5.204" height="3.031" fill="#DFACC8"/>
+<rect x="375.453" y="62.969" width="5.204" height="3.031" fill="#DFACC8"/>
+<rect x="386.342" y="62.969" width="5.204" height="3.031" fill="#DFACC8"/>
+<line x1="342.667" y1="66.000" x2="391.667" y2="66.000" stroke="#212121" stroke-width="0.500" stroke-linecap="butt"/>
+<line x1="353.556" y1="66.000" x2="353.556" y2="67.800" stroke="#212121" stroke-width="0.400" stroke-linecap="butt"/>
+<text xml:space="preserve" x="351.609" y="74.200" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">0</text>
+<line x1="367.167" y1="66.000" x2="367.167" y2="67.800" stroke="#212121" stroke-width="0.400" stroke-linecap="butt"/>
+<text xml:space="preserve" x="362.301" y="74.200" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">0.5</text>
+<line x1="380.778" y1="66.000" x2="380.778" y2="67.800" stroke="#212121" stroke-width="0.400" stroke-linecap="butt"/>
+<text xml:space="preserve" x="375.912" y="74.200" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">1.0</text>
+<text xml:space="preserve" x="337.667" y="87.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">full range</text>
+<text xml:space="preserve" x="337.667" y="96.000" font-family="Arial, Helvetica, sans-serif" font-size="7.000" fill="#474747">log10 count</text>
+<text xml:space="preserve" x="160.189" y="210.000" font-family="Arial, Helvetica, sans-serif" font-size="8.000" fill="#1A1A1A">saved per-protein (per-chain) effect (nats)</text>
+</svg>

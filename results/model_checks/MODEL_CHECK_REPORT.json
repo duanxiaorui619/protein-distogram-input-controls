@@ -1,0 +1,30 @@
+{
+  "created": "2026-11-07T01:56:21.245969+00:00",
+  "n_weights": 18,
+  "n_unique_weights": 18,
+  "n_core_12": 12,
+  "n_extra_base_6": 6,
+  "torch": "2.5.0+cu124",
+  "cpu_threads": 1,
+  "forwards_used_here": 36,
+  "forwards_planned_cleanroom": 18,
+  "forward_total_cap": 90,
+  "strict_loads_ok": 18,
+  "fidelity_example": {
+    "role": "pairtrack_fullAA",
+    "seed": 20261023,
+    "saved_output": "examples/example_output_pairtrack_fullAA_20261023.npz",
+    "max_abs_logit_diff": 0.0006723403930664062,
+    "mean_abs_logit_diff": 6.052432447459501e-05,
+    "atol": 1e-05,
+    "rtol": 0.0001,
+    "logits_pass": false,
+    "saved_logits_sha256": "6b78e29c57734ccbfa462afc2281c6a2fe568b95f011c056654bfc2f7a0cfc93",
+    "generated_logits_sha256": "fcbbb2c06e4cc5bdf7af001b30a3daed27555e6ce795bcbe45d52e53b303acaa",
+    "max_abs_prob_diff": 8.426014381474056e-06,
+    "prob_pass": false,
+    "eligible_shape_equal": true,
+    "eligible_mass_note": "eligible mask saved with example output; generated logits compared on full matrix"
+  },
+  "note": "Two forwards per unique weight here; the third relocation forward belongs to T6 cleanroom. Other roles have no saved expected output and are functional checks only, not prediction reproductions."
+}
