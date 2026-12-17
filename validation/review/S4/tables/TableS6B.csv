@@ -1,0 +1,5 @@
+﻿row,First minus second,Mean,Protein 95% CI,Cluster 95% CI,Positive / negative
+1,composition − native,+0.01012,"[+0.00027, +0.01964]","[−0.000134, +0.019275]",392/120
+2,position − native,+0.02956,"[+0.01811, +0.04089]","[+0.015654, +0.044233]",369/143
+3,composition − constant,−0.02001,—,"[−0.031292, −0.009421]",235/277
+4,position − constant,−0.00056,—,"[−0.001505, +0.000323]",245/267

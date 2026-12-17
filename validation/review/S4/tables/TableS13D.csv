@@ -1,0 +1,9 @@
+﻿row,Filter,Role pairs,Seed blocks,Proteins
+1,Initial combinations,1440,144,48
+2,Both gains ≥0.005 nats,477,108,46
+3,Relative difference ≤10%,41,33,23
+4,Long-range difference ≥0.01,20,17,13
+5,η ≤0.001,6,6,6
+6,η ≤0.002,8,8,7
+7,η ≤0.005,15,14,11
+8,η ≤0.01,18,15,11

@@ -1,14 +1,15 @@
-# protein-distogram-input-controls
+# Protein distogram input controls
 
-Code, saved scalar tables, model definitions and frozen weights for the study:
+**How Training Endpoints and the Aggregation of Calibration Errors Affect Protein Distogram Evaluation**  
+Rui Duan, College of Chemistry, Beijing Normal University
 
-**How evaluation choices reshape input-control contrasts in protein distograms**
-Rui Duan, College of Chemistry, Beijing Normal University.
+[Start with the validation data and code](validation/README.md) for the 300-chain holdout, the expanded training set, the reanalysis of 512 historical chains and the figures and tables. All paths in that guide are relative to `validation/`. Use the commit cited in the article for an exact snapshot.
 
-> Data/code DOI: `<10.5281/zenodo.XXXXXXX>` (fill after the Zenodo release)
-> GitHub: `<https://github.com/REPLACE-WITH-ACCOUNT/protein-distogram-input-controls>`
+## Historical analysis (v1.0.1)
 
-## What this repository contains
+The remainder of this page describes the earlier study, *How evaluation choices reshape input-control contrasts in protein distograms*. Its software, figures, sample names and verification limits refer to that version. In particular, the historical recent-PDB sample and the independent holdout are different sets of 300 chains.
+
+[GitHub v1.0.1](https://github.com/duanxiaorui619/protein-distogram-input-controls/tree/v1.0.1) · [Zenodo v1.0.1](https://doi.org/10.5281/zenodo.24051170). The archive predates the new validation data and scripts.
 
 | Directory | Contents |
 |---|---|
@@ -26,7 +27,7 @@ Rui Duan, College of Chemistry, Beijing Normal University.
 | `reproduction/` | One-click replay/model/document scripts and reproduction-level declarations |
 | `audit/` | Dependency-impact table, data-volume hashes and model-check report |
 
-## Quick start (saved-result replay, no model inference)
+### Quick start (saved-result replay, no model inference)
 
 ```bash
 python -m pip install -r requirements.txt
@@ -35,7 +36,7 @@ python code/run_all.py      # replays the saved scalar tables and reproduces the
 
 Expected: the three family intervals match the values in `data/reference/PRIMARY_RESULTS.csv` and the manuscript (P1 [0.0165, 0.0442], P2 [0.0368, 0.0510], P3 [0.0502, 0.0809]).
 
-## Model loading check (functional check only)
+### Model loading check (functional check only)
 
 ```bash
 python code/run_models.py   # strict-loads the 18 frozen checkpoints and runs one CPU forward each
@@ -43,13 +44,13 @@ python code/run_models.py   # strict-loads the 18 frozen checkpoints and runs on
 
 This is a functional check. The saved example output was produced on a different backend and is **not** bitwise reproduced; see `docs/LIMITATIONS.md`.
 
-## Data and code roles
+### Data and code roles
 
 - **Raw data**: public Protein Data Bank entries and the saved scalar tables in `data/`. No human or animal data were generated.
 - **Large prediction archives**: five external `DATA_BUNDLE_*.zip` archives (~18.8 GiB) are **not** in this repository. They belong to an unexecuted confirmation stage and are not required for any reported table or figure. Their SHA-256 hashes and member indexes are in `data/external_volumes/`.
 - **Historical training**: the original GPU runs are not re-run here; the frozen checkpoints and the saved results are provided so that the reported tables and figures can be replayed.
 
-## Reproduction levels
+### Reproduction levels
 
 - **L1 — saved-result replay and figures: PASS** (the three bootstrap families match the archived values).
 - **L2 — model loading/functional inference: functional PASS; saved-example fidelity NOT_ESTABLISHED** (backend differences).
@@ -57,12 +58,12 @@ This is a functional check. The saved example output was produced on a different
 
 See `docs/LIMITATIONS.md` and `reproduction/REPRODUCTION_LEVELS.md`.
 
-## License
+### License
 
 - Code: MIT (`LICENSE`).
 - Data, tables, figures and model weights: Creative Commons Attribution 4.0 International (`LICENSE-DATA`).
 - Derived coordinates originate from public Protein Data Bank entries; attribution to the PDB and the original structure authors is requested.
 
-## Citation
+### Citation
 
-See `CITATION.cff`. If you use these materials, cite the paper and the archived release DOI.
+For the historical analysis, cite the archived release DOI above. For the validation study, cite the exact GitHub commit used.

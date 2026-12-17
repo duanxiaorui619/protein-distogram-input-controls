@@ -1,0 +1,7 @@
+﻿row,Model and input,"Epochs (128 vs 1,024)",Updates each,Difference [95% CI]
+1,Pair-track native,160 vs 20,"5,120","+1.30915 [+1.18184, +1.43904]"
+2,Pair-track constant,160 vs 20,"5,120","+1.03847 [+0.92116, +1.15672]"
+3,Base native,160 vs 20,"5,120","+1.73894 [+1.61754, +1.86181]"
+4,Base constant,160 vs 20,"5,120","+1.06514 [+0.94846, +1.18425]"
+5,Pair-track native,320 vs 40,"10,240","+3.07138 [+2.82509, +3.32083]"
+6,Pair-track constant,320 vs 40,"10,240","+2.94024 [+2.67519, +3.20532]"

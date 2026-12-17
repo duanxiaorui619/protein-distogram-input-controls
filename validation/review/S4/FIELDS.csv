@@ -1,0 +1,330 @@
+﻿path,field,description,type,unit,missing,example
+tables/Table1.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/Table1.csv,Data set,Evaluation or training partition. FHS-512 is historical. Holdout and historical recent-PDB each contain 300 different evaluation records and must be distinguished.,display string,category,Shown as recorded. Do not infer additional precision.,Original training set
+tables/Table1.csv,Size,Sample count for the named partition. FHS counts historical isolation groups and the independent holdout counts sequence clusters.,display string,proteins or chains and clusters,Shown as recorded. Do not infer additional precision.,"1,024 proteins"
+tables/Table1.csv,Use and scope,"Purpose, selection history and restrictions on interpretation.",display string,text,Shown as recorded. Do not infer additional precision.,"Pair-track and Base. Each run used 5,120 updates at 20 epochs or 10,240 at 40 epochs."
+tables/Table2.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/Table2.csv,Test set,Evaluation or training partition. FHS-512 is historical. Holdout and historical recent-PDB each contain 300 different evaluation records and must be distinguished.,display string,category,Shown as recorded. Do not infer additional precision.,FHS-512
+tables/Table2.csv,Epoch,Completed passes over the training set. In Table 2 the row 40 − 20 is the paired change.,display string,epochs,Shown as recorded. Do not infer additional precision.,20
+tables/Table2.csv,Native NLL,Mean loss with the native sequence at the indicated endpoint and on the stated partition. Lower is better.,display string,nats,A lone dash means no applicable or reported value. Not run marks an absent experiment. Zero is observed.,3.5847
+tables/Table2.csv,Constant NLL,Mean loss with token 1 at every sequence position. Lower is better.,display string,nats,A lone dash means no applicable or reported value. Not run marks an absent experiment. Zero is observed.,3.6148
+tables/Table2.csv,Contrast,"Constant minus native loss at each endpoint, or the change in this contrast from 20 to 40 epochs.",display string,nats,Shown as recorded. Do not infer additional precision.,+0.03012
+tables/Table2.csv,95% interval,Named loss contrast. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,Shown as recorded. Do not infer additional precision.,"[0.01649, 0.04422]"
+tables/Table3.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/Table3.csv,Test set,Evaluation or training partition. FHS-512 is historical. Holdout and historical recent-PDB each contain 300 different evaluation records and must be distinguished.,display string,category,Shown as recorded. Do not infer additional precision.,FHS-512
+tables/Table3.csv,Training n,Number of training examples in the model fit.,display string,proteins,Shown as recorded. Do not infer additional precision.,"1,024"
+tables/Table3.csv,Aggregation,Pooled combines all pairs before measuring gaps. Per protein takes the absolute error within each protein before averaging.,display string,category,Shown as recorded. Do not infer additional precision.,Pooled
+tables/Table3.csv,Native,Contact ECE for this input. Lower is better.,display string,probability,Shown as recorded. Do not infer additional precision.,0.003446
+tables/Table3.csv,Constant,Contact ECE for this input. Lower is better.,display string,probability,Shown as recorded. Do not infer additional precision.,0.001749
+tables/Table3.csv,Difference,Constant minus native contact ECE. Positive favours native.,display string,probability,Shown as recorded. Do not infer additional precision.,−0.001697
+tables/Table3.csv,Lower error,Input with smaller expected calibration error for the indicated aggregation.,display string,category,Shown as recorded. Do not infer additional precision.,Constant
+tables/Table4.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/Table4.csv,Report,"Reporting item, implication of omission or supporting example, as headed. See the other cells in this row for context.",display string,text,Shown as recorded. Do not infer additional precision.,Information retained by each input
+tables/Table4.csv,Risk if omitted,"Reporting item, implication of omission or supporting example, as headed. See the other cells in this row for context.",display string,text,Shown as recorded. Do not infer additional precision.,A sequence comparison may be interpreted as an isolated test of residue order.
+tables/Table4.csv,Example from this study,"Reporting item, implication of omission or supporting example, as headed. See the other cells in this row for context.",display string,text,Shown as recorded. Do not infer additional precision.,The constant input preserves length and position. Shuffling preserves composition.
+tables/TableS1A.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS1A.csv,Train n,Number of training examples in the model fit.,display string,proteins,Shown as recorded. Do not infer additional precision.,128
+tables/TableS1A.csv,Epoch,Completed passes over the training set. In Table 2 the row 40 − 20 is the paired change.,display string,epochs,Shown as recorded. Do not infer additional precision.,20
+tables/TableS1A.csv,Dev native,Mean loss with the native sequence at the indicated endpoint and on the stated partition. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.7316
+tables/TableS1A.csv,FHS native,Mean loss with the native sequence at the indicated endpoint and on the stated partition. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.6411
+tables/TableS1A.csv,FHS constant,Mean loss with token 1 at every sequence position. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.6439
+tables/TableS1A.csv,FHS Δ,Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.0028
+tables/TableS1B.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS1B.csv,Train n,Number of training examples in the model fit.,display string,proteins,Shown as recorded. Do not infer additional precision.,128
+tables/TableS1B.csv,Epoch,Completed passes over the training set. In Table 2 the row 40 − 20 is the paired change.,display string,epochs,Shown as recorded. Do not infer additional precision.,20
+tables/TableS1B.csv,Dev native,Mean loss with the native sequence at the indicated endpoint and on the stated partition. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.7044
+tables/TableS1B.csv,FHS native,Mean loss with the native sequence at the indicated endpoint and on the stated partition. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.6182
+tables/TableS1B.csv,FHS constant,Mean loss with token 1 at every sequence position. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.6295
+tables/TableS1B.csv,FHS Δ,Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.0113
+tables/TableS1C.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS1C.csv,Model and epoch limit,"Predictor name plus training input, training size or maximum epoch when indicated.",display string,category,Shown as recorded. Do not infer additional precision.,"Pair-track native, 160"
+tables/TableS1C.csv,Planned updates,"Optimizer steps planned for the smaller set, used at the fixed larger endpoint, or used in each matched arm, respectively.",display string,updates,Shown as recorded. Do not infer additional precision.,"5,120"
+tables/TableS1C.csv,Selected steps by seed,Development-selected steps for 128 training proteins in the listed seed order.,display string,updates,Shown as recorded. Do not infer additional precision.,320 / 480 / 640
+tables/TableS1C.csv,Fixed steps,"Optimizer steps planned for the smaller set, used at the fixed larger endpoint, or used in each matched arm, respectively.",display string,updates,Shown as recorded. Do not infer additional precision.,"5,120"
+tables/TableS1C.csv,Difference [95% CI],"Loss for 128 minus 1,024 proteins. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.",display string,nats,Shown as recorded. Do not infer additional precision.,"+0.0318 [+0.0199, +0.0436]"
+tables/TableS1D.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS1D.csv,Model and input,"Predictor name plus training input, training size or maximum epoch when indicated.",display string,category,Shown as recorded. Do not infer additional precision.,Pair-track native
+tables/TableS1D.csv,"Epochs (128 vs 1,024)","Passes on 128 then 1,024 training proteins at equal update counts.",display string,epochs,Shown as recorded. Do not infer additional precision.,160 vs 20
+tables/TableS1D.csv,Updates each,"Optimizer steps planned for the smaller set, used at the fixed larger endpoint, or used in each matched arm, respectively.",display string,updates,Shown as recorded. Do not infer additional precision.,"5,120"
+tables/TableS1D.csv,Difference [95% CI],"Loss for 128 minus 1,024 proteins. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.",display string,nats,Shown as recorded. Do not infer additional precision.,"+1.30915 [+1.18184, +1.43904]"
+tables/TableS1E.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS1E.csv,Seeds,Number of fixed seeds in this separate scaling analysis.,display string,runs,Shown as recorded. Do not infer additional precision.,Five
+tables/TableS1E.csv,Δ at 128,Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.0092
+tables/TableS1E.csv,"Δ at 1,024",Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.0344
+tables/TableS1E.csv,Change [95% cluster CI],"Sequence advantage for 1,024 minus the advantage for 128 training proteins, with paired cluster limits.",display string,nats,Shown as recorded. Do not infer additional precision.,"+0.0252 [0.0097, 0.0427]"
+tables/TableS1E.csv,Positive / negative,Positive then negative individual differences for the named subtraction.,display string,proteins,A lone dash means no applicable or reported value. Not run marks an absent experiment. Zero is observed.,308 / 204
+tables/TableS2A.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS2A.csv,Release,Later means after 11 November 2026. Earlier includes the cutoff date. All pools both groups.,display string,category,Shown as recorded. Do not infer additional precision.,Later
+tables/TableS2A.csv,Resolution (Å),"Experimental resolution tier, with upper boundary included.",display string,angstrom,Shown as recorded. Do not infer additional precision.,≤2.5
+tables/TableS2A.csv,Screened,Count reaching the named screening stage within this stratum.,display string,entries,Shown as recorded. Do not infer additional precision.,105
+tables/TableS2A.csv,Retrieved,Count reaching the named screening stage within this stratum.,display string,entries,Shown as recorded. Do not infer additional precision.,30
+tables/TableS2A.csv,Eligible,Count reaching the named screening stage within this stratum.,display string,entries,Shown as recorded. Do not infer additional precision.,19
+tables/TableS2A.csv,Clusters / kept,Number of eligible connected components then retained representatives.,display string,clusters / chains,Shown as recorded. Do not infer additional precision.,16 / 16
+tables/TableS2B.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS2B.csv,Stage,Screening or accounting step. Use the adjacent reason labels in order.,display string,category,Shown as recorded. Do not infer additional precision.,Exclusion library
+tables/TableS2B.csv,Number,Count or ordered sequence of counts. Match slash-separated items to the adjacent labels.,display string,as labelled,Shown as recorded. Do not infer additional precision.,"127,510 / 71,802"
+tables/TableS2B.csv,Reason or unit,"Reasons or denominators for the numbers to the left, in the same order.",display string,text,Shown as recorded. Do not infer additional precision.,Historical entry identifiers / unique sequences
+tables/TableS2C.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS2C.csv,Train n,Number of training examples in the model fit.,display string,proteins,Shown as recorded. Do not infer additional precision.,"1,024"
+tables/TableS2C.csv,Group,Release period or resolution range. The partitions overlap.,display string,category,Shown as recorded. Do not infer additional precision.,Later
+tables/TableS2C.csv,Chains,"Number of eligible chains or proteins, without multiplying by seeds.",display string,observations,Shown as recorded. Do not infer additional precision.,16
+tables/TableS2C.csv,Δ20,Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,A lone dash means no applicable or reported value. Not run marks an absent experiment. Zero is observed.,+0.12907
+tables/TableS2C.csv,Δ40,Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,A lone dash means no applicable or reported value. Not run marks an absent experiment. Zero is observed.,+0.09826
+tables/TableS2C.csv,D,"Within-protein change in advantage, Δ40 minus Δ20. Negative means decline, irrespective of the sign of Δ40.",display string,nats,A lone dash means no applicable or reported value. Not run marks an absent experiment. Zero is observed.,−0.03082
+tables/TableS3A.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS3A.csv,Seed,Fixed training seed. Mean averages the three seeds. All combines counts across seeds on shared proteins.,display string,identifier,Shown as recorded. Do not infer additional precision.,20261023
+tables/TableS3A.csv,Δ20,Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.02097
+tables/TableS3A.csv,Δ40,Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,Shown as recorded. Do not infer additional precision.,−0.03005
+tables/TableS3A.csv,D,"Within-protein change in advantage, Δ40 minus Δ20. Negative means decline, irrespective of the sign of Δ40.",display string,nats,Shown as recorded. Do not infer additional precision.,−0.05101
+tables/TableS3A.csv,D < 0 / = 0 / > 0,"Numbers showing a decline, tie or increase, in that order. Mean rows use signs after averaging the seeds.",display string,chains or proteins,Shown as recorded. Do not infer additional precision.,280 / 0 / 232
+tables/TableS3B.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS3B.csv,Seed,Fixed training seed. Mean averages the three seeds. All combines counts across seeds on shared proteins.,display string,identifier,Shown as recorded. Do not infer additional precision.,20261023
+tables/TableS3B.csv,Δ20,Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.07561
+tables/TableS3B.csv,Δ40,Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,Shown as recorded. Do not infer additional precision.,−0.00170
+tables/TableS3B.csv,D,"Within-protein change in advantage, Δ40 minus Δ20. Negative means decline, irrespective of the sign of Δ40.",display string,nats,Shown as recorded. Do not infer additional precision.,−0.07731
+tables/TableS3B.csv,D < 0 / = 0 / > 0,"Numbers showing a decline, tie or increase, in that order. Mean rows use signs after averaging the seeds.",display string,chains or proteins,Shown as recorded. Do not infer additional precision.,182 / 0 / 118
+tables/TableS4A.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS4A.csv,Seed,Fixed training seed. Mean averages the three seeds. All combines counts across seeds on shared proteins.,display string,identifier,Shown as recorded. Do not infer additional precision.,20261023
+tables/TableS4A.csv,Native 20,Mean loss with the native sequence at the indicated endpoint and on the stated partition. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.53384
+tables/TableS4A.csv,Constant 20,Mean loss with token 1 at every sequence position. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.61548
+tables/TableS4A.csv,Native 40,Mean loss with the native sequence at the indicated endpoint and on the stated partition. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.58785
+tables/TableS4A.csv,Constant 40,Mean loss with token 1 at every sequence position. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.62288
+tables/TableS4B.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS4B.csv,Seed,Fixed training seed. Mean averages the three seeds. All combines counts across seeds on shared proteins.,display string,identifier,Shown as recorded. Do not infer additional precision.,20261023
+tables/TableS4B.csv,Δ20,Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.08165
+tables/TableS4B.csv,Δ40,Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.03503
+tables/TableS4B.csv,D,"Within-protein change in advantage, Δ40 minus Δ20. Negative means decline, irrespective of the sign of Δ40.",display string,nats,Shown as recorded. Do not infer additional precision.,−0.04661
+tables/TableS4B.csv,D < 0 / = 0 / > 0,"Numbers showing a decline, tie or increase, in that order. Mean rows use signs after averaging the seeds.",display string,chains or proteins,Shown as recorded. Do not infer additional precision.,141 / 0 / 159
+tables/TableS4C.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS4C.csv,Quantity,"Name of the reported contrast, summary statistic or sensitivity check.",display string,category,Shown as recorded. Do not infer additional precision.,Δ20
+tables/TableS4C.csv,Mean,"Named estimate or corresponding lower or upper percentile bound, as headed. Read the subtraction in the row label.",display string,nats,Shown as recorded. Do not infer additional precision.,+0.07791
+tables/TableS4C.csv,Lower,"Named estimate or corresponding lower or upper percentile bound, as headed. Read the subtraction in the row label.",display string,nats,Shown as recorded. Do not infer additional precision.,+0.05911
+tables/TableS4C.csv,Upper,"Named estimate or corresponding lower or upper percentile bound, as headed. Read the subtraction in the row label.",display string,nats,Shown as recorded. Do not infer additional precision.,+0.09834
+tables/TableS5A.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS5A.csv,Seed,Fixed training seed. Mean averages the three seeds. All combines counts across seeds on shared proteins.,display string,identifier,Shown as recorded. Do not infer additional precision.,20261023
+tables/TableS5A.csv,Native 20,Mean loss with the native sequence at the indicated endpoint and on the stated partition. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.59797
+tables/TableS5A.csv,Constant 20,Mean loss with token 1 at every sequence position. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.61144
+tables/TableS5A.csv,Native 40,Mean loss with the native sequence at the indicated endpoint and on the stated partition. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.70516
+tables/TableS5A.csv,Constant 40,Mean loss with token 1 at every sequence position. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.61680
+tables/TableS5B.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS5B.csv,Seed,Fixed training seed. Mean averages the three seeds. All combines counts across seeds on shared proteins.,display string,identifier,Shown as recorded. Do not infer additional precision.,20261023
+tables/TableS5B.csv,Δ20,Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.01347
+tables/TableS5B.csv,Δ40,Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,Shown as recorded. Do not infer additional precision.,−0.08837
+tables/TableS5B.csv,D,"Within-protein change in advantage, Δ40 minus Δ20. Negative means decline, irrespective of the sign of Δ40.",display string,nats,Shown as recorded. Do not infer additional precision.,−0.10184
+tables/TableS5B.csv,D < 0 / = 0 / > 0,"Numbers showing a decline, tie or increase, in that order. Mean rows use signs after averaging the seeds.",display string,chains or proteins,Shown as recorded. Do not infer additional precision.,322 / 0 / 190
+tables/TableS5C.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS5C.csv,Quantity,"Name of the reported contrast, summary statistic or sensitivity check.",display string,category,Shown as recorded. Do not infer additional precision.,Δ20
+tables/TableS5C.csv,Mean,"Named estimate or corresponding lower or upper percentile bound, as headed. Read the subtraction in the row label.",display string,nats,Shown as recorded. Do not infer additional precision.,+0.02208
+tables/TableS5C.csv,Lower,"Named estimate or corresponding lower or upper percentile bound, as headed. Read the subtraction in the row label.",display string,nats,Shown as recorded. Do not infer additional precision.,+0.00805
+tables/TableS5C.csv,Upper,"Named estimate or corresponding lower or upper percentile bound, as headed. Read the subtraction in the row label.",display string,nats,Shown as recorded. Do not infer additional precision.,+0.03612
+tables/TableS6A.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS6A.csv,Input,"Input condition, architectural variant or training-only reference distribution.",display string,category,Shown as recorded. Do not infer additional precision.,Native
+tables/TableS6A.csv,Parameters,Recorded parameter count. Not matched indicates a different control architecture.,display string,parameters,Shown as recorded. Do not infer additional precision.,"203,597"
+tables/TableS6A.csv,NLL,Mean negative log probability of the true distance bin for this predictor.,display string,nats,Shown as recorded. Do not infer additional precision.,3.5847
+tables/TableS6A.csv,Difference [95% CI],Loss of indicated input minus reference. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,Shown as recorded. Do not infer additional precision.,Reference
+tables/TableS6A.csv,Unit,Unit sampled with replacement or unit of uncertainty for this comparison.,display string,category,A lone dash means no applicable or reported value. Not run marks an absent experiment. Zero is observed.,—
+tables/TableS6B.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS6B.csv,First minus second,"Named comparison. For input contrasts use the subtraction shown, with positive values favouring the second term for losses.",display string,category,Shown as recorded. Do not infer additional precision.,composition − native
+tables/TableS6B.csv,Mean,"Named estimate or corresponding lower or upper percentile bound, as headed. Read the subtraction in the row label.",display string,nats,Shown as recorded. Do not infer additional precision.,+0.01012
+tables/TableS6B.csv,Protein 95% CI,Loss of indicated input minus reference. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,A lone dash means no applicable or reported value. Not run marks an absent experiment. Zero is observed.,"[+0.00027, +0.01964]"
+tables/TableS6B.csv,Cluster 95% CI,Loss of indicated input minus reference. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,Shown as recorded. Do not infer additional precision.,"[−0.000134, +0.019275]"
+tables/TableS6B.csv,Positive / negative,Positive then negative individual differences for the named subtraction.,display string,proteins,Shown as recorded. Do not infer additional precision.,392/120
+tables/TableS6C.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS6C.csv,Comparison,"Named comparison. For input contrasts use the subtraction shown, with positive values favouring the second term for losses.",display string,category,Shown as recorded. Do not infer additional precision.,Shuffled minus native
+tables/TableS6C.csv,Mean,"Named estimate or corresponding lower or upper percentile bound, as headed. Read the subtraction in the row label.",display string,nats,Shown as recorded. Do not infer additional precision.,+0.0078
+tables/TableS6C.csv,95% cluster CI,Loss of indicated input minus reference. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,Shown as recorded. Do not infer additional precision.,"[−0.0025, +0.0158]"
+tables/TableS6C.csv,Bootstrap seed,"Pseudorandom seed used for uncertainty estimation, distinct from training.",display string,identifier,Shown as recorded. Do not infer additional precision.,20261111
+tables/TableS7A.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS7A.csv,Perturbation,Test-time modification with the trained predictor held fixed.,display string,category,Shown as recorded. Do not infer additional precision.,Full shuffle
+tables/TableS7A.csv,Mean R,Mean or median of perturbed minus original NLL across proteins. Positive favours the original sequence.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.044084
+tables/TableS7A.csv,95% CI,Perturbed minus original loss. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,Shown as recorded. Do not infer additional precision.,"[+0.036781, +0.051015]"
+tables/TableS7A.csv,Median R,Mean or median of perturbed minus original NLL across proteins. Positive favours the original sequence.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.04102
+tables/TableS7A.csv,Original / altered better,Counts with lower NLL for the first then the second condition. Do not pool these counts across rows.,display string,proteins,Shown as recorded. Do not infer additional precision.,485 / 27
+tables/TableS7A.csv,Omit-one range,Minimum and maximum mean R observed when leaving one cluster out in turn.,display string,nats,Shown as recorded. Do not infer additional precision.,"[+0.04275, +0.04599]"
+tables/TableS7B.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS7B.csv,Separation,"Within-chain index separation, irrespective of missing coordinates.",display string,sequence positions,Shown as recorded. Do not infer additional precision.,4–11
+tables/TableS7B.csv,Mean R,Mean or median of perturbed minus original NLL across proteins. Positive favours the original sequence.,display string,nats,Shown as recorded. Do not infer additional precision.,0.057054
+tables/TableS7B.csv,95% cluster CI,Perturbed minus original loss. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,Shown as recorded. Do not infer additional precision.,"[0.051958,0.062037]"
+tables/TableS7B.csv,Proteins,"Number of eligible chains or proteins, without multiplying by seeds.",display string,observations,Shown as recorded. Do not infer additional precision.,512
+tables/TableS7C.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS7C.csv,Perturbation,Test-time modification with the trained predictor held fixed.,display string,category,Shown as recorded. Do not infer additional precision.,Full shuffle
+tables/TableS7C.csv,Mean R,Mean or median of perturbed minus original NLL across proteins. Positive favours the original sequence.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.044084
+tables/TableS7C.csv,95% cluster CI,Perturbed minus original loss. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,Shown as recorded. Do not infer additional precision.,"[+0.036720, +0.050888]"
+tables/TableS7C.csv,95% protein CI,Perturbed minus original loss. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,Shown as recorded. Do not infer additional precision.,"[+0.037743, +0.049871]"
+tables/TableS7D.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS7D.csv,Seed,Fixed training seed. Mean averages the three seeds. All combines counts across seeds on shared proteins.,display string,identifier,Shown as recorded. Do not infer additional precision.,20261023
+tables/TableS7D.csv,Replicates per protein,Number of test permutations averaged for each protein under this seed.,display string,repetitions,Shown as recorded. Do not infer additional precision.,8
+tables/TableS7D.csv,Mean R,Mean or median of perturbed minus original NLL across proteins. Positive favours the original sequence.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.03910198
+tables/TableS8A.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS8A.csv,Set,Evaluation or training partition. FHS-512 is historical. Holdout and historical recent-PDB each contain 300 different evaluation records and must be distinguished.,display string,category,Shown as recorded. Do not infer additional precision.,External274
+tables/TableS8A.csv,Model and train n,"Predictor name plus training input, training size or maximum epoch when indicated.",display string,category,Shown as recorded. Do not infer additional precision.,Pair-track 1024
+tables/TableS8A.csv,Native,Mean negative log-likelihood of the observed distance bins for the native-sequence model at epoch 20 on the stated historical evaluation set. Lower values indicate better predictions.,display string,nats,Shown as recorded. Do not infer additional precision.,3.6417
+tables/TableS8A.csv,Constant,Mean negative log-likelihood of the observed distance bins for the constant-input model at epoch 20 on the same historical evaluation set. Lower values indicate better predictions.,display string,nats,Shown as recorded. Do not infer additional precision.,3.6754
+tables/TableS8A.csv,Δ [95% CI],Constant minus native loss. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,Shown as recorded. Do not infer additional precision.,"+0.0337 [+0.0164, +0.0536]"
+tables/TableS8A.csv,Native / constant better,Counts with lower NLL for the first then the second condition. Do not pool these counts across rows.,display string,chains or proteins,Shown as recorded. Do not infer additional precision.,198 / 76
+tables/TableS8B.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS8B.csv,Pass order,Saved pass number or reconstructed label in historical loop order. It cannot establish independent retraining.,display string,identifier,Shown as recorded. Do not infer additional precision.,1
+tables/TableS8B.csv,Inferred label,Saved pass number or reconstructed label in historical loop order. It cannot establish independent retraining.,display string,identifier,Shown as recorded. Do not infer additional precision.,20261023
+tables/TableS8B.csv,Δ (nats),Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.06060836
+tables/TableS8C.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS8C.csv,Separation,"Within-chain index separation, irrespective of missing coordinates.",display string,sequence positions,Shown as recorded. Do not infer additional precision.,4–11
+tables/TableS8C.csv,Δ (nats),Mean constant minus native NLL at the indicated epoch or training size. Positive favours native.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.1268
+tables/TableS8C.csv,95% interval,Paired interval by sequence separation for historical recent-PDB. Only the long-range interval is reported here.,display string,nats,A lone dash means no applicable or reported value. Not run marks an absent experiment. Zero is observed.,—
+tables/TableS9A.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS9A.csv,Bins,Number of output bins in the training target.,display string,distance bins,Shown as recorded. Do not infer additional precision.,90
+tables/TableS9A.csv,Epoch,Completed passes over the training set. In Table 2 the row 40 − 20 is the paired change.,display string,epochs,Shown as recorded. Do not infer additional precision.,20
+tables/TableS9A.csv,Native NLL,Mean loss with the native sequence at the indicated endpoint and on the stated partition. Lower is better.,display string,nats,A lone dash means no applicable or reported value. Not run marks an absent experiment. Zero is observed.,3.5847
+tables/TableS9A.csv,Constant NLL,Mean loss with token 1 at every sequence position. Lower is better.,display string,nats,A lone dash means no applicable or reported value. Not run marks an absent experiment. Zero is observed.,3.6148
+tables/TableS9A.csv,Own-grid Δ [95% CI],Constant minus native loss on the training grid. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,A lone dash means no applicable or reported value. Not run marks an absent experiment. Zero is observed.,"+0.0301 [+0.0188, +0.0415]"
+tables/TableS9A.csv,Common Δ,Constant minus native NLL after grouping mass onto the common 18-bin grid.,display string,nats,A lone dash means no applicable or reported value. Not run marks an absent experiment. Zero is observed.,+0.0245
+tables/TableS9B.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS9B.csv,Metric,Score name and aggregation. The Preferred column indicates which numerical direction is favourable.,display string,category,Shown as recorded. Do not infer additional precision.,Band-equal NLL
+tables/TableS9B.csv,Native,"Value for this input. Losses use nats. Calibration, classification and Brier scores are dimensionless.",display string,row-specific,Shown as recorded. Do not infer additional precision.,3.584719
+tables/TableS9B.csv,Constant,"Value for this input. Losses use nats. Calibration, classification and Brier scores are dimensionless.",display string,row-specific,Shown as recorded. Do not infer additional precision.,3.614843
+tables/TableS9B.csv,Δ [95% CI if available],Constant minus native score with paired bounds where available. Use the Preferred column to interpret the sign.,display string,row-specific,Shown as recorded. Do not infer additional precision.,"+0.030124 [+0.016591, +0.044203]"
+tables/TableS9B.csv,Preferred,Whether a smaller or larger score is preferable for the metric. Compare the Native and Constant columns separately.,display string,direction,Shown as recorded. Do not infer additional precision.,Lower
+tables/TableS9C.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS9C.csv,Input,"Input condition, architectural variant or training-only reference distribution.",display string,category,Shown as recorded. Do not infer additional precision.,Native
+tables/TableS9C.csv,Seed,Fixed training seed. Mean averages the three seeds. All combines counts across seeds on shared proteins.,display string,identifier,Shown as recorded. Do not infer additional precision.,20261023
+tables/TableS9C.csv,TP,"At probability ≥0.5, TP counts correct calls, FP incorrect calls, FN missed true contacts and Called pairs equals TP + FP.",display string,pair observations,Shown as recorded. Do not infer additional precision.,"19,262"
+tables/TableS9C.csv,FP,"At probability ≥0.5, TP counts correct calls, FP incorrect calls, FN missed true contacts and Called pairs equals TP + FP.",display string,pair observations,Shown as recorded. Do not infer additional precision.,"11,804"
+tables/TableS9C.csv,FN,"At probability ≥0.5, TP counts correct calls, FP incorrect calls, FN missed true contacts and Called pairs equals TP + FP.",display string,pair observations,Shown as recorded. Do not infer additional precision.,"149,522"
+tables/TableS9C.csv,Called pairs,"At probability ≥0.5, TP counts correct calls, FP incorrect calls, FN missed true contacts and Called pairs equals TP + FP.",display string,pair observations,Shown as recorded. Do not infer additional precision.,"31,066"
+tables/TableS9D.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS9D.csv,Seed,Fixed training seed. Mean averages the three seeds. All combines counts across seeds on shared proteins.,display string,identifier,Shown as recorded. Do not infer additional precision.,20261023
+tables/TableS9D.csv,Aggregation,Pooled combines all pairs before measuring gaps. Per protein takes the absolute error within each protein before averaging.,display string,category,Shown as recorded. Do not infer additional precision.,Pooled
+tables/TableS9D.csv,Native,Contact ECE for this input. Lower is better.,display string,probability,Shown as recorded. Do not infer additional precision.,0.004699
+tables/TableS9D.csv,Constant,Contact ECE for this input. Lower is better.,display string,probability,Shown as recorded. Do not infer additional precision.,0.000992
+tables/TableS9D.csv,Δ,Constant minus native contact ECE. Positive favours native.,display string,probability,Shown as recorded. Do not infer additional precision.,−0.003707
+tables/TableS9D.csv,Lower ECE,Input with smaller expected calibration error for the indicated aggregation.,display string,category,Shown as recorded. Do not infer additional precision.,Constant
+tables/TableS9E.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS9E.csv,Seed,Fixed training seed. Mean averages the three seeds. All combines counts across seeds on shared proteins.,display string,identifier,Shown as recorded. Do not infer additional precision.,20261023
+tables/TableS9E.csv,Aggregation,Pooled combines all pairs before measuring gaps. Per protein takes the absolute error within each protein before averaging.,display string,category,Shown as recorded. Do not infer additional precision.,Pooled
+tables/TableS9E.csv,Native,Contact ECE for this input. Lower is better.,display string,probability,Shown as recorded. Do not infer additional precision.,0.004177
+tables/TableS9E.csv,Constant,Contact ECE for this input. Lower is better.,display string,probability,Shown as recorded. Do not infer additional precision.,0.000974
+tables/TableS9E.csv,Δ,Constant minus native contact ECE. Positive favours native.,display string,probability,Shown as recorded. Do not infer additional precision.,−0.003203
+tables/TableS9E.csv,Lower ECE,Input with smaller expected calibration error for the indicated aggregation.,display string,category,Shown as recorded. Do not infer additional precision.,Constant
+tables/TableS10A.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS10A.csv,Component,"Architectural component, its size or eligibility condition, or the operation applied, as headed.",display string,text,Shown as recorded. Do not infer additional precision.,Encoder
+tables/TableS10A.csv,Dimension or rule,"Architectural component, its size or eligibility condition, or the operation applied, as headed.",display string,text,Shown as recorded. Do not infer additional precision.,"2 layers, 4 heads, width 64"
+tables/TableS10A.csv,Operation,"Architectural component, its size or eligibility condition, or the operation applied, as headed.",display string,text,Shown as recorded. Do not infer additional precision.,Token and chain-start embeddings plus sinusoidal positions. Padding is masked in attention.
+tables/TableS10B.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS10B.csv,First edge (Å),First or last finite boundary or spacing in this segment of the grid. Exact boundaries enter the higher bin.,display string,angstrom,Shown as recorded. Do not infer additional precision.,2
+tables/TableS10B.csv,Last edge (Å),First or last finite boundary or spacing in this segment of the grid. Exact boundaries enter the higher bin.,display string,angstrom,Shown as recorded. Do not infer additional precision.,20
+tables/TableS10B.csv,Step (Å),First or last finite boundary or spacing in this segment of the grid. Exact boundaries enter the higher bin.,display string,angstrom,Shown as recorded. Do not infer additional precision.,0.5
+tables/TableS10C.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS10C.csv,Control,"Input condition, architectural variant or training-only reference distribution.",display string,category,Shown as recorded. Do not infer additional precision.,Matched without residual pair blocks
+tables/TableS10C.csv,Parameters,Recorded parameter count. Not matched indicates a different control architecture.,display string,parameters,Shown as recorded. Do not infer additional precision.,"202,760"
+tables/TableS10C.csv,Native NLL,Mean loss with the native sequence at the indicated endpoint and on the stated partition. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.5908
+tables/TableS10C.csv,Difference [95% cluster CI],Loss of the listed comparator minus its reference. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,Shown as recorded. Do not infer additional precision.,"+0.0061 [−0.0011, +0.0133]"
+tables/TableS10D.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS10D.csv,Control,"Input condition, architectural variant or training-only reference distribution.",display string,category,Shown as recorded. Do not infer additional precision.,"Matched, no blocks"
+tables/TableS10D.csv,Earlier protein CI,Loss of the listed comparator minus its reference. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,Shown as recorded. Do not infer additional precision.,"[+0.0000905, +0.0114405]"
+tables/TableS10D.csv,Revised protein CI,Loss of the listed comparator minus its reference. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,Shown as recorded. Do not infer additional precision.,"[+0.0001161, +0.0114834]"
+tables/TableS10D.csv,Revised cluster CI,Loss of the listed comparator minus its reference. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,Shown as recorded. Do not infer additional precision.,"[−0.0011403, +0.0133122]"
+tables/TableS10E.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS10E.csv,Prior,"Input condition, architectural variant or training-only reference distribution.",display string,category,Shown as recorded. Do not infer additional precision.,B0 global
+tables/TableS10E.csv,FHS NLL,Mean negative log probability of the true distance bin for this predictor.,display string,nats,Shown as recorded. Do not infer additional precision.,3.9209
+tables/TableS10E.csv,Prior − native [95% CI],"Prior loss minus the named input loss, followed by a paired cluster interval.",display string,nats,Shown as recorded. Do not infer additional precision.,"+0.3362 [+0.3071, +0.3655]"
+tables/TableS10E.csv,Prior − constant [95% CI],"Prior loss minus the named input loss, followed by a paired cluster interval.",display string,nats,Shown as recorded. Do not infer additional precision.,"+0.3060 [+0.2823, +0.3283]"
+tables/TableS10F.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS10F.csv,Native NLL,Mean loss with the native sequence at the indicated endpoint and on the stated partition. Lower is better.,display string,nats,Shown as recorded. Do not infer additional precision.,3.1916
+tables/TableS10F.csv,Shuffled − native,Loss on rearranged sequences minus native loss for the historical representation model.,display string,nats,Shown as recorded. Do not infer additional precision.,+0.4710
+tables/TableS10F.csv,95% protein CI,Paired protein interval for shuffled minus native NLL with frozen ESM-2 representations.,display string,nats,Shown as recorded. Do not infer additional precision.,"[0.4488, 0.4941]"
+tables/TableS10F.csv,Native / shuffled better,Counts with lower NLL for the first then the second condition. Do not pool these counts across rows.,display string,chains or proteins,Shown as recorded. Do not infer additional precision.,493 / 19
+tables/TableS11A.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS11A.csv,Model,"Predictor name plus training input, training size or maximum epoch when indicated.",display string,category,Shown as recorded. Do not infer additional precision.,Pair-track
+tables/TableS11A.csv,Mean (Å),Average or seed-specific native minus constant RMSD. Negative values favour native.,display string,angstrom,Shown as recorded. Do not infer additional precision.,+0.043706
+tables/TableS11A.csv,95% protein CI (Å),95% uncertainty interval for the RMSD contrast. Read the heading for sampling unit or t method.,display string,angstrom,Shown as recorded. Do not infer additional precision.,"[−0.057326, +0.144784]"
+tables/TableS11B.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS11B.csv,Model,"Predictor name plus training input, training size or maximum epoch when indicated.",display string,category,Shown as recorded. Do not infer additional precision.,Pair-track
+tables/TableS11B.csv,Three seed means,Average or seed-specific native minus constant RMSD. Negative values favour native.,display string,angstrom,Shown as recorded. Do not infer additional precision.,"−0.19927, +0.26469, +0.06570"
+tables/TableS11B.csv,95% t interval,95% uncertainty interval for the RMSD contrast. Read the heading for sampling unit or t method.,display string,angstrom,Shown as recorded. Do not infer additional precision.,"[−0.53451, +0.62192]"
+tables/TableS11C.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS11C.csv,Model,"Predictor name plus training input, training size or maximum epoch when indicated.",display string,category,Shown as recorded. Do not infer additional precision.,"Pair-track, three seeds"
+tables/TableS11C.csv,Mean long − short (Å),Average long-range gain minus short-range gain in RMSD. Positive favours the long-range edit.,display string,angstrom,Shown as recorded. Do not infer additional precision.,−0.004966
+tables/TableS11C.csv,Recorded 95% cluster CI (Å),95% uncertainty interval for the RMSD contrast. Read the heading for sampling unit or t method.,display string,angstrom,Shown as recorded. Do not infer additional precision.,"[−0.015718, +0.002184]"
+tables/TableS11D.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS11D.csv,Quantity,"Name of the reported contrast, summary statistic or sensitivity check.",display string,category,Shown as recorded. Do not infer additional precision.,Short-range gain
+tables/TableS11D.csv,Value,"Value for the stated row, including the pair of counts or the RMSD gain and its unit as displayed.",display string,as labelled,Shown as recorded. Do not infer additional precision.,+0.003952 Å
+tables/TableS11D.csv,Interpretation,Condition for the historical diagnostic or its interpretation.,display string,text,Shown as recorded. Do not infer additional precision.,Separation 4–11
+tables/TableS12A.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS12A.csv,Comparison,"Named comparison. For input contrasts use the subtraction shown, with positive values favouring the second term for losses.",display string,category,Shown as recorded. Do not infer additional precision.,"Holdout, both sizes"
+tables/TableS12A.csv,Sampling unit,Unit sampled with replacement or unit of uncertainty for this comparison.,display string,category,Shown as recorded. Do not infer additional precision.,300 clusters
+tables/TableS12A.csv,Draws or method,"Resampling count, seed or distributional method used for the interval.",display string,draws or method,Shown as recorded. Do not infer additional precision.,"10,000, seed 20261215"
+tables/TableS12A.csv,Interpretation,Reported diagnostic value or interpretation of the named result. RMSD is in angstroms and counts refer to proteins.,display string,text,Shown as recorded. Do not infer additional precision.,"Same draws across sizes, inputs and epochs"
+tables/TableS12B.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS12B.csv,Contrast,Name of the comparison. FHS shuffle is perturbed minus original. Both other contrasts are constant minus native.,display string,category,Shown as recorded. Do not infer additional precision.,FHS Δ
+tables/TableS12B.csv,Version,Analysis version or resampling seed. See table notes before selecting a bound.,display string,identifier,Shown as recorded. Do not infer additional precision.,20261107
+tables/TableS12B.csv,Mean,"Named estimate or corresponding lower or upper percentile bound, as headed. Read the subtraction in the row label.",display string,nats,Shown as recorded. Do not infer additional precision.,0.03012382
+tables/TableS12B.csv,95% interval,Named loss contrast. Brackets give 95% limits using the stated resampling unit. An estimate precedes them when supplied.,display string,nats,Shown as recorded. Do not infer additional precision.,"[0.01648988, 0.04422380]"
+tables/TableS12B.csv,Unit,Unit sampled with replacement or unit of uncertainty for this comparison.,display string,category,Shown as recorded. Do not infer additional precision.,cluster
+tables/TableS13A.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS13A.csv,Analysis,"Historical analysis, verification step or selection rule under evaluation.",display string,category,Shown as recorded. Do not infer additional precision.,Pair-track on FHS-512
+tables/TableS13A.csv,Evidence checked,Evidence or scope limit for this row. A negative decision applies to the named historical check.,display string,text,Shown as recorded. Do not infer additional precision.,"All 6,144 regenerated scores matched. Pair counts, positions and distance bins were checked."
+tables/TableS13A.csv,Remaining limitation,Evidence or scope limit for this row. A negative decision applies to the named historical check.,display string,text,Shown as recorded. Do not infer additional precision.,Coverage was limited to these 12 models. The checks included 287 proteins with missing coordinates.
+tables/TableS13B.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS13B.csv,Check,"Historical analysis, verification step or selection rule under evaluation.",display string,category,Shown as recorded. Do not infer additional precision.,Indexing
+tables/TableS13B.csv,Recorded result,Evidence or scope limit for this row. A negative decision applies to the named historical check.,display string,text,Shown as recorded. Do not infer additional precision.,90 of 864 dependencies across five proteins changed.
+tables/TableS13B.csv,Boundary,Evidence or scope limit for this row. A negative decision applies to the named historical check.,display string,text,Shown as recorded. Do not infer additional precision.,Corrected targets and starting structures do not replace historical final coordinates.
+tables/TableS13C.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS13C.csv,Steps,Two optimisation budgets compared in order.,display string,updates,Shown as recorded. Do not infer additional precision.,100→300
+tables/TableS13C.csv,Method,A has an objective in squared angstroms. B has a dimensionless weighted objective. Compare changes within a method.,display string,category,Shown as recorded. Do not infer additional precision.,A
+tables/TableS13C.csv,n,Number of optimisation components for this method and step comparison.,display string,components,Shown as recorded. Do not infer additional precision.,480
+tables/TableS13C.csv,"Relative change, median / p90",Median then 90th percentile of relative objective change.,display string,ratio,Shown as recorded. Do not infer additional precision.,3.422e-03 / 1.302e-02
+tables/TableS13C.csv,"Rigid RMSD, median / p90 (Å)",Median then 90th percentile of rigid-alignment discrepancy.,display string,angstrom,Shown as recorded. Do not infer additional precision.,2.8021 / 6.8761
+tables/TableS13C.csv,Passed,Whether the entire set of historical stopping criteria was met.,display string,decision,Shown as recorded. Do not infer additional precision.,no
+tables/TableS13D.csv,row,One-based display order within this file only.,integer,index,Required,1
+tables/TableS13D.csv,Filter,"Historical analysis, verification step or selection rule under evaluation.",display string,category,Shown as recorded. Do not infer additional precision.,Initial combinations
+tables/TableS13D.csv,Role pairs,Number of eligible role pairs or distinct seed blocks at the indicated filter.,display string,pairs or blocks,Shown as recorded. Do not infer additional precision.,1440
+tables/TableS13D.csv,Seed blocks,Number of eligible role pairs or distinct seed blocks at the indicated filter.,display string,pairs or blocks,Shown as recorded. Do not infer additional precision.,144
+tables/TableS13D.csv,Proteins,"Number of eligible chains or proteins, without multiplying by seeds.",display string,observations,Shown as recorded. Do not infer additional precision.,48
+figures/Figure2.csv,set,FHS-512 is the historical evaluation. Holdout is the separate set of 300 chains. Neither denotes the earlier recent-PDB set.,text,category,Required,FHS-512
+figures/Figure2.csv,endpoint,"20, 40 or change (epoch 40 contrast minus epoch 20 contrast).",text,category,Required,20
+figures/Figure2.csv,estimate,Constant minus native loss at each endpoint or the paired change when endpoint equals change.,decimal,nats,Required,0.03012382171841132
+figures/Figure2.csv,low95,Lower 2.5th percentile from the paired resamples.,decimal,nats,Required,0.016489880348257546
+figures/Figure2.csv,high95,Upper 97.5th percentile from the paired resamples.,decimal,nats,Required,0.04422380048257225
+figures/Figure3_AB.csv,set,FHS-512 is the historical evaluation. Holdout is the separate set of 300 chains. Neither denotes the earlier recent-PDB set.,text,category,Required,FHS-512
+figures/Figure3_AB.csv,row,One-based plotting order within set. Not a rank.,integer,index,Required,1
+figures/Figure3_AB.csv,D_nats,Mean change in sequence advantage (epoch 40 minus epoch 20). A negative value denotes a decline.,decimal,nats,Required,0.0170564386579725
+figures/Figure3_AB.csv,sample_id,Chain key added by matching saved order and exact D to the analysis records.,text,identifier,Required,PDB__1A04__chA__867a98137b92
+figures/Figure3_C.csv,set,FHS-512 is the historical evaluation. Holdout is the separate set of 300 chains. Neither denotes the earlier recent-PDB set.,text,category,Required,FHS-512
+figures/Figure3_C.csv,seed,Recorded training seed shared across both endpoints.,integer,identifier,Required,20261023
+figures/Figure3_C.csv,D_nats,Mean change in sequence advantage (epoch 40 minus epoch 20). A negative value denotes a decline.,decimal,nats,Required,-0.051014748324329666
+figures/FigureS2.csv,family,P1 compares constant minus native on FHS. P2 is frozen shuffle minus original on FHS. P3 compares constant minus native on the historical recent-PDB set.,text,category,Required,P1_FHS_fullAA_constant
+figures/FigureS2.csv,sample_id,Historical protein or chain identifier. The FHS proteins recur across P1 and P2.,text,identifier,Required,PDB__1A04__chA__867a98137b92
+figures/FigureS2.csv,mean_difference,Mean of the named difference. Positive favours native or the original input.,decimal,nats,Required,0.0038208166758220883
+figures/FigureS3_points.csv,family,P1 compares constant minus native on FHS. P2 is frozen shuffle minus original on FHS. P3 compares constant minus native on the historical recent-PDB set.,text,category,Required,P1_FHS_fullAA_constant
+figures/FigureS3_points.csv,seed,Recorded seed or inferred label for P3. P3 rows are displayed as passes 1 to 3 in source order.,text,identifier,Required,20261023
+figures/FigureS3_points.csv,mean_difference,Mean of the named difference. Positive favours native or the original input.,decimal,nats,Required,0.02096854
+figures/FigureS3_points.csv,seed_identity,RECORDED indicates a seed record. INFERRED means the three passes cannot be identified as separate training seeds.,text,provenance,Required,RECORDED_SEED_COLUMN
+figures/FigureS3_intervals.csv,family,P1 compares constant minus native on FHS. P2 is frozen shuffle minus original on FHS. P3 compares constant minus native on the historical recent-PDB set.,text,category,Required,P1_FHS_fullAA_constant
+figures/FigureS3_intervals.csv,mean,Mean of the named difference. Positive favours native or the original input.,decimal,nats,Required,0.030123821718411319
+figures/FigureS3_intervals.csv,ci_low,Lower percentile limit. Resample historical isolation groups for P1 and P2 and chains for P3.,decimal,nats,Required,0.016489880348257546
+figures/FigureS3_intervals.csv,ci_high,Upper percentile limit under the same sampling rule.,decimal,nats,Required,0.044223800482572267
+figures/FigureS3_intervals.csv,n,Number of proteins or chains contributing to the estimate.,integer,chains,Required,512
+figures/FigureS4.csv,protein,PDB entry or the combined row Other 43. Each of the latter has the same pattern.,text,identifier,Required,1QGP
+figures/FigureS4.csv,affected,"Of 18 per protein, how many depended on the corrected index. Multiply the last row by 43 when summing.",integer,outputs per protein,Required,18
+figures/FigureS5.csv,eta,Archived matching tolerance applied after the NLL filters. Use the four recorded settings in Note C. These values are not estimates of an effect.,decimal,tolerance,Required,0.001
+figures/FigureS5.csv,matched,"At least one qualifying within-protein, within-seed match. Minimum required was 24.",integer,proteins,Required,6
+figures/FigureS6.csv,protein,Representative entry in the historical calibration subset.,text,PDB identifier,Required,1QGP
+figures/FigureS6.csv,sumQ,Minimum summed common support over the 24 loss × distance cells across six native outputs and three repeats. Threshold 32.,integer,support count,Required,374
+figures/FigureS7.csv,row,"One-based position in the historical FigureS4_data.csv, excluding header.",integer,index,Required,1
+figures/FigureS7.csv,method,A uses squared angstroms and B is dimensionless. Keep scales separate.,text,category,Required,A
+figures/FigureS7.csv,sid,"Historical protein identifier. The 1QGP group also had corrected targets, weights and starting references.",text,identifier,Required,PDB__1AP5__chA__8a893351bd35
+figures/FigureS7.csv,label,"Unmodified or the archived edit size and pair class (short, long or random).",text,category,Required,unmodified
+figures/FigureS7.csv,steps,Recorded number of outer optimisation steps.,integer,updates,Required,100
+figures/FigureS7.csv,abs_delta,Magnitude of direct final objective minus recorded step return. Zero is a measured zero. Only plotting applies a floor of 1e-18.,decimal,A squared angstroms or B dimensionless,Required,0.005608144397530879
+FILES.csv,path,File path relative to this package root. Paths use forward slashes.,text,metadata,Required,tables/Table1.csv
+FILES.csv,description,Meaning of the field or purpose of the listed file.,text,metadata,Required,"Data partitions, training budgets and evaluation roles. See TABLE_NOTES.md under Table 1."
+FILES.csv,manuscript,Location in the manuscript or supplement. S numbers inside table references identify supplementary tables.,text,metadata,Required,Table 1
+FILES.csv,grain,"What one row represents, or type of non-tabular file.",text,metadata,Required,One data partition or training set
+FILES.csv,key,"Column names that together uniquely identify a row, separated by spaces.",text,metadata,"Not applicable is used for documentation, inventories and code.",row
+FILES.csv,records,Number of data rows excluding the header.,integer,rows,"Blank for documentation, inventories and code.",7
+FIELDS.csv,path,File path relative to this package root. Paths use forward slashes.,text,metadata,Required,tables/Table1.csv
+FIELDS.csv,field,Exact CSV header for the current file.,text,metadata,Required,row
+FIELDS.csv,description,Meaning of the field or purpose of the listed file.,text,metadata,Required,One-based display order within this file only.
+FIELDS.csv,type,Storage or interpretation type. Read identifiers as strings.,text,metadata,Required,integer
+FIELDS.csv,unit,"Physical unit, counting unit or label type.",text,metadata,Required,index
+FIELDS.csv,missing,"How to read blanks, dashes or unreported values.",text,metadata,Required,Required
+FIELDS.csv,example,One example cell shown for interpretation.,text,metadata,Required,1

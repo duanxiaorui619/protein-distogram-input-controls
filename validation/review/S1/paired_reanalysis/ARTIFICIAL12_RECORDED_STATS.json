@@ -1,0 +1,114 @@
+{
+  "created": "2026-11-06T00:10:56.861790+08:00",
+  "n_structures_in_registry": 532,
+  "n_results_loaded": 532,
+  "n_outputs_expected": 48,
+  "n_outputs_with_all_results": 48,
+  "match": {
+    "n_triples": 144,
+    "n_qualified": 144,
+    "n_arms": 432
+  },
+  "primary": {
+    "endpoint": "D = G_long - G_short, G = RMSD_mirror(uncorr V2) - RMSD_mirror(corrected V2 arm)",
+    "unit": "protein cluster",
+    "n_clusters": 12,
+    "mean_D_pairtrack": -0.00496550564300263,
+    "sd_D_pairtrack": 0.016868968337092057,
+    "median_D_pairtrack": 0.0012949769492689197,
+    "min_D": -0.05297718477424023,
+    "max_D": 0.006657006448895331,
+    "n_positive": 8,
+    "n_zero": 0,
+    "n_negative": 4,
+    "bootstrap": {
+      "n": 5000,
+      "rng_seed": 20261105,
+      "mean_ci95": [
+        -0.015717741097664998,
+        0.00218376736094175
+      ],
+      "note": "paired cluster bootstrap over 12 protein clusters"
+    },
+    "mean_G_short": 0.003952108791414795,
+    "mean_G_long": -0.0010133968515878351,
+    "mean_G_random": 0.0002274196521580295,
+    "base": {
+      "mean_D": 0.0015133330794352912,
+      "sd": 0.006140773283223179,
+      "n_positive": 6,
+      "n_negative": 6,
+      "mean_ci95": [
+        -0.001687122393903139,
+        0.004888790943925709
+      ],
+      "mean_G_short": -0.00014636539272242869,
+      "mean_G_long": 0.0013669676867128623,
+      "mean_G_random": 0.0010367444212202592
+    },
+    "rigid_sensitivity": {
+      "mean_D_rigid": -0.006174479566783791,
+      "n_positive": 7,
+      "n_negative": 5
+    },
+    "v1_baseline": {
+      "mean_V1_rmsd": 12.64665131276071,
+      "mean_uncorrected_rmsd": 14.236912892869706,
+      "mean_V1_improvement": -1.5902615801089992,
+      "note": "V1 is a stopping-adjustment baseline only; not mixed into G"
+    }
+  },
+  "composition": {
+    "short": {
+      "n_selected": 4608,
+      "n_short_layer": 4608,
+      "n_medium_layer": 0,
+      "n_long_layer": 0,
+      "mean_true_dist_A": 13.28748560617914,
+      "mean_p_true": 0.07752257676072889,
+      "mean_nll_before": 3.1225165146366822,
+      "mean_nll_after": 3.035795057992193,
+      "mean_gain_nats": 0.08672145664448881
+    },
+    "long": {
+      "n_selected": 4608,
+      "n_short_layer": 0,
+      "n_medium_layer": 0,
+      "n_long_layer": 4608,
+      "mean_true_dist_A": 22.998614036471352,
+      "mean_p_true": 0.025606731098904767,
+      "mean_nll_before": 3.829128129111456,
+      "mean_nll_after": 3.446210947338825,
+      "mean_gain_nats": 0.38291718177263095
+    },
+    "random": {
+      "n_selected": 4608,
+      "n_short_layer": 617,
+      "n_medium_layer": 818,
+      "n_long_layer": 3173,
+      "mean_true_dist_A": 21.289272506788024,
+      "mean_p_true": 0.03333859828742972,
+      "mean_nll_before": 3.7238726396346413,
+      "mean_nll_after": 3.5098715066311996,
+      "mean_gain_nats": 0.2140011330034412
+    }
+  },
+  "overlap_summary": {
+    "n_triples": 144,
+    "n_with_any_overlap": 0,
+    "mean_short_long": 0.0,
+    "mean_short_random": 0.11805555555555555,
+    "mean_long_random": 0.2013888888888889,
+    "mean_all_three": 0.0
+  },
+  "not_executed": [
+    "common-support structural sensitivity",
+    "fixed-weight stress second method",
+    "V3",
+    "strength/k/delta/lambda/kernel scans",
+    "natural structural validation",
+    "independent test",
+    "any A1 operation"
+  ],
+  "missing_results": []
+}

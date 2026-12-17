@@ -1,15 +1,13 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite the paper and the archived release."
-title: "Code and saved scalar data for: How evaluation choices reshape input-control contrasts in protein distograms"
+message: "Please cite the exact commit used. The earlier v1.0.1 archive (10.5281/zenodo.24051170) predates the validation study."
+title: "Data and code for How Training Endpoints and the Aggregation of Calibration Errors Affect Protein Distogram Evaluation"
 type: software
 authors:
   - family-names: Duan
     given-names: Rui
     orcid: "https://orcid.org/0009-0002-4968-3546"
     affiliation: "College of Chemistry, Beijing Normal University, Beijing, China"
-repository-code: "https://github.com/REPLACE-WITH-ACCOUNT/protein-distogram-input-controls"
-version: "1.0.0"
-date-released: "2026-11-08"
+repository-code: "https://github.com/duanxiaorui619/protein-distogram-input-controls"
 license: MIT
 keywords:
   - protein distance prediction

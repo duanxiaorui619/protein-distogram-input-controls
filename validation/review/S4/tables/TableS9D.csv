@@ -1,0 +1,9 @@
+﻿row,Seed,Aggregation,Native,Constant,Δ,Lower ECE
+1,20261023,Pooled,0.004699,0.000992,−0.003707,Constant
+2,20261023,Per protein,0.010217,0.013336,+0.003120,Native
+3,20261024,Pooled,0.002965,0.001238,−0.001726,Constant
+4,20261024,Per protein,0.009422,0.013105,+0.003683,Native
+5,20261025,Pooled,0.000538,0.001025,+0.000487,Native
+6,20261025,Per protein,0.009105,0.013291,+0.004186,Native
+7,Mean,Pooled,0.002734,0.001085,−0.001649,Constant
+8,Mean,Per protein,0.009581,0.013244,+0.003663,Native

@@ -1,0 +1,9 @@
+﻿row,Stage,Number,Reason or unit
+1,Exclusion library,"127,510 / 71,802",Historical entry identifiers / unique sequences
+2,Before retrieval,"5,344 / 1,234 / 2,334",Prior identifier / identical sequence / qualifying alignment
+3,Other exclusions,111 / 2,Sequence criteria / resolution
+4,After retrieval,205 / 2 / 64 / 2,Excess missing positions / too few Cα atoms / nonstandard residues / replacement entries
+5,After clustering,116 / 31,Other members of a cluster / surplus representatives
+6,Selected chains,298 / 2,X-ray / electron microscopy
+7,Positions,"46,548 / 44,727",Full sequence / resolved Cα. Missing positions occurred in 236 chains.
+8,Pairs per model,"3,620,632","337,324 short, 469,740 intermediate and 2,813,568 long-range pairs"

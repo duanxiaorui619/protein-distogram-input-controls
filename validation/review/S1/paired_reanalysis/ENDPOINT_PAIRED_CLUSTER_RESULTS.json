@@ -1,0 +1,97 @@
+{
+  "analysis": "Post-hoc secondary fixed-endpoint paired cluster reanalysis",
+  "model": "pair-track Train1024 90-bin fixed epoch 20 and epoch 40",
+  "effect_definition": "delta_epoch = NLL(constant) - NLL(fullAA); change = delta_epoch40 - delta_epoch20",
+  "n_proteins": 512,
+  "n_clusters": 223,
+  "fixed_training_seeds": [
+    20261023,
+    20261024,
+    20261025
+  ],
+  "seed_averaging": "Within protein before cluster resampling, equal weight for three saved seed effects",
+  "bootstrap": {
+    "replicates": 10000,
+    "generator": "PCG64",
+    "seed": 20261111,
+    "unit": "cluster",
+    "cluster_order": "sorted cluster_id",
+    "quantile_method": "linear",
+    "percentiles": [
+      2.5,
+      97.5
+    ],
+    "estimator": "Sum of sampled cluster effect sums divided by sampled cluster protein counts",
+    "same_cluster_draws_for_both_endpoints_and_change": true,
+    "scope": "Conditional on saved predictors; seeds are averaged and held fixed; pointwise exploratory intervals"
+  },
+  "results": {
+    "delta_epoch20": {
+      "mean": 0.03012382171841132,
+      "ci95": [
+        0.016440528855372425,
+        0.04431256093136022
+      ],
+      "positive_proteins": 366,
+      "negative_proteins": 146,
+      "ties": 0,
+      "per_seed_means": {
+        "20261023": 0.02096853901942574,
+        "20261024": 0.03888998397936423,
+        "20261025": 0.030512942156444005
+      }
+    },
+    "delta_epoch40": {
+      "mean": -0.003959234959135456,
+      "ci95": [
+        -0.029778612976205078,
+        0.018115555040759276
+      ],
+      "positive_proteins": 329,
+      "negative_proteins": 183,
+      "ties": 0,
+      "per_seed_means": {
+        "20261023": -0.030046209304903926,
+        "20261024": 0.008040423815449085,
+        "20261025": 0.010128080612048507
+      }
+    },
+    "delta40_minus_delta20": {
+      "mean": -0.03408305667754677,
+      "ci95": [
+        -0.055992221990233654,
+        -0.016050605417184647
+      ],
+      "positive_proteins": 264,
+      "negative_proteins": 248,
+      "ties": 0,
+      "per_seed_means": {
+        "20261023": -0.05101474832432968,
+        "20261024": -0.030849560163915143,
+        "20261025": -0.020384861544395512
+      }
+    }
+  },
+  "p1_primary_verification": {
+    "published_reference_retained": true,
+    "seed": 20261107,
+    "all_10000_estimates_max_abs_difference": 6.938893903907228e-17,
+    "reference_mean": 0.03012382171841132,
+    "reference_ci95": [
+      0.016489880348257546,
+      0.04422380048257227
+    ]
+  },
+  "input_sha256": {
+    "PER_SEED_ENDPOINT_SCALARS.csv": "9f619c4d071bb4750700497c797c0879fc155f406e1dd4810a065f8cfc28cf16",
+    "FHS512_MANIFEST.csv": "fb67c0f74641cc640380be5ef6aaa88c82203b0e153cf9fafed1f7fa05739676",
+    "P1_E20_REFERENCE_PER_PROTEIN.csv": "779eeb44df1e504a7fa73759db1efc539b0bc76c484cdcee27cd6c78656f33f0",
+    "P1_E20_REFERENCE_BOOTSTRAP.csv": "22246f57d2fed1708bf2fb07dc090da52151d27ffaf7c1a24eeaf54deb9dad1d",
+    "PRIMARY_RESULTS_REFERENCE.csv": "ee21e7782529a116d3d3014c2df966fdbbe6580e435acfea076ad4a02338ae90"
+  },
+  "script_sha256": "79b9ab779def52105612fb4b1a5a33b0e368355365d57ec4278dc56ddd51cafd",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  }
+}

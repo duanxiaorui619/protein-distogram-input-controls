@@ -1,0 +1,134 @@
+{
+  "source_files": [
+    {
+      "path": "archive/phase2/runs_order_controls/shuffle_pairtrack_seed20261023_e20/run_meta.json",
+      "bytes": 734,
+      "sha256": "e1be6eaa6c6d23aa2da43ea13e611f11f8c91d1728d6e8cf962b464a673b3feb"
+    },
+    {
+      "path": "archive/phase2/runs_order_controls/shuffle_pairtrack_seed20261023_e20/eval_fhs.json",
+      "bytes": 195506,
+      "sha256": "03fcb7d557e37f4088aea063136e27f4528f53b5c64f216eccc77ee2c2516038"
+    },
+    {
+      "path": "archive/phase2/runs_order_controls/shuffle_pairtrack_seed20261024_e20/run_meta.json",
+      "bytes": 734,
+      "sha256": "00c3b6e21edfd873a9ddb3741304d62159a2a4fa5ac728e2928fffd9f1de8111"
+    },
+    {
+      "path": "archive/phase2/runs_order_controls/shuffle_pairtrack_seed20261024_e20/eval_fhs.json",
+      "bytes": 195194,
+      "sha256": "08c3171a304fbffe8ecef1b3d48fb86985d2b8cedabb74035a7e842f45709535"
+    },
+    {
+      "path": "archive/phase2/runs_order_controls/shuffle_pairtrack_seed20261025_e20/run_meta.json",
+      "bytes": 733,
+      "sha256": "275d66947b35325d215ab6c114afd47143d1756d0b5648cf436d483b73714920"
+    },
+    {
+      "path": "archive/phase2/runs_order_controls/shuffle_pairtrack_seed20261025_e20/eval_fhs.json",
+      "bytes": 195205,
+      "sha256": "ff0e6043342d3ec3e67b7d445f9c75ba9f24f9777adb35de3c9eb61c220adb36"
+    },
+    {
+      "path": "archive/phase2/ORDER_CONTROLS_RESULTS.json",
+      "bytes": 4113,
+      "sha256": "960f997e5d273594a19f41e7b41332f43302d709d00d8b7a1d64d3771f2c859c"
+    }
+  ],
+  "run_metadata": [
+    {
+      "variant": "pairtrack",
+      "mode": "fullAA",
+      "seed": 20261023,
+      "budget": 20,
+      "device": "cuda",
+      "params": 203597,
+      "base_params": 88362,
+      "eval_every": 5,
+      "best_dev": null,
+      "shuffle_order": true,
+      "train_manifest": "archive/phase2/data/train1024_manifest.json",
+      "train_n": 1024,
+      "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+      "dev_n": 66,
+      "bins": 90,
+      "dropout": 0.0,
+      "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+      "created": "2026-11-01T01:34:45.731184+08:00",
+      "runtime_seconds": 1536.3416728973389,
+      "torch": "2.5.0+cu124",
+      "cuda": true
+    },
+    {
+      "variant": "pairtrack",
+      "mode": "fullAA",
+      "seed": 20261024,
+      "budget": 20,
+      "device": "cuda",
+      "params": 203597,
+      "base_params": 88362,
+      "eval_every": 5,
+      "best_dev": null,
+      "shuffle_order": true,
+      "train_manifest": "archive/phase2/data/train1024_manifest.json",
+      "train_n": 1024,
+      "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+      "dev_n": 66,
+      "bins": 90,
+      "dropout": 0.0,
+      "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+      "created": "2026-11-01T06:05:33.313849+08:00",
+      "runtime_seconds": 2459.3316147327423,
+      "torch": "2.5.0+cu124",
+      "cuda": true
+    },
+    {
+      "variant": "pairtrack",
+      "mode": "fullAA",
+      "seed": 20261025,
+      "budget": 20,
+      "device": "cuda",
+      "params": 203597,
+      "base_params": 88362,
+      "eval_every": 5,
+      "best_dev": null,
+      "shuffle_order": true,
+      "train_manifest": "archive/phase2/data/train1024_manifest.json",
+      "train_n": 1024,
+      "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+      "dev_n": 66,
+      "bins": 90,
+      "dropout": 0.0,
+      "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+      "created": "2026-11-01T12:15:05.677737+08:00",
+      "runtime_seconds": 2404.954407453537,
+      "torch": "2.5.0+cu124",
+      "cuda": true
+    }
+  ],
+  "field_pointers": {
+    "scalar": "eval_fhs.json:per_protein[sample_id].macro_NLL, split=fhs",
+    "training": "run_meta.json:shuffle_order=true,variant=pairtrack,mode=fullAA,budget=20,train_n=1024,bins=90,params=203597",
+    "historical": "ORDER_CONTROLS_RESULTS.json:results.e20.shuffled_minus_fullAA_pairtrack"
+  },
+  "native_source": {
+    "path": "archive/PER_SEED_ENDPOINT_SCALARS.csv",
+    "sha256": "9f619c4d071bb4750700497c797c0879fc155f406e1dd4810a065f8cfc28cf16"
+  },
+  "checks": {
+    "n_proteins": 512,
+    "n_clusters": 223,
+    "seeds": [
+      20261023,
+      20261024,
+      20261025
+    ],
+    "n_paired_rows": 1536,
+    "same_sample_ids": true,
+    "same_total_eligible_pairs": true,
+    "score_matches_band_macro": true,
+    "point_matches_historical_to_1e12": true
+  },
+  "interpretation": "Separately trained shuffled-input and native-input predictors evaluated on native sequences."
+}

@@ -1,0 +1,48 @@
+{
+  "pairtrack": {
+    "n_proteins": 512,
+    "mean_fullAA_minus_constant": 0.043705806490647946,
+    "recorded_paired_protein_ci95": [
+      -0.05732624615205731,
+      0.14478436466486336
+    ],
+    "recorded_seed_level": {
+      "n_seeds": 3,
+      "per_seed": [
+        -0.19927272119619338,
+        0.2646906163841345,
+        0.06569952428400257
+      ],
+      "mean": 0.04370580649064789,
+      "sd": 0.23276229800259665,
+      "ci95_t": [
+        -0.5345077958730162,
+        0.6219194088543121
+      ],
+      "note": "Two-sided 95% t interval (df=2) over seed-level mean differences; reflects seed-to-seed training variability, not protein sampling."
+    }
+  },
+  "base": {
+    "n_proteins": 512,
+    "mean_fullAA_minus_constant": -0.13890311338434633,
+    "recorded_paired_protein_ci95": [
+      -0.23546235423885592,
+      -0.04297203769663417
+    ],
+    "recorded_seed_level": {
+      "n_seeds": 3,
+      "per_seed": [
+        -0.4428330767849786,
+        0.18670227824137,
+        -0.16057854160943058
+      ],
+      "mean": -0.13890311338434638,
+      "sd": 0.31532690806303426,
+      "ci95_t": [
+        -0.9222185772628176,
+        0.6444123504941249
+      ],
+      "note": "Two-sided 95% t interval (df=2) over seed-level mean differences; reflects seed-to-seed training variability, not protein sampling."
+    }
+  }
+}

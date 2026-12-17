@@ -1,0 +1,8 @@
+﻿row,Input,Parameters,NLL,Difference [95% CI],Unit
+1,Native,"203,597",3.5847,Reference,—
+2,Constant,"203,597",3.6148,"+0.0301 [+0.0166, +0.0442]",Cluster
+3,Matched composition,"203,597",3.5948,"+0.0101 [−0.0001, +0.0192]",Cluster
+4,Matched position,"203,597",3.6143,"+0.0296 [+0.0159, +0.0439]",Cluster
+5,Unmatched composition,Not matched,3.5922,"+0.0075 [−0.0035, +0.0179]",Protein
+6,Unmatched position,Not matched,3.6143,"+0.0295 [+0.0182, +0.0409]",Protein
+7,Shuffled training,"203,597",3.5925,"+0.0078 [−0.0014, +0.0159]",Protein

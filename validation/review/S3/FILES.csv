@@ -1,0 +1,12 @@
+﻿path,description,manuscript,grain,key,records
+samples.csv,Evaluation membership and pair eligibility. The 812 chains have different resampling groups in FHS and the holdout.,"Table 1, S2–S5, S9, S13",One evaluated chain,sample_id,812
+membership.csv,Membership after the pre-training correction. Use segment and position to recover each manifest in order.,"Table 1, S1, S2, S4",One training or development entry,segment position,1602
+scores.csv,"Band losses and protein scores. There are 19,488 scores for 812 chains. Link sample_id to samples.csv and use score_id to select a single score.","Tables 2, S1, S3–S5. Figures 2–3",One chain × model × training size × seed × epoch × input,score_id,19488
+contact_bins.csv,"Holdout calibration at epoch 20. Each of 3,600 scores contributes ten rows. Link score_id to scores.csv and use score_id plus bin to identify one of the 36,000 rows.",Table 3 and S9D–E,"One holdout score at epoch 20 × probability bin, including empty bins",score_id bin,36000
+intervals.csv,"Reference point estimates and paired cluster intervals at full precision. Use as check values, not inputs to estimation.","Table 2, S4C, S5C. Figure 2",One contrast and evaluation setting,dataset model train_n contrast,13
+calibration.csv,Expected calibration error (ECE) of the contact marginal for the new holdout only. Lower is better.,Table 3 and S9D–E,One training size × seed or mean × aggregation rule,train_n seed aggregation,16
+strata.csv,Descriptive summaries by release date or resolution. Each partition covers the same holdout. Never add counts across the two partitions.,S2C,One training size and subgroup,train_n subgroup,8
+verify.py,"Offline analysis from saved band losses and probability-bin sufficient statistics. Prints endpoints, intervals, direction counts and calibration.","Tables 2–3, S2C, S3–S5 and S9D–E",Python script,Not applicable,
+README.md,"Start here for prerequisites, formulas, worked example and limits.",All,One document,Not applicable,
+FILES.csv,File-level index. Key columns are space-separated and jointly unique. Empty counts denote documentation or code.,All,One document,Not applicable,
+FIELDS.csv,Column definitions for each scientific CSV. Examples are individual cells. Empty fields follow the stated rule.,All,One document,Not applicable,

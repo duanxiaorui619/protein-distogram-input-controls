@@ -1,0 +1,19 @@
+﻿path,description,key,records,sha256
+FIELDS.csv,Field definitions for this package. Unique by relative path and field. Examples show stored representations.,path + field,46,082aa7fc5be3b60380ddc6d296e47c10eaeea81328659e1111741d877ab00cbd
+FILES.csv,Inventory including documentation and code. One path per file. Its own digest is deliberately empty.,path,18,
+README.md,"Reviewer guide, directions of comparison, number crosswalk, limits and offline verification.",whole file,,57eb991b3fdf6f2e1aa9067b9d27e96ce57d76fd3314338409024b7b52c59960
+figure_sources/Figure 1.svg,Historical architecture drawing. See current Figure 1 and Supplementary Figure S1 for revised diagrams.,whole file,,7fa561c841a62bf94ef26f520777c4b54b24c2f0521e9a53436b00b2c48edc3c
+figure_sources/Figure 2.svg,"Historical distributions of three contrasts, now shown in Supplementary Figure S2.",whole file,,25f1664cba401c338155935272f4b7280441183bbe575427b6513add93b29249
+figure_sources/Figure 3.svg,"Historical points for recorded seeds and inferred passes, now in Supplementary Figure S3.",whole file,,4681d9bb7b2553b5912d317407f0de963d9b5da0e1a000241ea7a0a7bf7ceec7
+figure_sources/Figure S4.svg,"Historical objective discrepancies for two methods, now in Supplementary Figure S7.",whole file,,e20f4dd124638d8b05d61ac6f620bc141e6b1c5d76b213314e8ed5a85fe48132
+figure_sources/README.md,Local guide to the historical subdirectory and current documentation.,whole file,,bd908fcb59729cb0288a1bfec88d9a724f2b683d6f647103a79e0b94214866b5
+figure_sources/build_figures.py,Earlier two-figure layout and helpers for historical artwork. May write artwork and diagnostics.,whole file,,805f82d8df0d2718464eadcb11ed5b9c8cbc0794b368f6b991f753d229fb75fa
+figure_sources/build_large_font_figures.py,Historical enlarged artwork builder for Figures 1–3 and S4. Writes artwork and diagnostics.,whole file,,e6dbd09481c48fe3a2a0d325749b878aafa88b0522f19df24f95f348fc56199f
+figure_sources/figure_canvas.py,Local vector and text layout routines with Arial font access. Font directory setting renamed FIGURE_FONT_DIR.,whole file,,a35d3211209f3074f5296eb85ed8bdc3a3d4b155b2bbc449602934b7bb1faf09
+figure_sources/model_source_evidence.py,Historical model definitions for static examination of the architecture. Not required to check figure data.,whole file,,e008675275549ce508767018254ca1d28e82a2de415fbe7580335074e5527cf2
+figure_sources/requirements.txt,Historical dependencies for the archived programs only. The portable verifier needs none of them.,whole file,,bb022b7df444d4b2bb01b88fbb227b23c6f9102cc7296f1f6c81313a9e9cbd83
+figure_sources/source_data/Figure2_data.csv,One mean contrast per family and protein or chain. The constant Figure 1 tag is stale. This file supplied historical Figure 2.,family + sample_id,1324,6d0b6196ee8d5ef763f19d68948254019544b19bdfa43b014ad36d387b4be27b
+figure_sources/source_data/Figure3_seed_data.csv,"One historical seed or inferred pass mean in a family, rounded to eight decimals.",family + seed,9,4eb9b4ec46215d83571b75cb8f025b15a274152fe00d79ae4b75b9c057c3bb9e
+figure_sources/source_data/FigureS4_data.csv,"One objective comparison component. Method, sample, label and step count repeat. Component identities cannot be recovered from these columns alone.",physical data row number,2016,cf8da9c5f4cac3da817bd2ea1f5c9e4369fdd5fbdd4c4b7b93c362f341656d30
+figure_sources/source_data/PRIMARY_RESULTS.csv,One historical family estimate and interval. P1 and P2 share proteins. P3 uses historical recent-PDB chains.,family,3,ee21e7782529a116d3d3014c2df966fdbbe6580e435acfea076ad4a02338ae90
+verify.py,Independent standard-library verifier for this package. Reads local files and prints checks.,whole file,,9694c2e04a12cb7b6f2f56b889b8078d38c99cd24150df3914c3d504c6414eee

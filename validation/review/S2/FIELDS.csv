@@ -1,0 +1,47 @@
+﻿path,field,description,unit,type,example,missing
+figure_sources/source_data/Figure2_data.csv,figure,"Retained mislabel. The recorded value Figure 1 refers here to historical Figure 2, now Supplementary Figure S2. Use family, not this tag, to select the contrast.",identifier,string,Figure 1,No missing value expected.
+figure_sources/source_data/Figure2_data.csv,family,Historical comparison key. P1 and P3 are input contrasts. P2 is frozen whole-sequence shuffling.,identifier,string,P1_FHS_fullAA_constant,No missing value expected.
+figure_sources/source_data/Figure2_data.csv,sample_id,Archived protein or chain key. Match the entire string across files.,identifier,string,PDB__1A04__chA__867a98137b92,No missing value expected.
+figure_sources/source_data/Figure2_data.csv,mean_difference,Constant minus native at epoch 20 (P1/P3) or frozen shuffle minus original (P2) for this record. See the file inventory for the averaging unit.,nats,number,0.0038208166758220883,No missing value expected.
+figure_sources/source_data/Figure3_seed_data.csv,family,Historical comparison key. P1 and P3 are input contrasts. P2 is frozen whole-sequence shuffling.,identifier,string,P1_FHS_fullAA_constant,No missing value expected.
+figure_sources/source_data/Figure3_seed_data.csv,seed,"Training seed or, only for P3, inferred saved-pass label. Lists identify the fixed runs.",identifier,string,20261023,No missing value expected.
+figure_sources/source_data/Figure3_seed_data.csv,mean_difference,Constant minus native at epoch 20 (P1/P3) or frozen shuffle minus original (P2) for this record. See the file inventory for the averaging unit.,nats,number,0.02096854,No missing value expected.
+figure_sources/source_data/Figure3_seed_data.csv,seed_identity,Evidence for a recorded training seed or a pass inferred from saved order.,identifier,string,RECORDED_SEED_COLUMN,No missing value expected.
+figure_sources/source_data/FigureS4_data.csv,figure,Historical artwork tag. Figure S4 corresponds to current Supplementary Figure S7.,identifier,string,Figure S4,No missing value expected.
+figure_sources/source_data/FigureS4_data.csv,method,Objective method A (squared angstroms) or B (dimensionless).,metadata,string,A,No missing value expected.
+figure_sources/source_data/FigureS4_data.csv,sid,Calibration chain identifier. Repeated components share this value.,identifier,string,PDB__1AP5__chA__8a893351bd35,No missing value expected.
+figure_sources/source_data/FigureS4_data.csv,label,Saved intervention code for the component. The suffix names the pair-selection arm.,identifier,string,unmodified,No missing value expected.
+figure_sources/source_data/FigureS4_data.csv,steps,Number of outer optimisation steps.,steps,integer,100,No missing value expected.
+figure_sources/source_data/FigureS4_data.csv,abs_delta,Absolute objective gap between direct final-coordinate evaluation and the saved step return. References also changed for 1QGP.,"A: Å², B: dimensionless",number,0.005608144397530879,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,family,Historical comparison key. P1 and P3 are input contrasts. P2 is frozen whole-sequence shuffling.,identifier,string,P1_FHS_fullAA_constant,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,mean,Constant minus native at epoch 20 (P1/P3) or frozen shuffle minus original (P2) for this record. See the file inventory for the averaging unit.,nats,number,0.030123821718411319,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,ci_low,Lower 2.5th percentile of the paired estimates.,nats,number,0.016489880348257546,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,ci_high,Upper 97.5th percentile of the paired estimates.,nats,number,0.044223800482572267,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,n,Number of proteins or chains represented by this estimate.,count,integer,512,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,n_clusters,Number of historical isolation groups for FHS (P1 and P2). The P3 cell is blank because the historical recent-PDB set lacks cluster labels.,count,integer,223,Cluster membership unavailable for P3.
+figure_sources/source_data/PRIMARY_RESULTS.csv,n_seeds,"Number of saved training seeds or, for historical recent-PDB, inferred passes.",count,integer,3,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,interval_type,Name of the resampling procedure.,metadata,string,paired cluster percentile bootstrap,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,interval_condition,Conditions held fixed for the reported interval. The generic P3 wording refers to inferred passes.,metadata,string,conditional on saved three-seed-mean predictions,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,n_positive,Number of individual contrasts above zero in the stated direction.,count,integer,366,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,n_negative,Number of individual contrasts below zero in the stated direction.,count,integer,146,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,n_zero,Number of individual contrasts exactly equal to zero.,count,integer,0,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,seed_sd,Sample standard deviation of the three recorded seed or inferred pass means.,nats,number,0.0089670568415449407,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,seed_min,Smallest seed or pass mean.,nats,number,0.020968539019425719,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,seed_max,Largest seed or pass mean.,nats,number,0.038889983979364287,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,units,Unit of measurement or sampling unit as specified by the enclosing record.,metadata,string,nats,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,status,Historical analysis status. The study hierarchy has since changed.,metadata,string,CURRENT_TABLE_RECALC_AND_NEW_POSTHOC_CI,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,bootstrap_version,Historical recomputation identifier for these stored intervals.,identifier,string,MREV_20261107,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,source,Original source locator or field pointer. It need not resolve in this package.,identifier,string,data/P2_PER_PROTEIN_AUDIT.csv,No missing value expected.
+figure_sources/source_data/PRIMARY_RESULTS.csv,source_sha256,"SHA-256 of the original source bytes, which may be external to this copy.",identifier,string,96ce3a15ed839d26aec74c669ca429b489aa4fbfc7ea144ced4177fb8592a845,No missing value expected.
+FILES.csv,path,Slash-separated path relative to this package root.,metadata,text,README.md,Non-CSV counts and the self-digest are empty. Other cells are required.
+FILES.csv,description,File purpose or field definition.,metadata,text,See column,Non-CSV counts and the self-digest are empty. Other cells are required.
+FILES.csv,key,Record key or file-level scope.,metadata,text,See column,Non-CSV counts and the self-digest are empty. Other cells are required.
+FILES.csv,records,"CSV record count, excluding the header.",rows,integer or blank,512,Non-CSV counts and the self-digest are empty. Other cells are required.
+FILES.csv,sha256,"Digest of the review copy, except the inventory itself.",metadata,text,See column,Non-CSV counts and the self-digest are empty. Other cells are required.
+FIELDS.csv,path,Slash-separated path relative to this package root.,metadata,text,README.md,Non-CSV counts and the self-digest are empty. Other cells are required.
+FIELDS.csv,field,Column name or nested key path. Brackets mark list elements.,metadata,text,sample_id,Non-CSV counts and the self-digest are empty. Other cells are required.
+FIELDS.csv,description,File purpose or field definition.,metadata,text,See column,Non-CSV counts and the self-digest are empty. Other cells are required.
+FIELDS.csv,unit,Measurement unit or nonnumeric category.,metadata,text,See column,Non-CSV counts and the self-digest are empty. Other cells are required.
+FIELDS.csv,type,Stored or interpreted value type.,metadata,text,See column,Non-CSV counts and the self-digest are empty. Other cells are required.
+FIELDS.csv,example,Illustrative observed value or shortened example.,metadata,text,See column,Non-CSV counts and the self-digest are empty. Other cells are required.
+FIELDS.csv,missing,Interpretation of absent values.,metadata,text,See column,Non-CSV counts and the self-digest are empty. Other cells are required.

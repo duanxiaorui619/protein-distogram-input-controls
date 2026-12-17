@@ -1,0 +1,6 @@
+﻿row,Release,Resolution (Å),Screened,Retrieved,Eligible,Clusters / kept
+1,Later,≤2.5,105,30,19,16 / 16
+2,Earlier,≤2.5,"9,640",690,428,315 / 284
+3,Later,>2.5 to 3.0,0,0,0,0 / 0
+4,Earlier,>2.5 to 3.0,0,0,0,0 / 0
+5,All,≤3.0,"9,745",720,447,331 / 300

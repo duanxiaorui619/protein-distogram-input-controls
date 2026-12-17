@@ -1,0 +1,11 @@
+﻿row,Quantity,Value,Interpretation
+1,Short-range gain,+0.003952 Å,Separation 4–11
+2,Long-range gain,−0.001013 Å,Separation ≥24
+3,Random gain,+0.000227 Å,All eligible pairs
+4,Long minus short SD,0.016869 Å,Across 12 proteins
+5,Positive / negative,8 / 4,Direction of the protein contrast
+6,"Most negative, 2G8H",−0.052977 Å,Retained in the mean
+7,Without 2G8H,−0.000601 Å,Sensitivity check only
+8,"Largest positive, 1QGP",+0.006657 Å,Retained in the mean
+9,Rigid alignment only,−0.006174 Å,"Same coordinates, rescored"
+10,Initial / optimised RMSD,12.64665 / 14.23691 Å,Unedited stopping comparison

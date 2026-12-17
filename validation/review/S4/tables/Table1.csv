@@ -1,0 +1,8 @@
+﻿row,Data set,Size,Use and scope
+1,Original training set,"1,024 proteins","Pair-track and Base. Each run used 5,120 updates at 20 epochs or 10,240 at 40 epochs."
+2,Expanded training set,"1,536 proteins","Pair-track only. The original set plus 512 proteins gave 7,680 or 15,360 updates at the same endpoints."
+3,Development set,66 proteins,Selection among historical 20-epoch configurations. No selection on the new holdout.
+4,FHS-512,512 proteins in 223 clusters,"Initially held out, then reused for diagnostics. Both architectures were evaluated on these proteins."
+5,Independent holdout,300 chains in 300 clusters,One chain per cluster. Both Pair-track training sizes used the same chains. Only 16 were released after 11 November 2026.
+6,External274,274 chains in 274 clusters,"Historical partition from the same source, opened after model selection."
+7,Historical recent-PDB set,300 chains,Earlier exploratory evaluation. Resampling used chains because the analysis lacked cluster labels.

@@ -1,0 +1,389 @@
+{
+  "sources": {
+    "historical_decoder_statistics": {
+      "path": "archive/phase2/decoder/decode_rmsd.py",
+      "bytes": 62167,
+      "sha256": "c059df52df6124bf473c81201f8e57cbcc9911d4102224b50f4146faff3303b3",
+      "code_excerpts": [
+        {
+          "line_start": 281,
+          "line_end": 292,
+          "text": "    v = np.asarray(values, dtype=np.float64)\n    rng = np.random.default_rng(seed)\n    idx = rng.integers(0, len(v), size=(n_boot, len(v)))\n    means = v[idx].mean(1)\n    return [jf(np.percentile(means, 2.5)), jf(np.percentile(means, 97.5))]\n\n\ndef bootstrap_diff_ci(diff, n_boot=N_BOOT, seed=BOOTSTRAP_SEED):\n    return bootstrap_mean_ci(diff, n_boot, seed)\n\n\ndef sign_flip_test(diff, n_perm=N_BOOT, seed=BOOTSTRAP_SEED):"
+        },
+        {
+          "line_start": 309,
+          "line_end": 330,
+          "text": "T_CRIT_DF2 = 4.302652729911275  # two-sided 95% t critical value, df=2 (3 seeds)\n\n\ndef seed_level_uncertainty(out):\n    \"\"\"Seed-level t interval on the three per-seed mean differences (df=2).\n\n    The protein bootstrap conditions on the three trained models; this interval reflects\n    seed-to-seed variability of the training procedure and is much wider.\n    \"\"\"\n    for group, cmp in (out.get('comparisons') or {}).items():\n        vals = [cmp['per_seed'][str(s)]['mean_diff_fullAA_minus_constant']\n                for s in SEEDS if str(s) in cmp.get('per_seed', {})]\n        if not vals or 'pooled' not in cmp or cmp['pooled'] is None:\n            continue\n        v = np.asarray(vals, dtype=np.float64)\n        m = float(v.mean()); sd = float(v.std(ddof=1)) if len(v) > 1 else 0.0\n        se = sd / math.sqrt(len(v)) if len(v) > 1 else 0.0\n        cmp['pooled']['seed_level'] = dict(\n            n_seeds=int(len(v)), per_seed=[jf(x) for x in v], mean=jf(m), sd=jf(sd),\n            ci95_t=[jf(m - T_CRIT_DF2 * se), jf(m + T_CRIT_DF2 * se)],\n            note='Two-sided 95%% t interval (df=%d) over seed-level mean differences; reflects seed-to-seed '\n                 'training variability, not protein sampling.' % (len(v) - 1))"
+        },
+        {
+          "line_start": 519,
+          "line_end": 550,
+          "text": "    # pooled: per-protein mean over seeds, then paired comparison\n    ids_all = None\n    full_pool = []; cons_pool = []; ids_pool = None\n    mds_full_pool = []; mds_cons_pool = []\n    mae_full_pool = []; mae_cons_pool = []\n    for seed in SEEDS:\n        f = model_results.get((seed, 'fullAA')); c = model_results.get((seed, 'constant'))\n        if not f or not c:\n            continue\n        fmap = {r['sample_id']: r for r in f['rows'] if r['status'] == 'ok'}\n        cmap = {r['sample_id']: r for r in c['rows'] if r['status'] == 'ok'}\n        ids = [r['sample_id'] for r in f['rows'] if r['status'] == 'ok' and r['sample_id'] in cmap]\n        ids = sorted(ids)\n        if ids_pool is None:\n            ids_pool = ids\n        assert ids == ids_pool\n        full_pool.append([fmap[s]['rmsd'] for s in ids])\n        cons_pool.append([cmap[s]['rmsd'] for s in ids])\n        mds_full_pool.append([fmap[s]['rmsd_mds'] for s in ids])\n        mds_cons_pool.append([cmap[s]['rmsd_mds'] for s in ids])\n        mae_full_pool.append([fmap[s]['dist_mae'] for s in ids])\n        mae_cons_pool.append([cmap[s]['dist_mae'] for s in ids])\n    pooled = None\n    if ids_pool:\n        full_pool = np.asarray(full_pool).mean(0)\n        cons_pool = np.asarray(cons_pool).mean(0)\n        pooled = paired_stats(full_pool, cons_pool)\n        mds_full = np.asarray(mds_full_pool).mean(0)\n        mds_cons = np.asarray(mds_cons_pool).mean(0)\n        pooled['mds_only'] = paired_stats(mds_full, mds_cons)\n        mae_full = np.asarray(mae_full_pool).mean(0)\n        mae_cons = np.asarray(mae_cons_pool).mean(0)"
+        }
+      ]
+    },
+    "historical_decoder_results": {
+      "path": "archive/phase2/decoder/DECODER_RESULTS.json",
+      "bytes": 2746582,
+      "sha256": "de1fb40080581606b4d8486da6360d3ed88d7d039496af2f4117e5109d6a609a"
+    },
+    "historical_shuffled_statistics": {
+      "path": "archive/phase2/analyze_order_controls.py",
+      "bytes": 4655,
+      "sha256": "33b465878f8a77bb9ab7e13cf6223ab44e484f64d3b80e594675de710917e80c",
+      "code_excerpts": [
+        {
+          "line_start": 8,
+          "line_end": 8,
+          "text": "SEEDS = (20261023, 20261024, 20261025); BOOT = 10000; BOOT_SEED = 20261030"
+        },
+        {
+          "line_start": 19,
+          "line_end": 38,
+          "text": "def boot_ci(vals):\n    v = np.asarray(sorted(vals), float); n = len(v); rng = np.random.default_rng(BOOT_SEED); idx = rng.integers(0, n, size=(BOOT, n)); m = v[idx].mean(1)\n    return [float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))]\ndef stats(vals):\n    v = list(vals); return dict(n=len(v), mean=float(np.mean(v)), ci95=boot_ci(v)) if v else None\ndef arm(kind, seed, budget): return CTRL / ('%s_seed%d_e%d' % (kind, seed, budget))\ndef multiseed(kind, budget, split='fhs'):\n    maps = []\n    for s in SEEDS:\n        p = arm(kind, s, budget) / 'eval_fhs.json'\n        if not p.exists(): return None\n        maps.append(nll(p, split))\n    common = set(maps[0]) & set(maps[1]) & set(maps[2]); return {x: float(np.mean([m[x] for m in maps])) for x in common}\ndef ref(cell, budget, split='fhs'):\n    maps = []\n    for s in SEEDS:\n        p = RUNS / cell[0] / ('train%d' % cell[1]) / ('seed%d_b%d_%s' % (s, budget, cell[2])) / 'eval_fhs.json'\n        if not p.exists(): return None\n        maps.append(nll(p, split))\n    common = set(maps[0]) & set(maps[1]) & set(maps[2]); return {x: float(np.mean([m[x] for m in maps])) for x in common}"
+        },
+        {
+          "line_start": 51,
+          "line_end": 58,
+          "text": "    for a, b, label in (('comp', 'pairtrack_fullAA', 'comp_minus_fullAA_pairtrack'), ('pos', 'pairtrack_fullAA', 'pos_minus_fullAA_pairtrack'),\n                        ('shuffle_pairtrack', 'pairtrack_fullAA', 'shuffled_minus_fullAA_pairtrack'), ('shuffle_base', 'base_fullAA', 'shuffled_minus_fullAA_base'),\n                        ('comp', 'pos', 'comp_minus_pos')):\n        A = multiseed(a, budget) if a in ('comp', 'pos', 'shuffle_pairtrack', 'shuffle_base') else ref(({'pairtrack_fullAA': ('pairtrack', 1024, 'fullAA'), 'base_fullAA': ('base', 1024, 'fullAA')}.get(a)), budget)\n        B = multiseed(b, budget) if b in ('comp', 'pos', 'shuffle_pairtrack', 'shuffle_base') else ref(({'pairtrack_fullAA': ('pairtrack', 1024, 'fullAA'), 'base_fullAA': ('base', 1024, 'fullAA')}.get(b)), budget)\n        if A and B:\n            common = set(A) & set(B); d = {s: A[s] - B[s] for s in common}\n            block[label] = dict(n=len(d), mean=float(np.mean(list(d.values()))), ci95=boot_ci(list(d.values())), positive=sum(1 for x in d.values() if x > 1e-9), negative=sum(1 for x in d.values() if x < -1e-9))"
+        }
+      ]
+    },
+    "historical_s5_fixed_statistics": {
+      "path": "archive/phase2/analyze_update_matched.py",
+      "bytes": 5164,
+      "sha256": "bfce50c1c4eafcd652d6aa370d5bdfa8921b47741ff8cade400bfcf0a82238d5",
+      "code_excerpts": [
+        {
+          "line_start": 8,
+          "line_end": 21,
+          "text": "BOOT = 10000; BOOT_SEED = 20261030\ndef load(p): return json.loads(Path(p).read_text(encoding='utf-8'))\ndef nll(p, split='fhs'):\n    d = load(p)['per_protein']; return {r['sample_id']: r['macro_NLL'] for r in d if r['split'] == split and r['macro_NLL'] is not None}\ndef layer_nll(p, split, layer):\n    d = load(p)['per_protein']; out = {}\n    for r in d:\n        if r['split'] != split: continue\n        x = r['layers'].get(layer, {})\n        if x.get('count'): out[r['sample_id']] = x['nll']\n    return out\ndef boot_ci(vals):\n    v = np.asarray(sorted(vals), float); n = len(v); rng = np.random.default_rng(BOOT_SEED); idx = rng.integers(0, n, size=(BOOT, n)); m = v[idx].mean(1)\n    return [float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))]"
+        },
+        {
+          "line_start": 32,
+          "line_end": 43,
+          "text": "    for d in sorted(RUNSU.iterdir()):\n        if not d.is_dir(): continue\n        parts = d.name.split('_'); variant = parts[0]; e = int(parts[1][1:]); seed = int(parts[2][4:]); mode = parts[3]\n        if (d / 'eval_fhs.json').exists(): out.append((variant, 128, e, mode, d))\n    return out\ndef cell_mean(variant, n, b, mode, split='fhs'):\n    vals = []\n    for seed in (20261023, 20261024, 20261025):\n        if n == 128 and b in (160, 320):\n            p = RUNSU / ('%s_e%d_seed%d_%s' % (variant, b, seed, mode)) / 'eval_fhs.json'\n        else:\n            p = RUNSD / variant / ('train%d' % n) / ('seed%d_b%d_%s' % (seed, b, mode)) / 'eval_fhs.json'"
+        },
+        {
+          "line_start": 57,
+          "line_end": 74,
+          "text": "    for mode in ('fullAA', 'constant'):\n        # matched pairs: (128,160) vs (1024,20); (128,320) vs (1024,40)\n        for a, bb in (((128, 160), (1024, 20)), ((128, 320), (1024, 40))):\n            A = cell_mean(variant, a[0], a[1], mode); B = cell_mean(variant, bb[0], bb[1], mode)\n            if A and B:\n                common = set(A) & set(B); diff = {s: A[s] - B[s] for s in common}\n                res['comparisons']['%s_%s_%s_vs_train%d_e%d' % (variant, mode, 'train128_e%d' % a[1], bb[0], bb[1])] = dict(n=len(diff), mean=float(np.mean(list(diff.values()))), ci95=boot_ci(list(diff.values())), note='positive = train128 update-matched has higher NLL than train1024')\n# deltas at matched updates\nfor variant in ('pairtrack', 'base'):\n    for tag in ('train128_e160', 'train1024_e20', 'train128_e320', 'train1024_e40'):\n        if tag == 'train128_e160': n, b = 128, 160\n        elif tag == 'train128_e320': n, b = 128, 320\n        elif tag == 'train1024_e20': n, b = 1024, 20\n        else: n, b = 1024, 40\n        f = cell_mean(variant, n, b, 'fullAA'); c = cell_mean(variant, n, b, 'constant')\n        if f and c:\n            common = set(f) & set(c); d = {s: c[s] - f[s] for s in common}\n            res.setdefault('deltas', {})['%s_%s' % (variant, tag)] = dict(n=len(d), mean=float(np.mean(list(d.values()))), ci95=boot_ci(list(d.values())))"
+        }
+      ]
+    },
+    "historical_s5_selected_statistics": {
+      "path": "archive/phase2/analyze_update_matched_best.py",
+      "bytes": 4206,
+      "sha256": "7c4db273b2b1e71ca3a7af88b2df03e927a77b27d6b2912fafae0955e5e86c73",
+      "code_excerpts": [
+        {
+          "line_start": 7,
+          "line_end": 8,
+          "text": "BEST = json.loads((REV / 'phase2' / 'UPDATE_BEST_DEV_RESULTS.json').read_text(encoding='utf-8'))\nRUNS = REV / 'phase2' / 'runs_data'; SEEDS = (20261023, 20261024, 20261025); BOOT = 10000; BOOT_SEED = 20261030"
+        },
+        {
+          "line_start": 18,
+          "line_end": 33,
+          "text": "    rows = []\n    for s in SEEDS:\n        k = '%s_e%d_seed%d_%s' % (variant, epochs, s, mode)\n        if k not in BEST: return None\n        rows.extend(BEST[k]['per_protein_fhs'])\n    return per_sid(rows)\ndef run_cell(variant, size, budget, mode):\n    maps = []\n    for s in SEEDS:\n        p = RUNS / variant / ('train%d' % size) / ('seed%d_b%d_%s' % (s, budget, mode)) / 'eval_fhs.json'\n        if not p.exists(): return None\n        maps.append(nll(p))\n    common = set(maps[0]) & set(maps[1]) & set(maps[2]); return {x: float(np.mean([m[x] for m in maps])) for x in common}\ndef boot_ci(vals):\n    v = np.asarray(sorted(vals), float); n = len(v); rng = np.random.default_rng(BOOT_SEED); idx = rng.integers(0, n, size=(BOOT, n)); m = v[idx].mean(1)\n    return [float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))]"
+        },
+        {
+          "line_start": 44,
+          "line_end": 57,
+          "text": "            if c: res['abs']['%s_train1024_e%d_%s' % (variant, b, mode)] = dict(mean=float(np.mean(list(c.values()))), n=len(c))\n# paired contrasts: train1024 e20 vs train128 e160 bestdev; e40 vs e320 bestdev\nfor variant, b128, b1024 in (('pairtrack', 160, 20), ('pairtrack', 320, 40), ('base', 160, 20)):\n    for mode in ('fullAA', 'constant'):\n        A = best_cell(variant, b128, mode); B = run_cell(variant, 1024, b1024, mode)\n        if A and B:\n            common = set(A) & set(B); d = {s: A[s] - B[s] for s in common}\n            res['contrasts']['%s_%s_train128_e%d_bestdev_minus_train1024_e%d' % (variant, mode, b128, b1024)] = dict(n=len(d), mean=float(np.mean(list(d.values()))), ci95=boot_ci(list(d.values())), positive=sum(1 for x in d.values() if x > 1e-9), negative=sum(1 for x in d.values() if x < -1e-9))\n# best-dev delta (constant-fullAA)\nfor variant, e in (('pairtrack', 160), ('pairtrack', 320), ('base', 160)):\n    F = best_cell(variant, e, 'fullAA'); C = best_cell(variant, e, 'constant')\n    if F and C:\n        common = set(F) & set(C); d = {s: C[s] - F[s] for s in common}\n        res['contrasts']['%s_e%d_bestdev_delta' % (variant, e)] = dict(n=len(d), mean=float(np.mean(list(d.values()))), ci95=boot_ci(list(d.values())), positive=sum(1 for x in d.values() if x > 1e-9), negative=sum(1 for x in d.values() if x < -1e-9))"
+        }
+      ]
+    },
+    "historical_s3_statistics": {
+      "path": "archive/phase2/bins/aggregate_bins.py",
+      "bytes": 41191,
+      "sha256": "4a9c91122e6f985835eacdd8100fc574ca35e76aad09dcf5e4c96cf1ed78c4dc",
+      "code_excerpts": [
+        {
+          "line_start": 32,
+          "line_end": 33,
+          "text": "N_BOOT = 10000\nBOOT_SEED = 20261030"
+        },
+        {
+          "line_start": 80,
+          "line_end": 104,
+          "text": "def boot_means(arr, idx):\n    x = arr[idx]\n    return x.mean(axis=1)\n\ndef point_ci(arr, idx):\n    m = float(np.mean(arr))\n    b = boot_means(arr, idx)\n    return m, [float(np.percentile(b, 2.5)), float(np.percentile(b, 97.5))]\n\ndef cell_stats(arms, idx, n):\n    \"\"\"arms: {seed: {'fullAA': arm, 'constant': arm}}; returns cell summary with bootstrap CIs.\"\"\"\n    seeds = [s for s in SEEDS if s in arms and 'fullAA' in arms[s] and 'constant' in arms[s]]\n    out = dict(complete=len(seeds) == len(SEEDS), seeds=seeds, n_proteins=n)\n    if not seeds: return out\n    modes = {}\n    for mode in MODES:\n        macro_seed = np.stack([arms[s][mode]['macro'] for s in seeds], axis=0)  # seeds x n\n        macro_avg = macro_seed.mean(axis=0)\n        m, ci = point_ci(macro_avg, idx)\n        per_seed = [float(arms[s][mode]['macro'].mean()) for s in seeds]\n        per_seed_ci = [point_ci(arms[s][mode]['macro'], idx)[1] for s in seeds]\n        lay = {}\n        for lk, label in LAYERS:\n            arr = np.stack([arms[s][mode]['layers'][lk] for s in seeds], axis=0).mean(axis=0)\n            lm, lci = point_ci(arr, idx)"
+        },
+        {
+          "line_start": 147,
+          "line_end": 152,
+          "text": "def main():\n    idx_cache = {}\n    for split in ('dev', 'fhs'):\n        ids = canonical_ids(split)\n        rng = np.random.default_rng(BOOT_SEED)\n        idx_cache[split] = (ids, rng.integers(0, len(ids), size=(N_BOOT, len(ids))))"
+        }
+      ]
+    },
+    "historical_esm_statistics": {
+      "path": "archive/phase2/esm_head/aggregate_esm_head.py",
+      "bytes": 36447,
+      "sha256": "3a7db1b5e46ed10702dd0c02168c2a9ef161456aef02b5785d05f522b12bfef0",
+      "code_excerpts": [
+        {
+          "line_start": 3,
+          "line_end": 6,
+          "text": "# Produces phase2/esm_head/ESM_HEAD_RESULTS.json and ESM_HEAD_RESULTS.md from the per-arm\n# eval_dev.json / eval_fhs.json / train_curve.json files written by train_esm_head.py.\n# Order effect Delta = shuffled - true per protein (3-seed mean), 95% protein-bootstrap CI\n# (10,000 resamples, seed 20261030), mirroring phase2/aggregate_phase2.py."
+        },
+        {
+          "line_start": 20,
+          "line_end": 22,
+          "text": "SEEDS = (20261023, 20261024, 20261025)\nBOOT = 10000\nBOOT_SEED = 20261030"
+        },
+        {
+          "line_start": 42,
+          "line_end": 50,
+          "text": "def boot_ci(vals, seed=BOOT_SEED):\n    v = np.asarray(sorted([x for x in vals if x is not None]), float)\n    n = len(v)\n    if n == 0:\n        return None\n    rng = np.random.default_rng(seed)\n    idx = rng.integers(0, n, size=(BOOT, n))\n    m = v[idx].mean(1)\n    return [float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))]"
+        },
+        {
+          "line_start": 158,
+          "line_end": 187,
+          "text": "    seeds = sorted(maps)\n    common = set(maps[seeds[0]][0]) & set(maps[seeds[0]][1])\n    for s in seeds[1:]:\n        common &= set(maps[s][0]) & set(maps[s][1])\n    if not common:\n        return None\n    lens = split_lengths(split)\n    d3 = {sid: float(np.mean([maps[s][1][sid]['macro_NLL'] - maps[s][0][sid]['macro_NLL'] for s in seeds]))\n          for sid in common}\n    layer_d3 = {l: {} for l in LAYERS}\n    for l in LAYERS:\n        for sid in common:\n            xs = []\n            for s in seeds:\n                xt = layer_of(maps[s][0][sid], l); xsh = layer_of(maps[s][1][sid], l)\n                if xt is not None and xsh is not None:\n                    xs.append(xsh - xt)\n            if len(xs) == len(seeds):\n                layer_d3[l][sid] = float(np.mean(xs))\n    layers = {l: summ(layer_d3[l].values()) for l in LAYERS}\n    bands = {b: summ([d3[sid] for sid in common if band_of(lens[sid]) == b]) for b in BANDS}\n    layers_x_bands = {}\n    for l in LAYERS:\n        for b in BANDS:\n            layers_x_bands['%s|%s' % (l, b)] = summ(\n                [v for sid, v in layer_d3[l].items() if band_of(lens[sid]) == b])\n    return dict(n_seeds=len(seeds), seeds=seeds, n_proteins=len(common),\n                per_seed_mean={str(s): mean([maps[s][1][sid]['macro_NLL'] - maps[s][0][sid]['macro_NLL']\n                                             for sid in common]) for s in seeds},\n                macro=summ(d3.values()), layers=layers, bands=bands, layers_x_bands=layers_x_bands)"
+        }
+      ]
+    },
+    "artificial12_statistics": {
+      "path": "archive/m25_stats.py",
+      "bytes": 13467,
+      "sha256": "5d585b55e2b5b247fba7847bd5fc3f097b767a2c256cdc292e4715ce4efa40f6",
+      "code_excerpts": [
+        {
+          "line_start": 3,
+          "line_end": 7,
+          "text": "G_arm = RMSD_mirror(uncorrected V2) - RMSD_mirror(corrected V2 arm)  (same X0 for all)\nD     = G_long - G_short\nAggregation: per protein mean over r=0,1,2, then mean over the three pairtrack training seeds;\nbase seed 20261023 reported separately.  Cluster = protein (12 units); paired cluster bootstrap\n5000 resamples, rng 20261105, percentile 2.5/97.5.  All numbers are reported regardless of sign."
+        },
+        {
+          "line_start": 22,
+          "line_end": 25,
+          "text": "PT = ('pairtrack_seed20261023', 'pairtrack_seed20261024', 'pairtrack_seed20261025')\nBASE = 'base_seed20261023'\nN_BOOT = 5000\nRNG = 20261105"
+        },
+        {
+          "line_start": 95,
+          "line_end": 140,
+          "text": "                                     D_rigid=('%.9f' % (gr['long'] - gr['short'])) if len(gr) == 3 else '',\n                                     uncorrected_rmsd_mirror=r_u['rmsd_mirror'],\n                                     V1_rmsd_mirror=r_v1['rmsd_mirror'],\n                                     fit_delta_long=(fits[-1] if fits else '')))\n            out_rows.append(dict(sample_id=sid, model=mk,\n                                 G_short=float(np.mean(Gs['short'])), G_long=float(np.mean(Gs['long'])),\n                                 G_random=float(np.mean(Gs['random'])),\n                                 G_short_rigid=float(np.mean(Gr['short'])),\n                                 G_long_rigid=float(np.mean(Gr['long'])),\n                                 D=float(np.mean(D_rep)), D_rigid=float(np.mean(Dr_rep)),\n                                 n_reps=len(D_rep),\n                                 uncorrected_rmsd_mirror=r_u['rmsd_mirror'],\n                                 V1_rmsd_mirror=r_v1['rmsd_mirror'],\n                                 total_change_long=r_v1['rmsd_mirror'] - r_u['rmsd_mirror'],\n                                 fit_delta_long=float(np.mean(fits)) if fits else None))\n    # per-protein aggregation\n    prot = []\n    for sid in sids:\n        rows_pt = [r for r in out_rows if r['sample_id'] == sid and r['model'] in PT]\n        rows_b = [r for r in out_rows if r['sample_id'] == sid and r['model'] == BASE]\n        if not rows_pt or not rows_b:\n            continue\n        pt = dict(sample_id=sid,\n                  D_pairtrack=float(np.mean([r['D'] for r in rows_pt])),\n                  D_pairtrack_by_seed={m: float(np.mean([r['D'] for r in rows_pt if r['model'] == m])) for m in PT},\n                  G_short_pairtrack=float(np.mean([r['G_short'] for r in rows_pt])),\n                  G_long_pairtrack=float(np.mean([r['G_long'] for r in rows_pt])),\n                  G_random_pairtrack=float(np.mean([r['G_random'] for r in rows_pt])),\n                  D_rigid_pairtrack=float(np.mean([r['D_rigid'] for r in rows_pt])),\n                  D_base=float(rows_b[0]['D']),\n                  G_short_base=rows_b[0]['G_short'], G_long_base=rows_b[0]['G_long'],\n                  G_random_base=rows_b[0]['G_random'], D_rigid_base=rows_b[0]['D_rigid'],\n                  uncorrected_rmsd_pairtrack=float(np.mean([r['uncorrected_rmsd_mirror'] for r in rows_pt])),\n                  V1_rmsd_pairtrack=float(np.mean([r['V1_rmsd_mirror'] for r in rows_pt])),\n                  n_pt_outputs=len(rows_pt), n_base_outputs=len(rows_b))\n        pt['V1_improvement_pairtrack'] = pt['V1_rmsd_pairtrack'] - pt['uncorrected_rmsd_pairtrack']\n        prot.append(pt)\n    D = np.array([p['D_pairtrack'] for p in prot], dtype=np.float64)\n    Db = np.array([p['D_base'] for p in prot], dtype=np.float64)\n    rng = np.random.default_rng(RNG)\n    idx = rng.integers(0, len(D), size=(N_BOOT, len(D)))\n    boot = D[idx].mean(axis=1)\n    boot_b = Db[idx].mean(axis=1)\n\n    def ci(v):\n        return [float(np.percentile(v, 2.5)), float(np.percentile(v, 97.5))]"
+        },
+        {
+          "line_start": 174,
+          "line_end": 188,
+          "text": "                   primary=dict(endpoint='D = G_long - G_short, G = RMSD_mirror(uncorr V2) - RMSD_mirror(corrected V2 arm)',\n                                unit='protein cluster', n_clusters=len(D),\n                                mean_D_pairtrack=float(D.mean()), sd_D_pairtrack=float(D.std(ddof=1)),\n                                median_D_pairtrack=float(np.median(D)),\n                                min_D=float(D.min()), max_D=float(D.max()),\n                                n_positive=int((D > 0).sum()), n_zero=int((D == 0).sum()),\n                                n_negative=int((D < 0).sum()),\n                                bootstrap=dict(n=N_BOOT, rng_seed=RNG, mean_ci95=ci(boot),\n                                               note='paired cluster bootstrap over 12 protein clusters'),\n                                mean_G_short=float(np.mean([p['G_short_pairtrack'] for p in prot])),\n                                mean_G_long=float(np.mean([p['G_long_pairtrack'] for p in prot])),\n                                mean_G_random=float(np.mean([p['G_random_pairtrack'] for p in prot])),\n                                base=dict(mean_D=float(Db.mean()), sd=float(Db.std(ddof=1)),\n                                          n_positive=int((Db > 0).sum()), n_negative=int((Db < 0).sum()),\n                                          mean_ci95=ci(boot_b),"
+        }
+      ]
+    },
+    "artificial12_protocol": {
+      "path": "archive/RUN_SPEC.md",
+      "bytes": 6863,
+      "sha256": "8c6daddf70c7e9857ec4b627d5bc5d29644344cd7ca035346ef3f8c385d1047b",
+      "code_excerpts": [
+        {
+          "line_start": 63,
+          "line_end": 65,
+          "text": "English translation. Score sensitivity uses rotation and translation only, with the same coordinates and no further optimisation. V1 is a separate stopping control. Distinguish NLL, fitting RMSE and structural RMSD.\nAverage repeats 0, 1 and 2 within each protein and Pair-track seed, then average three seeds. Report Base separately with one seed.\nUse 12 clusters for 5,000 paired cluster bootstrap draws, seed 20261105, and percentiles 2.5 and 97.5."
+        }
+      ]
+    },
+    "artificial12_recorded_results": {
+      "path": "archive/M2_5_STATS.json",
+      "bytes": 3473,
+      "sha256": "60c582598cf38fbb354a1f71c56519ac6836669764a950154c80f6b4149d8964"
+    },
+    "model_selection": {
+      "path": "archive/phase2/MODEL_SELECTION.json",
+      "bytes": 18481,
+      "sha256": "6b2f5a0e632e3258c8193f43ed3a1e1b37a79519b4254479591c36d680e7298a"
+    }
+  },
+  "registry": [
+    {
+      "class": "Current primary P1/P2 paired cluster percentile intervals",
+      "unit": "223 FHS clusters containing 512 proteins",
+      "method": "10000 draws of 223 clusters with replacement; all members retained; ratio of effect sums to protein counts; three saved seeds averaged within protein",
+      "rng": "PCG64",
+      "seed": 20261107,
+      "quantiles": "2.5 and 97.5 percent, linear",
+      "location": "Table 2, S9b"
+    },
+    {
+      "class": "Current primary P3 paired chain percentile interval",
+      "unit": "300 recent-PDB chains",
+      "method": "10000 paired chain resamples; three saved passes averaged within chain",
+      "rng": "PCG64",
+      "seed": 20261107,
+      "quantiles": "2.5 and 97.5 percent, linear",
+      "location": "Table 2, S9b",
+      "limitation": "Cluster identities unavailable"
+    },
+    {
+      "class": "New secondary epoch40, epoch40 minus epoch20, and shuffled-training paired cluster percentile intervals",
+      "unit": "223 FHS clusters containing 512 proteins",
+      "method": "Same ratio estimator and fixed-seed averaging; 10000 draws; same cluster draws paired across epoch endpoints",
+      "rng": "PCG64",
+      "seed": 20261111,
+      "quantiles": "2.5 and 97.5 percent, linear",
+      "location": "New S19",
+      "status": "Post-hoc secondary analyses conditional on saved predictors"
+    },
+    {
+      "class": "Retained historical paired protein percentile intervals",
+      "unit": "512 FHS proteins",
+      "method": "Average three saved seed scores within each protein, form paired differences, resample 512 proteins with replacement and take mean; 10000 draws",
+      "seed": 20261030,
+      "quantiles": "2.5 and 97.5 percent, NumPy percentile",
+      "location": "S3, S5, archived shuffled row in S9, historical decoder and ESM contrasts in S14",
+      "limitation": "Protein independence assumed despite recorded FHS clusters; these intervals have a different sampling unit from cluster intervals"
+    },
+    {
+      "class": "Retained historical decoder seed-level Student t intervals",
+      "unit": "3 fixed training-seed mean paired RMSD contrasts",
+      "method": "Mean plus or minus t(0.975,df=2) times sample standard deviation divided by sqrt(3)",
+      "df": 2,
+      "critical_value": 4.302652729911275,
+      "location": "S14",
+      "assumptions": "Independent, approximately normally distributed training-seed effects",
+      "limitation": "Different variation source from protein resampling; estimated from only three seed means"
+    },
+    {
+      "class": "Retained artificial-diagnostic paired cluster percentile interval",
+      "unit": "12 singleton protein clusters",
+      "method": "Average three sampling repeats within each output, then three pair-track seeds within protein; base seed20261023 retained separately; resample 12 clusters with replacement, mean D; 5000 draws; same draws for pair-track and base",
+      "seed": 20261105,
+      "quantiles": "2.5 and 97.5 percent, NumPy percentile",
+      "location": "Supplementary Note A",
+      "status": "Recorded interval and archived method inspected; structural pipeline and interval were not re-executed in this revision"
+    }
+  ],
+  "decoder_interval_records": {
+    "pairtrack": {
+      "n_proteins": 512,
+      "mean_fullAA_minus_constant": 0.043705806490647946,
+      "recorded_paired_protein_ci95": [
+        -0.05732624615205731,
+        0.14478436466486336
+      ],
+      "recorded_seed_level": {
+        "n_seeds": 3,
+        "per_seed": [
+          -0.19927272119619338,
+          0.2646906163841345,
+          0.06569952428400257
+        ],
+        "mean": 0.04370580649064789,
+        "sd": 0.23276229800259665,
+        "ci95_t": [
+          -0.5345077958730162,
+          0.6219194088543121
+        ],
+        "note": "Two-sided 95% t interval (df=2) over seed-level mean differences; reflects seed-to-seed training variability, not protein sampling."
+      }
+    },
+    "base": {
+      "n_proteins": 512,
+      "mean_fullAA_minus_constant": -0.13890311338434633,
+      "recorded_paired_protein_ci95": [
+        -0.23546235423885592,
+        -0.04297203769663417
+      ],
+      "recorded_seed_level": {
+        "n_seeds": 3,
+        "per_seed": [
+          -0.4428330767849786,
+          0.18670227824137,
+          -0.16057854160943058
+        ],
+        "mean": -0.13890311338434638,
+        "sd": 0.31532690806303426,
+        "ci95_t": [
+          -0.9222185772628176,
+          0.6444123504941249
+        ],
+        "note": "Two-sided 95% t interval (df=2) over seed-level mean differences; reflects seed-to-seed training variability, not protein sampling."
+      }
+    }
+  },
+  "decoder_seed_t_formula_reproduces_saved_endpoints_to_1e12": true,
+  "artificial12_recorded_primary": {
+    "endpoint": "D = G_long - G_short, G = RMSD_mirror(uncorr V2) - RMSD_mirror(corrected V2 arm)",
+    "unit": "protein cluster",
+    "n_clusters": 12,
+    "mean_D_pairtrack": -0.00496550564300263,
+    "sd_D_pairtrack": 0.016868968337092057,
+    "median_D_pairtrack": 0.0012949769492689197,
+    "min_D": -0.05297718477424023,
+    "max_D": 0.006657006448895331,
+    "n_positive": 8,
+    "n_zero": 0,
+    "n_negative": 4,
+    "bootstrap": {
+      "n": 5000,
+      "rng_seed": 20261105,
+      "mean_ci95": [
+        -0.015717741097664998,
+        0.00218376736094175
+      ],
+      "note": "paired cluster bootstrap over 12 protein clusters"
+    },
+    "mean_G_short": 0.003952108791414795,
+    "mean_G_long": -0.0010133968515878351,
+    "mean_G_random": 0.0002274196521580295,
+    "base": {
+      "mean_D": 0.0015133330794352912,
+      "sd": 0.006140773283223179,
+      "n_positive": 6,
+      "n_negative": 6,
+      "mean_ci95": [
+        -0.001687122393903139,
+        0.004888790943925709
+      ],
+      "mean_G_short": -0.00014636539272242869,
+      "mean_G_long": 0.0013669676867128623,
+      "mean_G_random": 0.0010367444212202592
+    },
+    "rigid_sensitivity": {
+      "mean_D_rigid": -0.006174479566783791,
+      "n_positive": 7,
+      "n_negative": 5
+    },
+    "v1_baseline": {
+      "mean_V1_rmsd": 12.64665131276071,
+      "mean_uncorrected_rmsd": 14.236912892869706,
+      "mean_V1_improvement": -1.5902615801089992,
+      "note": "V1 is a stopping-adjustment baseline only; not mixed into G"
+    }
+  },
+  "endpoint_reporting_reference": {
+    "recorded_selected": {
+      "config": "pairtrack_train1024_e20",
+      "variant": "pairtrack",
+      "size": 1024,
+      "budget": 20,
+      "dev_fullAA": 3.65271914326382,
+      "fhs_fullAA": 3.5847189813438387,
+      "fhs_delta": 0.030123821718411315,
+      "rule": "lowest dev66 mean fullAA macro-NLL among 20-epoch configurations"
+    },
+    "decoder_recorded_context": {
+      "selected_config": "pairtrack_train1024_e20",
+      "fhs_fullAA": 3.5847189813438387,
+      "fhs_constant": 3.61484280306225,
+      "fhs_delta_constant_minus_fullAA": 0.030123821718411315,
+      "rule": "lowest dev66 mean fullAA macro-NLL among 20-epoch configurations"
+    },
+    "five_seed_source": {
+      "path": "archive/phase2/stats/analyze_5seed.py",
+      "bytes": 4407,
+      "sha256": "6763e0019bd765107eb3fa95a85e438b522e6c65340b02e65be06fefe4d46bd7",
+      "code_excerpts": [
+        {
+          "line_start": 1,
+          "line_end": 9,
+          "text": "# 5-seed primary contrast: pairtrack e20 train1024 vs train128, FHS-512.\nimport sys, json, csv\nfrom pathlib import Path\nimport numpy as np\nfrom scipy.stats import binomtest\nsys.stdout.reconfigure(encoding='utf-8')\nROOT = Path(r'archive'); REV = ROOT / 'historical_revision'\nRUNS = REV / 'phase2' / 'runs_data'; A = ROOT / 'sequence_model_stageA_20261027_102225_966683'\nSEEDS = (20261023, 20261024, 20261025, 20261026, 20261027); BOOT = 10000; BOOT_SEED = 20261030"
+        },
+        {
+          "line_start": 20,
+          "line_end": 24,
+          "text": "def delta_cell(size, mode):\n    maps = []\n    for s in SEEDS:\n        p = RUNS / 'pairtrack' / ('train%d' % size) / ('seed%d_b20_%s' % (s, mode)) / 'eval_fhs.json'\n        if not p.exists(): print('missing', p); continue"
+        }
+      ]
+    },
+    "interpretation": "Saved selection rule chooses the best dev66 fullAA NLL among 20-epoch configurations. Current use of epoch20 as reporting reference and current inferential reanalyses are post hoc. No independently verified preregistration timestamp is established by this record."
+  }
+}

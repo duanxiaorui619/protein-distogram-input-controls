@@ -1,0 +1,521 @@
+{
+  "reference_archive": {
+    "path": "archive/reference.zip",
+    "sha256": "642b649cc3ee6ce766e1319d00a9b3dc1601f2b88095a4b73548b84288651934"
+  },
+  "reference_members": [
+    {
+      "member": "protein-distogram-input-controls/data/manifests/FHS512_MANIFEST.csv",
+      "sha256": "fb67c0f74641cc640380be5ef6aaa88c82203b0e153cf9fafed1f7fa05739676"
+    },
+    {
+      "member": "protein-distogram-input-controls/data/reference/P1_FHS_fullAA_constant_PER_PROTEIN.csv",
+      "sha256": "779eeb44df1e504a7fa73759db1efc539b0bc76c484cdcee27cd6c78656f33f0"
+    },
+    {
+      "member": "protein-distogram-input-controls/data/reference/P1_FHS_fullAA_constant_BOOTSTRAP.csv",
+      "sha256": "22246f57d2fed1708bf2fb07dc090da52151d27ffaf7c1a24eeaf54deb9dad1d"
+    },
+    {
+      "member": "protein-distogram-input-controls/data/reference/PRIMARY_RESULTS.csv",
+      "sha256": "ee21e7782529a116d3d3014c2df966fdbbe6580e435acfea076ad4a02338ae90"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b20_constant/run_meta.json",
+      "bytes": 669,
+      "sha256": "3e7d1666f97ca2bd9f8ea06987a41232a8c465e5648bb865f50d6a58f4cd25e7"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b20_constant/eval_fhs.json",
+      "bytes": 195298,
+      "sha256": "1175e36ff40be68e9281afaa215e65ef7defa3797663f0d5b69a7c6d1d3035ad"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b20_constant/train_curve.json",
+      "bytes": 976,
+      "sha256": "752d5a443c0da3eae47f95458fbe5ded6597c2ee706a2aa310b8ce438367b0e0"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b20_fullAA/run_meta.json",
+      "bytes": 667,
+      "sha256": "aae8964338c5bdb24f585df3f473ce54d8d7f22d6a5eef876c1f41e3c90f6030"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b20_fullAA/eval_fhs.json",
+      "bytes": 195652,
+      "sha256": "8a9db2681377e341b9abd0a02bfc48899c2cf56417519f367ba280b84b321588"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b20_fullAA/train_curve.json",
+      "bytes": 973,
+      "sha256": "5f494a2553ee4d23111e560157ed044276bba147a223e72c1afbc87ef3907640"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b20_constant/run_meta.json",
+      "bytes": 669,
+      "sha256": "eead2700608e6ff875d2f51f3f63071ea7514f58a8cc58842fcfd710e5337573"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b20_constant/eval_fhs.json",
+      "bytes": 194906,
+      "sha256": "405201892090db87902bc91d53481f89de328a24b53ecec3b782638452f36def"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b20_constant/train_curve.json",
+      "bytes": 978,
+      "sha256": "020308b3bf7636132c53b9eb5aa5789e14d7c04f6f45aa219409171c1c43d22f"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b20_fullAA/run_meta.json",
+      "bytes": 667,
+      "sha256": "1665d5cfbbc09972486d9265e969fe28e8d169de8a379da3742ab83f7ab0d45a"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b20_fullAA/eval_fhs.json",
+      "bytes": 195357,
+      "sha256": "b1090c20ac74f3e669926002f14c0db70a1089df9bde88fd830728f8ab2700d9"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b20_fullAA/train_curve.json",
+      "bytes": 980,
+      "sha256": "82232120f69a58933f2b7f57eef28e112a1eb9289cefcee1fb966f57837b953b"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b20_constant/run_meta.json",
+      "bytes": 668,
+      "sha256": "1f96b482ac583193d53b085f5cfe6d376010eaeb52e6f93f407e1158772edcce"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b20_constant/eval_fhs.json",
+      "bytes": 194858,
+      "sha256": "426d00b0c7236dac4396db5d96cf691488f1bfbae1414a51d522ac353ed27722"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b20_constant/train_curve.json",
+      "bytes": 978,
+      "sha256": "3368917257726de66d4a96be8e81105cb5ea9271be4cf1a6a855d359e38594b0"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b20_fullAA/run_meta.json",
+      "bytes": 666,
+      "sha256": "5385283fefb9580c105e5d62c9db337d9724838e364ff92cbaddbdee53f09995"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b20_fullAA/eval_fhs.json",
+      "bytes": 195450,
+      "sha256": "46510f192194a82525386682e22fc3ae468d499f8c38fe16f01cb2d6cfb653f7"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b20_fullAA/train_curve.json",
+      "bytes": 977,
+      "sha256": "81085020a05c2cec140846749fd5a6957c6878dc702d4576c38efce49f455664"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b40_constant/run_meta.json",
+      "bytes": 669,
+      "sha256": "2c9ea7bb8daa5bc125f3be18babef76bb7600d15add70677762f7a0191d30713"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b40_constant/eval_fhs.json",
+      "bytes": 195391,
+      "sha256": "c022a428f40850d96ba26496e7d2ee6840be08e68b46fcc03c5649845c5862f5"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b40_constant/train_curve.json",
+      "bytes": 1952,
+      "sha256": "7830488e3e17bbbd428493cba6f89feb6cbfde39d770a3326c6b8b2ebf4e73b1"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b40_fullAA/run_meta.json",
+      "bytes": 667,
+      "sha256": "c7c2fd0797f0c5a04bc30e3fc68981e25ca3315571f8b129be0d1061c396ab63"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b40_fullAA/eval_fhs.json",
+      "bytes": 195663,
+      "sha256": "053d9139d2481b77bf9af45b8a50de90fad4c7fb65439dbdb1c9b0b60249187b"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b40_fullAA/train_curve.json",
+      "bytes": 1945,
+      "sha256": "a63c441be58c45e646495abaf8802c5f8dabca21d97fb9868e1f66b4e92eaba3"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b40_constant/run_meta.json",
+      "bytes": 669,
+      "sha256": "d77a7b595f06d336725cfece0f5828e647760244ba721d6fc338ac95b3b86fea"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b40_constant/eval_fhs.json",
+      "bytes": 194871,
+      "sha256": "feded381a37f93d88ba23c2ae69350753f09f356204d4d66ad8723091903335b"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b40_constant/train_curve.json",
+      "bytes": 1953,
+      "sha256": "fd418d82fdd4efc0ab159c5db612d89d5821baca240e025981b9a212f710372f"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b40_fullAA/run_meta.json",
+      "bytes": 666,
+      "sha256": "c990befea9cfd3de7a2fe174fc0b3fa691bda13d6b505c46872a9498c4351a31"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b40_fullAA/eval_fhs.json",
+      "bytes": 195557,
+      "sha256": "043e684959ad7b692d3c3569989a8ba12eb3e33e350e13f767a713202c96695e"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b40_fullAA/train_curve.json",
+      "bytes": 1956,
+      "sha256": "937434e77ec2d9cd596308cda940ce380906b535f317f24d7d464ceb62574e40"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b40_constant/run_meta.json",
+      "bytes": 668,
+      "sha256": "f114e93552330491435f501df882409905e002552c1bcb8ee4771c6fc089eb05"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b40_constant/eval_fhs.json",
+      "bytes": 194897,
+      "sha256": "d95f88f5eb8548fc5a3cd40e41f105bf479b8c3184cda7fab99b9c5c90f63583"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b40_constant/train_curve.json",
+      "bytes": 1951,
+      "sha256": "f85c98ae7b572708d5f169e2efd3baf3d400c641f22589b771fbb75275acd339"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b40_fullAA/run_meta.json",
+      "bytes": 666,
+      "sha256": "8fa5c9e33fefb1b12ec1d326f6a85605f084a886ee6a59248eb9171fa7e9efb4"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b40_fullAA/eval_fhs.json",
+      "bytes": 195585,
+      "sha256": "72a6ac97113d80aa9ffbda14e89b16e303d72fe31d8db0241e2987a5bdac0533"
+    },
+    {
+      "path": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b40_fullAA/train_curve.json",
+      "bytes": 1948,
+      "sha256": "fb9e4a91a39ab2719147b240c5640c8705074339b27adfd80a5ebc7a7f1ff9d2"
+    }
+  ],
+  "field_pointers": {
+    "score": "eval_fhs.json: per_protein[sample_id].macro_NLL, split=fhs",
+    "eligibility": "eval_fhs.json: per_protein[sample_id].layers.{4_11,12_23,24_plus}.count",
+    "run_identity": "run_meta.json: variant,mode,seed,budget,train_n,bins,params,protocol",
+    "reference": "P1_FHS_fullAA_constant_PER_PROTEIN.csv: sample_id, seed columns, mean_difference, cluster_id"
+  },
+  "run_metadata": [
+    {
+      "source": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b20_constant/run_meta.json",
+      "metadata": {
+        "variant": "pairtrack",
+        "mode": "constant",
+        "seed": 20261023,
+        "budget": 20,
+        "device": "cuda",
+        "params": 203597,
+        "base_params": 88362,
+        "train_manifest": "archive/phase2/data/train1024_manifest.json",
+        "train_n": 1024,
+        "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+        "dev_n": 66,
+        "bins": 90,
+        "dropout": 0.0,
+        "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+        "created": "2026-10-31T19:00:22.063828+08:00",
+        "runtime_seconds": 1263.5574724674225,
+        "torch": "2.5.0+cu124",
+        "cuda": true
+      }
+    },
+    {
+      "source": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b20_fullAA/run_meta.json",
+      "metadata": {
+        "variant": "pairtrack",
+        "mode": "fullAA",
+        "seed": 20261023,
+        "budget": 20,
+        "device": "cuda",
+        "params": 203597,
+        "base_params": 88362,
+        "train_manifest": "archive/phase2/data/train1024_manifest.json",
+        "train_n": 1024,
+        "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+        "dev_n": 66,
+        "bins": 90,
+        "dropout": 0.0,
+        "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+        "created": "2026-10-31T19:00:24.771926+08:00",
+        "runtime_seconds": 1270.3198568820953,
+        "torch": "2.5.0+cu124",
+        "cuda": true
+      }
+    },
+    {
+      "source": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b20_constant/run_meta.json",
+      "metadata": {
+        "variant": "pairtrack",
+        "mode": "constant",
+        "seed": 20261024,
+        "budget": 20,
+        "device": "cuda",
+        "params": 203597,
+        "base_params": 88362,
+        "train_manifest": "archive/phase2/data/train1024_manifest.json",
+        "train_n": 1024,
+        "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+        "dev_n": 66,
+        "bins": 90,
+        "dropout": 0.0,
+        "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+        "created": "2026-10-31T20:03:33.391124+08:00",
+        "runtime_seconds": 1266.4300100803375,
+        "torch": "2.5.0+cu124",
+        "cuda": true
+      }
+    },
+    {
+      "source": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b20_fullAA/run_meta.json",
+      "metadata": {
+        "variant": "pairtrack",
+        "mode": "fullAA",
+        "seed": 20261024,
+        "budget": 20,
+        "device": "cuda",
+        "params": 203597,
+        "base_params": 88362,
+        "train_manifest": "archive/phase2/data/train1024_manifest.json",
+        "train_n": 1024,
+        "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+        "dev_n": 66,
+        "bins": 90,
+        "dropout": 0.0,
+        "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+        "created": "2026-10-31T20:03:18.265787+08:00",
+        "runtime_seconds": 1259.0613837242126,
+        "torch": "2.5.0+cu124",
+        "cuda": true
+      }
+    },
+    {
+      "source": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b20_constant/run_meta.json",
+      "metadata": {
+        "variant": "pairtrack",
+        "mode": "constant",
+        "seed": 20261025,
+        "budget": 20,
+        "device": "cuda",
+        "params": 203597,
+        "base_params": 88362,
+        "train_manifest": "archive/phase2/data/train1024_manifest.json",
+        "train_n": 1024,
+        "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+        "dev_n": 66,
+        "bins": 90,
+        "dropout": 0.0,
+        "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+        "created": "2026-10-31T21:04:43.670730+08:00",
+        "runtime_seconds": 1223.581218957901,
+        "torch": "2.5.0+cu124",
+        "cuda": true
+      }
+    },
+    {
+      "source": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b20_fullAA/run_meta.json",
+      "metadata": {
+        "variant": "pairtrack",
+        "mode": "fullAA",
+        "seed": 20261025,
+        "budget": 20,
+        "device": "cuda",
+        "params": 203597,
+        "base_params": 88362,
+        "train_manifest": "archive/phase2/data/train1024_manifest.json",
+        "train_n": 1024,
+        "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+        "dev_n": 66,
+        "bins": 90,
+        "dropout": 0.0,
+        "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+        "created": "2026-10-31T21:04:21.023801+08:00",
+        "runtime_seconds": 1219.606323480606,
+        "torch": "2.5.0+cu124",
+        "cuda": true
+      }
+    },
+    {
+      "source": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b40_constant/run_meta.json",
+      "metadata": {
+        "variant": "pairtrack",
+        "mode": "constant",
+        "seed": 20261023,
+        "budget": 40,
+        "device": "cuda",
+        "params": 203597,
+        "base_params": 88362,
+        "train_manifest": "archive/phase2/data/train1024_manifest.json",
+        "train_n": 1024,
+        "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+        "dev_n": 66,
+        "bins": 90,
+        "dropout": 0.0,
+        "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+        "created": "2026-10-31T19:42:14.722832+08:00",
+        "runtime_seconds": 2505.5448813438416,
+        "torch": "2.5.0+cu124",
+        "cuda": true
+      }
+    },
+    {
+      "source": "archive/phase2/runs_data/pairtrack/train1024/seed20261023_b40_fullAA/run_meta.json",
+      "metadata": {
+        "variant": "pairtrack",
+        "mode": "fullAA",
+        "seed": 20261023,
+        "budget": 40,
+        "device": "cuda",
+        "params": 203597,
+        "base_params": 88362,
+        "train_manifest": "archive/phase2/data/train1024_manifest.json",
+        "train_n": 1024,
+        "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+        "dev_n": 66,
+        "bins": 90,
+        "dropout": 0.0,
+        "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+        "created": "2026-10-31T19:42:23.119879+08:00",
+        "runtime_seconds": 2516.5075223445892,
+        "torch": "2.5.0+cu124",
+        "cuda": true
+      }
+    },
+    {
+      "source": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b40_constant/run_meta.json",
+      "metadata": {
+        "variant": "pairtrack",
+        "mode": "constant",
+        "seed": 20261024,
+        "budget": 40,
+        "device": "cuda",
+        "params": 203597,
+        "base_params": 88362,
+        "train_manifest": "archive/phase2/data/train1024_manifest.json",
+        "train_n": 1024,
+        "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+        "dev_n": 66,
+        "bins": 90,
+        "dropout": 0.0,
+        "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+        "created": "2026-10-31T20:44:16.395133+08:00",
+        "runtime_seconds": 2439.3817131519318,
+        "torch": "2.5.0+cu124",
+        "cuda": true
+      }
+    },
+    {
+      "source": "archive/phase2/runs_data/pairtrack/train1024/seed20261024_b40_fullAA/run_meta.json",
+      "metadata": {
+        "variant": "pairtrack",
+        "mode": "fullAA",
+        "seed": 20261024,
+        "budget": 40,
+        "device": "cuda",
+        "params": 203597,
+        "base_params": 88362,
+        "train_manifest": "archive/phase2/data/train1024_manifest.json",
+        "train_n": 1024,
+        "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+        "dev_n": 66,
+        "bins": 90,
+        "dropout": 0.0,
+        "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+        "created": "2026-10-31T20:43:56.548318+08:00",
+        "runtime_seconds": 2434.070033311844,
+        "torch": "2.5.0+cu124",
+        "cuda": true
+      }
+    },
+    {
+      "source": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b40_constant/run_meta.json",
+      "metadata": {
+        "variant": "pairtrack",
+        "mode": "constant",
+        "seed": 20261025,
+        "budget": 40,
+        "device": "cuda",
+        "params": 203597,
+        "base_params": 88362,
+        "train_manifest": "archive/phase2/data/train1024_manifest.json",
+        "train_n": 1024,
+        "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+        "dev_n": 66,
+        "bins": 90,
+        "dropout": 0.0,
+        "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+        "created": "2026-10-31T21:44:51.131498+08:00",
+        "runtime_seconds": 2403.635894060135,
+        "torch": "2.5.0+cu124",
+        "cuda": true
+      }
+    },
+    {
+      "source": "archive/phase2/runs_data/pairtrack/train1024/seed20261025_b40_fullAA/run_meta.json",
+      "metadata": {
+        "variant": "pairtrack",
+        "mode": "fullAA",
+        "seed": 20261025,
+        "budget": 40,
+        "device": "cuda",
+        "params": 203597,
+        "base_params": 88362,
+        "train_manifest": "archive/phase2/data/train1024_manifest.json",
+        "train_n": 1024,
+        "dev_manifest": "archive/phase2/data/dev66_manifest.json",
+        "dev_n": 66,
+        "bins": 90,
+        "dropout": 0.0,
+        "protocol": "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7",
+        "created": "2026-10-31T21:44:54.045821+08:00",
+        "runtime_seconds": 2415.010628223419,
+        "torch": "2.5.0+cu124",
+        "cuda": true
+      }
+    }
+  ],
+  "checks": {
+    "n_proteins": 512,
+    "n_clusters": 223,
+    "seeds": [
+      20261023,
+      20261024,
+      20261025
+    ],
+    "n_endpoint_mode_seed_files": 12,
+    "n_paired_seed_protein_rows": 1536,
+    "all_sample_sets_exactly_match": true,
+    "duplicate_sample_rows": 0,
+    "missing_values": 0,
+    "cluster_mapping_matches_reference": true,
+    "all_eligibility_counts_match": true,
+    "macro_score_equals_nonempty_band_mean": true,
+    "p1_e20_seed_columns_max_abs_difference": 1.3322676295501878e-15,
+    "p1_e20_per_protein_mean_max_abs_difference": 7.424616477180734e-16,
+    "same_protocol_hash_all_runs": [
+      "7b1c66d9865ef9457862755cd3168b2816750ae8ce3d1259109745d6d01b36f7"
+    ],
+    "train_curve_through_epoch20_equal_by_seed_input": {
+      "20261023_constant": true,
+      "20261023_fullAA": true,
+      "20261024_constant": true,
+      "20261024_fullAA": true,
+      "20261025_constant": true,
+      "20261025_fullAA": true
+    }
+  },
+  "scope": "Saved-scalar provenance and arithmetic checks. Original probability and label alignment remains a historical limitation."
+}

@@ -1,0 +1,3 @@
+﻿row,Prior,FHS NLL,Prior − native [95% CI],Prior − constant [95% CI]
+1,B0 global,3.9209,"+0.3362 [+0.3071, +0.3655]","+0.3060 [+0.2823, +0.3283]"
+2,B1 separation-conditioned,3.7756,"+0.1909 [+0.1704, +0.2136]","+0.1608 [+0.1481, +0.1738]"

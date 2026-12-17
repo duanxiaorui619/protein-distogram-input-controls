@@ -1,0 +1,9 @@
+﻿row,Analysis,Evidence checked,Remaining limitation
+1,Pair-track on FHS-512,"All 6,144 regenerated scores matched. Pair counts, positions and distance bins were checked.",Coverage was limited to these 12 models. The checks included 287 proteins with missing coordinates.
+2,Base on FHS-512,"All 6,144 protein scores were reproduced from saved band losses.",Historical predictions and pair labels were not regenerated. Epoch-40 identity is less certain.
+3,Independent holdout,"7,200 scores from 24 checkpoints matched pair-loss reconstructions. Epoch-20 contact probabilities supported ECE checks.",Complete eligible-pair logits were kept for 8A9O and 8TNC only. The other 298 chains retain pair losses.
+4,Historical perturbations,Paired scalar records and repeat averages were available.,The original alignment of all probabilities and labels remains uncertain.
+5,Historical external sets,External274 had reserved status. Historical recent-PDB had chain-level records.,Earlier access is incompletely documented. Pass labels on recent-PDB are inferred.
+6,Controls and ablations,"Archived means, capacity comparisons, budgets, binning and metric summaries were retained.","Some seed rows, training histories and pair probabilities are unavailable."
+7,Decoder and edits,"Saved contrasts, intervals and diagnostic records were available.",Full coordinate histories and convergence were not verified.
+8,Unrun comparisons,The 18-bin epoch-40 arm and the smaller or longer ESM-2 settings lack results.,No zero effects were assigned to missing runs.

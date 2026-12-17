@@ -1,0 +1,6 @@
+﻿row,Check,Recorded result,Boundary
+1,Indexing,90 of 864 dependencies across five proteins changed.,Corrected targets and starting structures do not replace historical final coordinates.
+2,Objective comparison,"1,547 of 2,016 records differed by more than 10⁻⁹.",The 252 records for 1QGP also changed reference quantities.
+3,Stability,Neither method passed either step comparison.,The original confirmation stage did not start.
+4,Natural matching,At most 11 of 48 proteins qualified. The minimum was 24.,The revised fixed-budget confirmation also did not start.
+5,Common support,All eight calibration clusters met the capacity rule.,Capacity alone does not establish matching feasibility.

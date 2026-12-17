@@ -1,0 +1,74 @@
+﻿path,field,description,type,unit,missing,example
+samples.csv,dataset,"FHS is the historical FHS-512 set. Holdout is the separate 300-chain evaluation, never the historical recent-PDB set.",text,category,Required,FHS
+samples.csv,sample_id,Unique chain record. Preserve case and leading characters. Join to samples.csv by sample_id.,text,identifier,Required,PDB__1A04__chA__867a98137b92
+samples.csv,cluster,"Resampling group within each evaluation set. FHS uses historical isolation groups combining sequence and record links. Holdout uses sequence-based components, with one selected chain per component.",text,identifier,Required,CLUSTER_d96cba9fa27d29e23371
+samples.csv,pdb,Four-character structure accession. Keep as text to avoid spreadsheet date conversion.,text,PDB identifier,Required,1A04
+samples.csv,chain,Chain code in the corresponding analysis manifest. Use together with the PDB accession.,text,chain identifier,Required,A
+samples.csv,length,Full sequence length including positions without resolved coordinates.,integer,positions,Required,215
+samples.csv,resolved,Resolved alpha-carbon positions. Subtract from length to obtain the number without coordinates.,integer,positions,Required,205
+samples.csv,short_n,Eligible pairs with index separation 4–11 inclusive.,integer,pairs,Required,1530
+samples.csv,middle_n,Eligible pairs with separation 12–23 inclusive.,integer,pairs,Required,2166
+samples.csv,long_n,Eligible pairs with separation at least 24.,integer,pairs,Required,16611
+samples.csv,release_date,"First PDB release (YYYY-MM-DD), distinct from deposition or revision.",date,UTC day,Blank for FHS. Release tiers apply only to Holdout.,2023-07-12
+samples.csv,release_group,"new means first released after 2026-11-11 through 2026-12-09. history means earlier or equal to the cutoff, still in Holdout.",text,category,Blank for FHS. Release tiers apply only to Holdout.,history
+samples.csv,resolution,Recorded experimental resolution. Selection used at most 2.5 angstroms for all retained chains.,decimal,angstrom,Blank for FHS. Release tiers apply only to Holdout.,1.587
+samples.csv,sequence_sha256,"SHA-256 identifier of the sequence in the source manifest. An integrity marker, not a substitute for coordinates.",text,digest,Required,f397b63aa6c5602f59b826d8bcd2332071dcf874eb526b0cc875d46e33d1c8cd
+membership.csv,segment,core is in both training sets. added is exclusive to the expanded set. dev is the historical development set.,text,category,Required,core
+membership.csv,position,One-based position in the expanded training list or the separate development list. Added entries start at 1025.,integer,index,Required,1
+membership.csv,entry_id,Historical training or development identifier. This is not a key into the evaluation scores.,text,identifier,Required,PDB__4ION__chA__17ae94ea183c
+membership.csv,cluster,Historical isolation group for a training or development chain. It records partition membership and is not a holdout resampling unit.,text,identifier,Required,CLUSTER_0001195640d82300d0ee
+membership.csv,pdb,Four-character structure accession. Keep as text to avoid spreadsheet date conversion.,text,PDB identifier,Required,4ION
+membership.csv,chain,Chain code in the corresponding analysis manifest. Use together with the PDB accession.,text,chain identifier,Required,A
+membership.csv,length,Full sequence length including positions without resolved coordinates.,integer,positions,Required,140
+membership.csv,resolved,Resolved alpha-carbon positions. Subtract from length to obtain the number without coordinates.,integer,positions,Required,140
+membership.csv,sequence_sha256,"SHA-256 identifier of the sequence in the source manifest. An integrity marker, not a substitute for coordinates.",text,digest,Required,b9b5fc4dd85c8535ebb69c339bea8e5421507a45bd8f4df019b45c8a00d41f4b
+scores.csv,score_id,"Unique score record. H denotes holdout Pair-track, P historical Pair-track and B historical Base. The numeric suffix only identifies a row.",text,identifier,Required,H0
+scores.csv,dataset,"FHS is the historical FHS-512 set. Holdout is the separate 300-chain evaluation, never the historical recent-PDB set.",text,category,Required,Holdout
+scores.csv,model,"Base or Pair-track, two separately fitted predictors. Base scores are historical only.",text,category,Required,Pair-track
+scores.csv,train_n,"Number of training proteins. The 1,536 set adds 512 to the 1,024 core and uses more updates per epoch.",integer,proteins,Required,1024
+scores.csv,sample_id,"Chain identifier linking to samples.csv. It repeats across models, training sizes, seeds, epochs and inputs as applicable. Use score_id to identify one score.",text,identifier,Required,8A9O_A
+scores.csv,seed,"Training random seed 20261023, 20261024 or 20261025. These are paired runs, not independent proteins.",integer,identifier,Required,20261023
+scores.csv,epoch,"Training endpoint, 20 or 40 complete passes.",integer,epochs,Required,20
+scores.csv,input,native uses the recorded sequence. constant repeats token 1. Each model is trained and evaluated under its own input condition.,text,category,Required,native
+scores.csv,short_nll,Mean negative log probability of the observed distance bin for pairs separated by 4–11 positions.,decimal,nats,Blank only for an empty band.,3.283278226852417
+scores.csv,middle_nll,Mean negative log probability of the observed distance bin for pairs separated by 12–23 positions.,decimal,nats,Blank only for an empty band.,3.740445852279663
+scores.csv,long_nll,Mean negative log probability of the observed distance bin for pairs separated by at least 24 positions.,decimal,nats,Blank only for an empty band.,3.706751585006714
+scores.csv,nll,Arithmetic mean of nonempty band losses. Lower is better. Each band has the same weight regardless of pair count.,decimal,nats,Required,3.576825221379598
+contact_bins.csv,score_id,"Identifier linking to scores.csv. Each eligible score has ten rows, one for each probability bin. Together, score_id and bin identify a row.",text,identifier,Required,H0
+contact_bins.csv,bin,"Zero-based bin b for predicted contact probability in [b/10, (b+1)/10), with probability 1 included in bin 9.",integer,index,Required,0
+contact_bins.csv,pairs,Eligible pairs assigned to this probability bin. Zero denotes an empty bin.,integer,pairs,Required,10192
+contact_bins.csv,probability_sum,Sum of predicted probabilities for contacts below 8 angstroms. Divide by pairs only in nonempty bins.,decimal,expected contacts,Required,189.72919680153416
+contact_bins.csv,contacts,Number of observed distances strictly below 8 angstroms in this bin. Empty bins have zero counts and zero sum.,integer,pairs,Required,187
+intervals.csv,dataset,"FHS is the historical FHS-512 set. Holdout is the separate 300-chain evaluation, never the historical recent-PDB set.",text,category,Required,FHS
+intervals.csv,model,"Base or Pair-track, two separately fitted predictors. Base scores are historical only.",text,category,Required,Pair-track
+intervals.csv,train_n,"Number of training proteins. The 1,536 set adds 512 to the 1,024 core and uses more updates per epoch.",integer,proteins,Required,1024
+intervals.csv,contrast,E20 and E40 are constant minus native NLL at the specified epoch. D is E40 minus E20. D_gap is D for 1536 minus D for 1024 on the same holdout.,text,category,Required,E20
+intervals.csv,rng,"PCG64 seed for 10,000 paired cluster resamples. Not a training seed.",integer,identifier,Required,20261107
+intervals.csv,estimate,Unrounded mean contrast over proteins. Positive E favours native. Negative D indicates a decline in E.,decimal,nats,Required,0.03012382171841132
+intervals.csv,low95,"2.5th percentile over paired bootstrap draws, linear interpolation.",decimal,nats,Required,0.016489880348257546
+intervals.csv,high95,"97.5th percentile over paired bootstrap draws, linear interpolation.",decimal,nats,Required,0.04422380048257225
+calibration.csv,train_n,"Number of training proteins. The 1,536 set adds 512 to the 1,024 core and uses more updates per epoch.",integer,proteins,Required,1024
+calibration.csv,seed,Three fixed training seeds. mean denotes the arithmetic mean of the three errors after calibration is calculated.,text,identifier,Required,20261023
+calibration.csv,aggregation,pooled sums the bin totals across proteins before the absolute gap. protein averages errors computed separately per protein.,text,category,Required,pooled
+calibration.csv,native,"ECE for native inputs, in [0,1].",decimal,probability,Required,0.004698863403719736
+calibration.csv,constant,"ECE for constant inputs, in [0,1].",decimal,probability,Required,0.0009917215980676248
+calibration.csv,difference,"Constant ECE minus native ECE. Positive favours native, negative favours constant.",decimal,probability,Required,-0.0037071418056521107
+strata.csv,train_n,"Number of training proteins. The 1,536 set adds 512 to the 1,024 core and uses more updates per epoch.",integer,proteins,Required,1024
+strata.csv,subgroup,"new or history as in samples.csv, or resolution in angstroms in (0,2.5] or (2.5,3.0].",text,category,Required,new
+strata.csv,chains,Number of holdout chains in this group.,integer,chains,Required,16
+strata.csv,E20,Mean constant minus native NLL at epoch 20.,decimal,nats,Blank for zero chains.,0.12907280193434825
+strata.csv,E40,Mean constant minus native NLL at epoch 40.,decimal,nats,Blank for zero chains.,0.0982576459646225
+strata.csv,D,Mean paired change E40 minus E20.,decimal,nats,Blank for zero chains.,-0.03081515596972574
+FILES.csv,path,File path relative to this package root. Paths use forward slashes.,text,metadata,Required,samples.csv
+FILES.csv,description,Meaning of the field or purpose of the listed file.,text,metadata,Required,Evaluation membership and pair eligibility. The 812 chains have different resampling groups in FHS and the holdout.
+FILES.csv,manuscript,Location in the manuscript or supplement. S numbers inside table references identify supplementary tables.,text,metadata,Required,"Table 1, S2–S5, S9, S13"
+FILES.csv,grain,"What one row represents, or type of non-tabular file.",text,metadata,Required,One evaluated chain
+FILES.csv,key,"Column names that together uniquely identify a row, separated by spaces.",text,metadata,"Not applicable is used for documentation, inventories and code.",sample_id
+FILES.csv,records,Number of data rows excluding the header.,integer,rows,"Blank for documentation, inventories and code.",812
+FIELDS.csv,path,File path relative to this package root. Paths use forward slashes.,text,metadata,Required,samples.csv
+FIELDS.csv,field,Exact CSV header for the current file.,text,metadata,Required,dataset
+FIELDS.csv,description,Meaning of the field or purpose of the listed file.,text,metadata,Required,"FHS is the historical FHS-512 set. Holdout is the separate 300-chain evaluation, never the historical recent-PDB set."
+FIELDS.csv,type,Storage or interpretation type. Read identifiers as strings.,text,metadata,Required,text
+FIELDS.csv,unit,"Physical unit, counting unit or label type.",text,metadata,Required,category
+FIELDS.csv,missing,"How to read blanks, dashes or unreported values.",text,metadata,Required,Required
+FIELDS.csv,example,One example cell shown for interpretation.,text,metadata,Required,FHS

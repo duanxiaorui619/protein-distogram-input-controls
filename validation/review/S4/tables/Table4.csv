@@ -1,0 +1,8 @@
+﻿row,Report,Risk if omitted,Example from this study
+1,Information retained by each input,A sequence comparison may be interpreted as an isolated test of residue order.,The constant input preserves length and position. Shuffling preserves composition.
+2,Training data and update counts,More examples can also mean more parameter updates.,"At 20 epochs, the two training sizes gave 5,120 and 7,680 updates."
+3,Endpoints and selection rules,A single checkpoint can hide a change in relative performance.,"The advantage declined on both test sets, but remained positive on the holdout."
+4,Distance bins and pair eligibility,Scores can change with the target grid or which pairs contribute.,Both endpoints used the same 90 bins and the same eligible positions.
+5,Weighting and sampling units,Correlated records may be counted as independent observations.,The 512 historical proteins belonged to 223 clusters. The three seeds were paired within each protein.
+6,Selection and reuse of test data,Repeated inspection can affect later analysis choices.,FHS informed the question. The independent comparison was specified before scoring.
+7,Calibration and downstream outcomes,A lower average error may be mistaken for a gain in structure accuracy.,The contact calibration ranking changed with aggregation. Structural outcomes varied across decoders.

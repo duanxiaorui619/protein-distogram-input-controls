@@ -1,0 +1,5 @@
+﻿row,Control,Parameters,Native NLL,Difference [95% cluster CI]
+1,Matched without residual pair blocks,"202,760",3.5908,"+0.0061 [−0.0011, +0.0133]"
+2,Small no-block model,"94,869",3.6115,"+0.0268 [+0.0146, +0.0403]"
+3,Without added separation embedding,"196,700",3.5909,"+0.0062 [−0.0010, +0.0140]"
+4,Without auxiliary contact loss,"203,387",3.5860,"+0.0013 [−0.0045, +0.0068]"

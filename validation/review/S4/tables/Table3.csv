@@ -1,0 +1,7 @@
+﻿row,Test set,Training n,Aggregation,Native,Constant,Difference,Lower error
+1,FHS-512,"1,024",Pooled,0.003446,0.001749,−0.001697,Constant
+2,FHS-512,"1,024",Per protein,0.009574,0.012385,+0.002810,Native
+3,Holdout,"1,024",Pooled,0.002734,0.001085,−0.001649,Constant
+4,Holdout,"1,024",Per protein,0.009581,0.013244,+0.003663,Native
+5,Holdout,"1,536",Pooled,0.002685,0.001125,−0.001560,Constant
+6,Holdout,"1,536",Per protein,0.009262,0.013235,+0.003973,Native

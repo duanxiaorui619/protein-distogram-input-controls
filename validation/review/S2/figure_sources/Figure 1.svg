@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="552.000pt" height="758.000pt" viewBox="0 0 552.000 758.000">
+<rect x="0" y="0" width="552.000" height="758.000" fill="#FFFFFF"/>
+<text xml:space="preserve" x="8.000" y="18.000" font-family="Arial, Helvetica, sans-serif" font-size="12.000" fill="#1A1A1A" font-weight="bold">A  Common architecture; models trained independently</text>
+<rect x="8.000" y="34.000" width="166.000" height="92.000" fill="#EDF7FC" stroke="#0072B2" stroke-width="0.800"/>
+<text xml:space="preserve" x="16.000" y="52.000" font-family="Arial, Helvetica, sans-serif" font-size="11.000" fill="#1A1A1A" font-weight="bold">Input representation</text>
+<text xml:space="preserve" x="16.000" y="70.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Token contribution +</text>
+<text xml:space="preserve" x="16.000" y="84.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">chain-start embedding +</text>
+<text xml:space="preserve" x="16.000" y="98.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">sinusoidal position; L × 64</text>
+<rect x="193.000" y="34.000" width="175.000" height="92.000" fill="#EDF7FC" stroke="#0072B2" stroke-width="0.800"/>
+<text xml:space="preserve" x="201.000" y="52.000" font-family="Arial, Helvetica, sans-serif" font-size="11.000" fill="#1A1A1A" font-weight="bold">Transformer encoder ×2</text>
+<text xml:space="preserve" x="201.000" y="70.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Width 64; four heads</text>
+<text xml:space="preserve" x="201.000" y="84.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">FFN: 64 → 128 → 64; GELU</text>
+<text xml:space="preserve" x="201.000" y="98.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Pre-LayerNorm; padding mask</text>
+<rect x="387.000" y="34.000" width="157.000" height="92.000" fill="#EDF7FC" stroke="#0072B2" stroke-width="0.800"/>
+<text xml:space="preserve" x="395.000" y="52.000" font-family="Arial, Helvetica, sans-serif" font-size="11.000" fill="#1A1A1A" font-weight="bold">Residue states</text>
+<text xml:space="preserve" x="395.000" y="70.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Final LayerNorm</text>
+<text xml:space="preserve" x="395.000" y="84.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">H = (h_1, ..., h_L)</text>
+<text xml:space="preserve" x="395.000" y="98.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">L × 64</text>
+<line x1="174.000" y1="80.000" x2="193.000" y2="80.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<polygon points="193.000,80.000 189.490,81.918 189.490,78.082" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.600" stroke-linejoin="round"/>
+<line x1="368.000" y1="80.000" x2="387.000" y2="80.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<polygon points="387.000,80.000 383.490,81.918 383.490,78.082" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.600" stroke-linejoin="round"/>
+<line x1="466.000" y1="126.000" x2="466.000" y2="140.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<line x1="466.000" y1="140.000" x2="276.000" y2="140.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<line x1="276.000" y1="140.000" x2="276.000" y2="150.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<polygon points="276.000,150.000 274.082,146.490 277.918,146.490" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.600" stroke-linejoin="round"/>
+<rect x="8.000" y="150.000" width="536.000" height="78.000" fill="#EDF7FC" stroke="#0072B2" stroke-width="0.800"/>
+<text xml:space="preserve" x="16.000" y="168.000" font-family="Arial, Helvetica, sans-serif" font-size="11.000" fill="#1A1A1A" font-weight="bold">Pair features f_ij: 209 dimensions</text>
+<text xml:space="preserve" x="16.000" y="186.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">h_i + h_j (64)  |  abs(h_i − h_j) (64)  |  h_i × h_j elementwise (64)</text>
+<text xml:space="preserve" x="16.000" y="200.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Clipped separation embedding (16) + same-chain indicator (1)</text>
+<line x1="276.000" y1="228.000" x2="276.000" y2="242.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<line x1="276.000" y1="242.000" x2="105.000" y2="242.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<line x1="105.000" y1="242.000" x2="105.000" y2="254.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<polygon points="105.000,254.000 103.082,250.490 106.918,250.490" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.600" stroke-linejoin="round"/>
+<line x1="276.000" y1="242.000" x2="386.000" y2="242.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<line x1="386.000" y1="242.000" x2="386.000" y2="254.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<polygon points="386.000,254.000 384.082,250.490 387.918,250.490" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.600" stroke-linejoin="round"/>
+<rect x="8.000" y="254.000" width="199.000" height="138.000" fill="#EDF7FC" stroke="#0072B2" stroke-width="0.800"/>
+<text xml:space="preserve" x="16.000" y="272.000" font-family="Arial, Helvetica, sans-serif" font-size="11.000" fill="#1A1A1A" font-weight="bold">Base: 88,362 parameters</text>
+<text xml:space="preserve" x="16.000" y="290.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Pair MLP: 209 → 64 → 90</text>
+<text xml:space="preserve" x="16.000" y="304.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">GELU between linear layers</text>
+<text xml:space="preserve" x="16.000" y="318.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">90 distance logits per pair</text>
+<text xml:space="preserve" x="16.000" y="332.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Distance loss only</text>
+<rect x="227.000" y="254.000" width="317.000" height="138.000" fill="#EDF7FC" stroke="#0072B2" stroke-width="0.800"/>
+<text xml:space="preserve" x="235.000" y="272.000" font-family="Arial, Helvetica, sans-serif" font-size="11.000" fill="#1A1A1A" font-weight="bold">Pair-track: 203,597 parameters</text>
+<text xml:space="preserve" x="235.000" y="290.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Added separation embedding: 33 × 209</text>
+<text xml:space="preserve" x="235.000" y="304.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Two blocks: f ← f + MLP(LayerNorm(f))</text>
+<text xml:space="preserve" x="235.000" y="318.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">MLP: 209 → 128 → 209; GELU</text>
+<text xml:space="preserve" x="235.000" y="332.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Distance head: 209 → 90; aux. head: 209 → 1</text>
+<text xml:space="preserve" x="235.000" y="346.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Loss: distance loss + 0.1 × contact BCE</text>
+<line x1="105.000" y1="392.000" x2="105.000" y2="404.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<line x1="105.000" y1="404.000" x2="276.000" y2="404.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<line x1="276.000" y1="404.000" x2="276.000" y2="418.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<polygon points="276.000,418.000 274.082,414.490 277.918,414.490" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.600" stroke-linejoin="round"/>
+<line x1="386.000" y1="392.000" x2="386.000" y2="404.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<line x1="386.000" y1="404.000" x2="276.000" y2="404.000" stroke="#1A1A1A" stroke-width="0.800" stroke-linecap="butt"/>
+<polygon points="276.000,404.000 279.510,402.082 279.510,405.918" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="0.600" stroke-linejoin="round"/>
+<rect x="8.000" y="418.000" width="536.000" height="75.000" fill="#EDF7FC" stroke="#0072B2" stroke-width="0.800"/>
+<text xml:space="preserve" x="16.000" y="436.000" font-family="Arial, Helvetica, sans-serif" font-size="11.000" fill="#1A1A1A" font-weight="bold">Distance output: L × L × 90</text>
+<text xml:space="preserve" x="16.000" y="454.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Symmetrise logits: z_ij ← (z_ij + z_ji) / 2; softmax over 90 bins.</text>
+<text xml:space="preserve" x="16.000" y="468.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Score resolved same-chain pairs with i &lt; j and separation ≥ 4.</text>
+<text xml:space="preserve" x="8.000" y="515.000" font-family="Arial, Helvetica, sans-serif" font-size="12.000" fill="#1A1A1A" font-weight="bold">B  Five input variants; independently trained pair-track models</text>
+<text xml:space="preserve" x="8.000" y="534.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">All add chain-start + position; each model has its own trained weights.</text>
+<rect x="8.000" y="546.000" width="536.000" height="27.000" fill="#F5FAFF" stroke="#99A6B2" stroke-width="0.600"/>
+<text xml:space="preserve" x="15.000" y="564.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A" font-weight="bold">FullAA</text>
+<text xml:space="preserve" x="152.000" y="564.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Native tokens; embedding lookup</text>
+<rect x="8.000" y="576.000" width="536.000" height="27.000" fill="#F5FAFF" stroke="#99A6B2" stroke-width="0.600"/>
+<text xml:space="preserve" x="15.000" y="594.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A" font-weight="bold">Constant</text>
+<text xml:space="preserve" x="152.000" y="594.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">One token per valid position; embedding lookup</text>
+<rect x="8.000" y="606.000" width="536.000" height="27.000" fill="#F5FAFF" stroke="#99A6B2" stroke-width="0.600"/>
+<text xml:space="preserve" x="15.000" y="624.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A" font-weight="bold">Matched composition</text>
+<text xml:space="preserve" x="152.000" y="624.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">20-AA composition × token dictionary; broadcast over L</text>
+<rect x="8.000" y="636.000" width="536.000" height="27.000" fill="#F5FAFF" stroke="#99A6B2" stroke-width="0.600"/>
+<text xml:space="preserve" x="15.000" y="654.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A" font-weight="bold">Matched position</text>
+<text xml:space="preserve" x="152.000" y="654.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Zero token contribution; dictionary bypassed, no gradient</text>
+<rect x="8.000" y="666.000" width="536.000" height="27.000" fill="#F5FAFF" stroke="#99A6B2" stroke-width="0.600"/>
+<text xml:space="preserve" x="15.000" y="684.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A" font-weight="bold">Shuffled training</text>
+<text xml:space="preserve" x="152.000" y="684.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Re-permute each epoch; embedding lookup; native evaluation</text>
+<text xml:space="preserve" x="8.000" y="717.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Position retains the unused 21 × 64 dictionary in its nominal count.</text>
+<text xml:space="preserve" x="8.000" y="734.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#1A1A1A">Frozen perturbations alter inputs to trained fullAA predictors.</text>
+<text xml:space="preserve" x="8.000" y="751.000" font-family="Arial, Helvetica, sans-serif" font-size="10.500" fill="#0072B2">Reported contacts use the distogram marginal; the aux. head is for training.</text>
+</svg>

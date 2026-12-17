@@ -1,0 +1,9 @@
+﻿row,Component,Dimension or rule,Operation
+1,Encoder,"2 layers, 4 heads, width 64",Token and chain-start embeddings plus sinusoidal positions. Padding is masked in attention.
+2,Pair features,64 + 64 + 64 + 16 + 1 = 209,"Sum, absolute difference, product, separation embedding and same-chain indicator."
+3,Base,"88,362 parameters",A hidden layer of width 64 maps pair features to distance logits.
+4,Pair-track,"203,597 parameters",A 33 × 209 embedding for clipped separation is added to each pair.
+5,Residual blocks,"Two, each 209 → 128 → 209",Layer normalisation and a residual update within each pair. No exchange across pairs.
+6,Distance head,90 bins,Average logits over both orientations before softmax.
+7,Auxiliary contact,Cα distance <8 Å,Pair-track adds 0.1 times binary cross-entropy. Contact evaluation uses the distance marginal.
+8,Eligible positions,"Same chain, i < j, j − i ≥ 4",Both Cα positions must be resolved. Separation uses full sequence indices.

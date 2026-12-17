@@ -1,0 +1,12 @@
+﻿row,Metric,Native,Constant,Δ [95% CI if available],Preferred
+1,Band-equal NLL,3.584719,3.614843,"+0.030124 [+0.016591, +0.044203]",Lower
+2,Per-protein pair NLL,3.756608,3.772675,"+0.016067 [+0.002878, +0.029788]",Lower
+3,Pooled pair NLL,3.789337,3.803418,+0.014081,Lower
+4,Contact precision,0.64855,0.52414,−0.12441,Higher
+5,Contact recall,0.09381,0.01295,−0.08086,Higher
+6,Contact F1,0.16391,0.02527,−0.13864,Higher
+7,Contact Brier score,0.02272,0.02308,+0.00036,Lower
+8,Pooled contact ECE,0.003446,0.001749,−0.001697,Lower
+9,Pooled distance ECE,0.002150,0.003517,+0.001367,Lower
+10,Per-protein contact ECE,0.009574,0.012385,"+0.002810 [+0.001590, +0.004180]",Lower
+11,Per-protein distance ECE,0.014755,0.016156,"+0.001401 [+0.000380, +0.002437]",Lower

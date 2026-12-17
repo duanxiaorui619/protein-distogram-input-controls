@@ -1,0 +1,69 @@
+﻿path,description,manuscript,grain,key,records
+tables/Table1.csv,"Data partitions, training budgets and evaluation roles. See TABLE_NOTES.md under Table 1.",Table 1,One data partition or training set,row,7
+tables/Table2.csv,"Distance losses and paired contrasts for Pair-track trained on 1,024 proteins. See TABLE_NOTES.md under Table 2.",Table 2,One set and endpoint or its change row,row,6
+tables/Table3.csv,Contact calibration error for Pair-track at epoch 20 by aggregation rule. See TABLE_NOTES.md under Table 3.,Table 3,"One set, training size and aggregation rule",row,6
+tables/Table4.csv,Reporting recommendations for comparisons of sequence inputs. See TABLE_NOTES.md under Table 4.,Table 4,One reporting recommendation,row,7
+tables/TableS1A.csv,Base at fixed epochs. See TABLE_NOTES.md under Table S1.,Table S1A,"One model, input or training budget comparison",row,8
+tables/TableS1B.csv,Pair-track at fixed epochs. See TABLE_NOTES.md under Table S1.,Table S1B,"One model, input or training budget comparison",row,8
+tables/TableS1C.csv,"Development-selected checkpoints for 128 proteins versus fixed checkpoints for 1,024. See TABLE_NOTES.md under Table S1.",Table S1C,"One model, input or training budget comparison",row,6
+tables/TableS1D.csv,Fixed endpoints with equal update counts. See TABLE_NOTES.md under Table S1.,Table S1D,"One model, input or training budget comparison",row,6
+tables/TableS1E.csv,"Change in Δ from 128 to 1,024 training proteins at epoch 20. See TABLE_NOTES.md under Table S1.",Table S1E,"One model, input or training budget comparison",row,2
+tables/TableS2A.csv,Selection by release period and resolution. See TABLE_NOTES.md under Table S2.,Table S2A,One screening stage or release/resolution stratum,row,5
+tables/TableS2B.csv,Exclusions and retained observations. See TABLE_NOTES.md under Table S2.,Table S2B,One screening stage or release/resolution stratum,row,8
+tables/TableS2C.csv,Descriptive contrasts by release period and resolution (nats). See TABLE_NOTES.md under Table S2.,Table S2C,One screening stage or release/resolution stratum,row,8
+tables/TableS3A.csv,"FHS-512, 512 proteins in 223 clusters. See TABLE_NOTES.md under Table S3.",Table S3A,One seed or mean for a specified dataset,row,4
+tables/TableS3B.csv,"Independent holdout, 300 chains in 300 clusters. See TABLE_NOTES.md under Table S3.",Table S3B,One seed or mean for a specified dataset,row,4
+tables/TableS4A.csv,Negative log-likelihood by training seed (nats). See TABLE_NOTES.md under Table S4.,Table S4A,"One seed, mean or reported estimand",row,4
+tables/TableS4B.csv,"Expanded training on 1,536 proteins. See TABLE_NOTES.md under Table S4.",Table S4B,"One seed, mean or reported estimand",row,4
+tables/TableS4C.csv,Paired estimates and 95% cluster intervals (nats). See TABLE_NOTES.md under Table S4.,Table S4C,"One seed, mean or reported estimand",row,4
+tables/TableS5A.csv,Negative log-likelihood by training seed (nats). See TABLE_NOTES.md under Table S5.,Table S5A,"One seed, mean or reported estimand",row,4
+tables/TableS5B.csv,Paired contrasts on FHS-512. See TABLE_NOTES.md under Table S5.,Table S5B,"One seed, mean or reported estimand",row,4
+tables/TableS5C.csv,Paired estimates and 95% cluster intervals (nats). See TABLE_NOTES.md under Table S5.,Table S5C,"One seed, mean or reported estimand",row,3
+tables/TableS6A.csv,Input comparisons against native training. See TABLE_NOTES.md under Table S6.,Table S6A,One input control or named contrast,row,7
+tables/TableS6B.csv,Matched controls with two sampling units (bootstrap seed 20261030). See TABLE_NOTES.md under Table S6.,Table S6B,One input control or named contrast,row,4
+tables/TableS6C.csv,Shuffled training evaluated on native sequences. See TABLE_NOTES.md under Table S6.,Table S6C,One input control or named contrast,row,1
+tables/TableS7A.csv,Historical perturbations with cluster resampling (seed 20261030). See TABLE_NOTES.md under Table S7.,Table S7A,"One perturbation, separation band or seed",row,3
+tables/TableS7B.csv,Full shuffle by sequence separation (seed 20261030). See TABLE_NOTES.md under Table S7.,Table S7B,"One perturbation, separation band or seed",row,3
+tables/TableS7C.csv,Alternative sampling units (seed 20261103). See TABLE_NOTES.md under Table S7.,Table S7C,"One perturbation, separation band or seed",row,3
+tables/TableS7D.csv,Whole-sequence shuffle by recorded training seed. See TABLE_NOTES.md under Table S7.,Table S7D,"One perturbation, separation band or seed",row,3
+tables/TableS8A.csv,Earlier archived losses and paired intervals (nats). See TABLE_NOTES.md under Table S8.,Table S8A,"One evaluation, saved pass or separation band",row,5
+tables/TableS8B.csv,"Historical recent-PDB, Pair-track at 1,024 training proteins. See TABLE_NOTES.md under Table S8.",Table S8B,"One evaluation, saved pass or separation band",row,3
+tables/TableS8C.csv,Pair-track on historical recent-PDB by separation. See TABLE_NOTES.md under Table S8.,Table S8C,"One evaluation, saved pass or separation band",row,3
+tables/TableS9A.csv,Training targets and the common 18-bin grid. See TABLE_NOTES.md under Table S9.,Table S9A,"One grid, metric, contact count or calibration estimate",row,6
+tables/TableS9B.csv,Historical metrics at epoch 20. See TABLE_NOTES.md under Table S9.,Table S9B,"One grid, metric, contact count or calibration estimate",row,11
+tables/TableS9C.csv,FHS-512 contact counts at probability ≥0.5. See TABLE_NOTES.md under Table S9.,Table S9C,"One grid, metric, contact count or calibration estimate",row,8
+tables/TableS9D.csv,"Holdout contact ECE at epoch 20, trained on 1,024 proteins. See TABLE_NOTES.md under Table S9.",Table S9D,"One grid, metric, contact count or calibration estimate",row,8
+tables/TableS9E.csv,"Holdout contact ECE at epoch 20, trained on 1,536 proteins. See TABLE_NOTES.md under Table S9.",Table S9E,"One grid, metric, contact count or calibration estimate",row,8
+tables/TableS10A.csv,Architecture and scoring paths. See TABLE_NOTES.md under Table S10.,Table S10A,"One component, set of bin edges or comparator",row,8
+tables/TableS10B.csv,Finite boundaries for the 90 distance bins. See TABLE_NOTES.md under Table S10.,Table S10B,"One component, set of bin edges or comparator",row,4
+tables/TableS10C.csv,Ablations relative to Pair-track. See TABLE_NOTES.md under Table S10.,Table S10C,"One component, set of bin edges or comparator",row,4
+tables/TableS10D.csv,Ablation interval versions (95%). See TABLE_NOTES.md under Table S10.,Table S10D,"One component, set of bin edges or comparator",row,4
+tables/TableS10E.csv,Empirical priors using training labels only. See TABLE_NOTES.md under Table S10.,Table S10E,"One component, set of bin edges or comparator",row,2
+tables/TableS10F.csv,Frozen ESM-2 encoder with a trained prediction head on FHS-512. See TABLE_NOTES.md under Table S10.,Table S10F,"One component, set of bin edges or comparator",row,1
+tables/TableS11A.csv,Historical reconstruction on FHS-512. See TABLE_NOTES.md under Table S11.,Table S11A,One decoder comparison or diagnostic quantity,row,2
+tables/TableS11B.csv,Between-run variation in reconstruction differences (Å). See TABLE_NOTES.md under Table S11.,Table S11B,One decoder comparison or diagnostic quantity,row,2
+tables/TableS11C.csv,"Artificial edit gains, allowing mirror superposition. See TABLE_NOTES.md under Table S11.",Table S11C,One decoder comparison or diagnostic quantity,row,2
+tables/TableS11D.csv,Pair-track diagnostic details. See TABLE_NOTES.md under Table S11.,Table S11D,One decoder comparison or diagnostic quantity,row,10
+tables/TableS12A.csv,Sampling rules for endpoint and historical comparisons. See TABLE_NOTES.md under Table S12.,Table S12A,One sampling rule or versioned comparison,row,8
+tables/TableS12B.csv,Historical epoch-20 estimates cited in the text and earlier alternatives (nats). See TABLE_NOTES.md under Table S12.,Table S12B,One sampling rule or versioned comparison,row,6
+tables/TableS13A.csv,What could be checked. See TABLE_NOTES.md under Table S13.,Table S13A,"One verification item, stability check or filter",row,8
+tables/TableS13B.csv,Later development checks and their scope. See TABLE_NOTES.md under Table S13.,Table S13B,"One verification item, stability check or filter",row,5
+tables/TableS13C.csv,Historical optimisation stability before the index repair. See TABLE_NOTES.md under Table S13.,Table S13C,"One verification item, stability check or filter",row,4
+tables/TableS13D.csv,Historical matching filters on the frozen development material. See TABLE_NOTES.md under Table S13.,Table S13D,"One verification item, stability check or filter",row,8
+figures/Figure2.csv,Paired input contrasts with cluster bootstrap limits. Source data are also recoverable from S3.,"Figure 2, Table 2",One set × endpoint or change,set endpoint,6
+figures/Figure3_AB.csv,Full cumulative distributions. The zoom keeps the original denominator. Join sample_id to S3 samples.csv.,Figure 3A–B,"One protein, averaging three paired seeds",set row,812
+figures/Figure3_C.csv,Seed-level changes on the same two sets as panels A and B.,Figure 3C,One set × fixed seed,set seed,6
+figures/FigureS2.csv,Historical observations in the full and enlarged views. Old Figure2_data.csv without the erroneous figure tag.,Figure S2,One contrast family × protein,family sample_id,1324
+figures/FigureS3_points.csv,Recorded seed estimates for P1/P2 and inferred passes for P3.,Figure S3,One family × run or saved pass,family seed,9
+figures/FigureS3_intervals.csv,Full-precision means and limits for the three historical contrasts. Source S2 PRIMARY_RESULTS.csv.,"Figures S2 and S3, Table S12",One historical contrast,family,3
+figures/FigureS4.csv,"Historical lookup dependencies transcribed from the archived supplement, original Figure S1.","Figure S4, Note C",Named protein or group of 43 identical patterns,protein,6
+figures/FigureS5.csv,Matching counts transcribed from original Figure S2 and its caption.,"Figure S5, Table S13D",One alternative tolerance on the same 48 proteins,eta,4
+figures/FigureS6.csv,Counts transcribed from original Figure S3 numeric labels. The underlying cell inventories were unavailable.,"Figure S6, Note C",One representative in each of eight calibration clusters,protein,8
+figures/FigureS7.csv,"Historical optimisation diagnostics. Preserve all rows even if method, label, step count and protein repeat.","Figure S7, Note C",One task component in original file order,row,2016
+plot_main.py,Rebuilds three main figures in PDF and SVG in rendered/. Run after verifying the inputs.,Figures 1–3,Python source,Not applicable,
+plot_supplement.py,Rebuilds seven supplementary figures in PDF and SVG in rendered/. Run after verifying the inputs.,Figures S1–S7,Python source,Not applicable,
+verify.py,"Checks table and figure input inventories, distributions and key figures without building graphics.",All,Python source,Not applicable,
+README.md,"Start here for setup, example and reconstruction boundaries.",All,One document,Not applicable,
+TABLE_NOTES.md,"Per-table definitions, links, exceptions, source notes and sampling rules.",All,One document,Not applicable,
+FILES.csv,"Inventory with one path per file, a topic, a manuscript destination, the unit of a row, a joint key and data row count. Empty counts denote documentation or code.",All,One document,Not applicable,
+FIELDS.csv,"Column name, meaning, type, unit, missing-value handling and a cell example for each scientific CSV.",All,One document,Not applicable,
