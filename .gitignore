@@ -19,3 +19,7 @@ Thumbs.db
 .dsh-office-*/
 **/predictions/
 **/data_bundle/
+
+# Regenerated output only
+/validation/review/S4/rendered/
+/reproduction/output/

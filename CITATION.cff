@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the exact commit used. The earlier v1.0.1 archive (10.5281/zenodo.24051170) predates the validation study."
+message: "Cite the exact checkout and the study snapshot eb759dee4171836e01f26221dc83a9f1af741285. Zenodo 10.5281/zenodo.24051170 covers earlier materials only."
 title: "Data and code for How Training Endpoints and the Aggregation of Calibration Errors Affect Protein Distogram Evaluation"
 type: software
 authors:
@@ -8,7 +8,9 @@ authors:
     orcid: "https://orcid.org/0009-0002-4968-3546"
     affiliation: "College of Chemistry, Beijing Normal University, Beijing, China"
 repository-code: "https://github.com/duanxiaorui619/protein-distogram-input-controls"
-license: MIT
+license:
+  - MIT
+  - CC-BY-4.0
 keywords:
   - protein distance prediction
   - distogram

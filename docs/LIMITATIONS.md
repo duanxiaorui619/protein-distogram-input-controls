@@ -1,3 +1,5 @@
+> **Historical material (v1.0.1).** This document uses the earlier analysis, file layout and numbering. For the current paper use the [validation guide](../validation/README.md).
+
 # Limitations and reproduction boundaries
 
 This archive supports the saved-scalar analyses reported in the paper. It does not claim full historical reproducibility. The following boundaries are part of the scientific record.

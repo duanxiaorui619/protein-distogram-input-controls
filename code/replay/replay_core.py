@@ -11,7 +11,7 @@ def rows(p):
         return list(csv.DictReader(f))
 
 def effects(root):
-    d = root / '04_data' / 'scalars'
+    d = root / 'data' / 'scalars'
     out = {}
     x = {}
     for r in rows(d / 'P2_PER_PROTEIN_AUDIT.csv'):

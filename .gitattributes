@@ -1,0 +1,5 @@
+# Checksum inventories address the exact bytes stored in Git.
+data/** -text
+models/** -text
+results/** -text
+figures/figure_data/** -text

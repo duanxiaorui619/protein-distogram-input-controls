@@ -1,3 +1,5 @@
+> **Historical material (v1.0.1).** This document uses the earlier analysis, file layout and numbering. For the current paper use the [validation guide](../validation/README.md).
+
 # Figure titles and legends (for PeerJ submission system)
 
 PeerJ requires a title for every figure; the legend is optional but recommended. Paste the text below into the corresponding fields in the submission system, or keep it as the figure captions if the system asks for a single legend field.

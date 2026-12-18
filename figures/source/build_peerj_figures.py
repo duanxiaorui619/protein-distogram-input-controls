@@ -1,22 +1,9 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
+"""Historical figures only. Run from the checkout with NumPy, pandas, PyMuPDF,
+Pillow and Arial. Set FIGURE_FONT_DIR to the directory containing Arial TTF files.
+Current paper figures are in validation/review/S4.
 """
-PeerJ upload packaging for Figure 1 and Figure 2 (derived from build_figures.py).
-
-Data (read-only, never modified):
-  .../02_submission/figure_data/Figure1_data.csv   columns: figure, family, sample_id, mean_difference
-  .../02_submission/figure_data/Figure2_data.csv   columns: figure, family, seed, mean_difference
-
-Rendering stack: PyMuPDF (bundled in the host Python 3.14 install) is used as the
-single geometry engine; one scene is emitted as
-  * vector PDF (Arial embedded),
-  * 300-dpi PNG rasterised from that PDF,
-  * hand-written SVG with live <text> elements (same coordinates).
-
-Run with:
-  C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python314\\python.exe build_figures.py
-"""
-
 import math
 import os
 import json
@@ -28,21 +15,17 @@ import pymupdf
 # --------------------------------------------------------------------------- #
 # paths
 # --------------------------------------------------------------------------- #
-ROOT = r"D:\protein_recovery_work"
-DATA_DIR = os.path.join(
-    ROOT, r"_annotation_task\portable\PROTEIN_PAPER_PORTABLE\02_submission\figure_data"
-)
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA_DIR = os.path.join(ROOT, "figures", "figure_data")
 LETTER_W, LETTER_H = 612.0, 792.0          # US Letter in PostScript points
 MIN_MARGIN_PT = 70.87                       # 2.5 cm
 PNG_WIDTH_PX = 3000
-OUT_DIR = os.path.join(ROOT, r"submission_staging\peerj_upload\figures")
-REPO_SOURCE = os.path.join(
-    ROOT, r"submission_staging\github_repo\protein-distogram-input-controls\figures\source"
-)
+OUT_DIR = os.path.join(ROOT, "reproduction", "output", "historical_figures")
+REPO_SOURCE = OUT_DIR
 FIG1_CSV = os.path.join(DATA_DIR, "Figure1_data.csv")
 FIG2_CSV = os.path.join(DATA_DIR, "Figure2_data.csv")
 
-FONT_DIR = r"C:\Windows\Fonts"
+FONT_DIR = os.environ.get("FIGURE_FONT_DIR", os.path.join(os.environ.get("WINDIR", "Windows"), "Fonts"))
 FONT_FILES = {
     "reg": "arial.ttf",
     "bold": "arialbd.ttf",

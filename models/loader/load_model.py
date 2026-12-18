@@ -1,6 +1,6 @@
 """Strict role-specific loader for the 18 frozen checkpoints (A1P).
 Usage:
-  python load_model.py --role pairtrack_fullAA --seed 20261023 --fasta example.fa
+  python models/loader/load_model.py --role pairtrack_fullAA --seed 20261023 --fasta models/examples/example.fa
 Model input: complete amino-acid sequence, chain boundaries, attention mask; labels/coordinates never enter.
 """
 import argparse, json, math
@@ -17,7 +17,7 @@ ALPHABET = 'ARNDCQEGHILKMFPSTWYV'
 def load(role, seed, root):
     spec = importlib.util.spec_from_file_location('arch', str(Path(root)/'source'/'model.py'))
     M = importlib.util.module_from_spec(spec); spec.loader.exec_module(M)
-    ck = torch.load(Path(root)/'models'/'checkpoints'/('%s_seed%d.pt'%(role,seed)), map_location='cpu', weights_only=True)
+    ck = torch.load(Path(root)/'checkpoints'/('%s_seed%d.pt'%(role,seed)), map_location='cpu', weights_only=True)
     sd = ck['model'] if isinstance(ck, dict) and 'model' in ck else ck
     if role.startswith('capacity'):
         net = M.CapModel(input_mode='comp' if role=='capacity_comp' else 'pos')

@@ -1,11 +1,13 @@
-# Data dictionary
+# Historical data dictionary (v1.0.1)
+
+For the current paper see [the validation guide](../validation/README.md). Table and figure numbers below refer to the historical analysis.
 
 
-## Conventions used throughout this repository
+## Conventions in the historical files
 
 | Convention | Meaning |
 |---|---|
-| File encoding | All CSV files are **UTF-8 with BOM** (`utf-8-sig`). Read with `encoding="utf-8-sig"` (Python) or equivalent; otherwise the first column name carries a `\ufeff` prefix. |
+| File encoding | CSV files use UTF-8 with or without a BOM (`utf-8-sig`). Read with `encoding="utf-8-sig"` (Python) or equivalent; otherwise the first column name carries a `\ufeff` prefix. |
 | `sample_id` | Protein chain identifier: `PDB__<PDB_entry>__ch<chain>__<12-hex sequence hash>`; e.g. `PDB__10CX__chA__14a631e66be5`. |
 | `cluster_id` | Sequence-cluster identifier `CLUSTER_<20-hex>` from the 30% identity / 80% bidirectional-coverage MMseqs2 clustering of the historical corpus. FHS-512 has 223 clusters; recent-PDB-300 has **no** saved cluster identity. |
 | `family` | One of `P1_FHS_fullAA_constant`, `P2_FHS_whole_shuffle`, `P3_recentPDB300_fullAA_constant`. **Sign conventions:** P1/P3 = `NLL_constant − NLL_fullAA` (positive favours fullAA input); P2 = `R = NLL_shuffled − NLL_original` (positive means the rearrangement is worse for the frozen predictor). |
@@ -257,22 +259,13 @@
 
 ## 6. Items intentionally NOT in this repository
 
-- The five ~20 GB prediction volumes (`DATA_BUNDLE_0001–0005.zip`): documented by `data/external_volumes/EXTERNAL_DATA_VOLUMES.csv` + member indexes only; to be deposited separately (Zenodo/figshare DOI).
+- The five ~20 GB prediction volumes (`DATA_BUNDLE_0001–0005.zip`): documented by `data/external_volumes/EXTERNAL_DATA_VOLUMES.csv` + member indexes only. These volumes are unnecessary for the current validation checks.
 - The 17 MB example output `example_output_pairtrack_fullAA_20261023.npz`: excluded from this repository (size/policy); L2 saved-example fidelity evidence is described in `reproduction/records/` and `docs/` only.
 - `05_models/core12/` duplicate weights, old pre-revision `01_paper` documents, and internal audit state files: excluded by design (internal archive).
 - Full per-seed ablation rows, raw probability arrays, and the full pair-probability volumes: not recovered in the deliverable (**UNKNOWN** availability; see manuscript limitations and Supplementary S15).
 
 ---
 
-*Draft coverage: 25 CSVs = 13 (reference) + 3 (scalars) + 8 (manifests) + 1 (calibration). All required tables from the task (P1/P2/P3 PER_PROTEIN + BOOTSTRAP, PRIMARY_RESULTS, CI_PROVENANCE, SEED_VARIATION, P2_PER_PROTEIN_AUDIT, S2_CORRECTED, EXTERNAL_PDB_PER_SEED, CALIBRATION_RESULTS, FHS512_MANIFEST) are covered. Remaining UNKNOWNs: `S2_CORRECTED_PER_PROTEIN.tv` semantics, `external_pdb_manifest.chain_CA_counts` format, `CI_PROVENANCE.execution_code` environment, per-seed reliability histograms.*
+This dictionary covers 25 historical CSV files. Some historical fields remain undocumented, including the precise definition of the archived tv field. Paths in old provenance columns are literal records of the original environment. No such path is required for the replay described in [REPRODUCE.md](REPRODUCE.md).
 
----
-
-## Repository citation and DOI
-
-When the Zenodo archive is created, add the DOI here and in CITATION.cff:
-
-- Repository: https://github.com/REPLACE-WITH-ACCOUNT/protein-distogram-input-controls
-- Archive DOI: 10.5281/zenodo.XXXXXXX (to be filled after the release)
-
-All files are UTF-8 (CSV files use a BOM); read them with encoding=utf-8-sig in Python.
+[Repository](https://github.com/duanxiaorui619/protein-distogram-input-controls) · [Historical archive](https://doi.org/10.5281/zenodo.24051170)

@@ -1,3 +1,5 @@
+> **Historical material (v1.0.1).** This document uses the earlier analysis, file layout and numbering. For the current paper use the [validation guide](../validation/README.md).
+
 # Supplementary methods and evidence
 
 ## Scope and version

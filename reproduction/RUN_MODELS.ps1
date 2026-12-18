@@ -1,4 +1,5 @@
-# MINT portable entry point. Run from any directory.
+# Historical workflow only. For the current paper run validation/reproduce.py.
 $ErrorActionPreference = "Stop"
-& python "$PSScriptRoot/03_code/run_models.py" --root "$PSScriptRoot"
+$repoRoot = Split-Path -Parent $PSScriptRoot
+& python -B -X utf8 (Join-Path $repoRoot "code/replay/run_models.py") --root $repoRoot @args
 exit $LASTEXITCODE

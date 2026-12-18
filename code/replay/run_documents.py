@@ -1,21 +1,23 @@
-"""RUN_DOCUMENTS entry: document checks/regeneration. Renderer is NOT bundled in this partial package."""
-import argparse, hashlib, json, shutil, sys
+"""Inventory the historical Markdown sources delivered in the public repository."""
+import argparse
+import hashlib
+import json
 from pathlib import Path
 
-def sha(p):
-    h=hashlib.sha256()
-    with open(p,'rb') as f:
-        for b in iter(lambda: f.read(1<<20), b''): h.update(b)
-    return h.hexdigest()
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--root', default=str(Path(__file__).resolve().parent.parent))
-    a=ap.parse_args(); root=Path(a.root).resolve()
-    docs=sorted((root/'01_paper').glob('*.pdf'))+sorted((root/'01_paper').glob('*.docx'))
-    res=dict(documents=[dict(path=str(p.relative_to(root)),bytes=p.stat().st_size,sha256=sha(p)) for p in docs],
-             renderer_bundled=False, status='DOCUMENTS_PRESENT_RENDERER_NOT_BUNDLED',
-             message='PDF/DOCX files are present and byte-identified; regenerating them requires LibreOffice Kit, which is not bundled in this partial package.')
-    print(json.dumps(res,indent=2)); return 0
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[2])
+    root = parser.parse_args().root
+    docs = {}
+    for name in ('MAIN_MANUSCRIPT_SOURCE.md', 'SUPPLEMENT_INTEGRATED.md'):
+        data = (root / 'docs' / name).read_bytes()
+        if not data.strip():
+            raise ValueError('Empty historical document: ' + name)
+        docs[name] = hashlib.sha256(data).hexdigest()
+    print(json.dumps(dict(historical_markdown_sha256=docs, renderer_bundled=False,
+                          message="Inventory only. The original Word and PDF files are outside this checkout."), indent=2))
 
-if __name__=='__main__':
-    sys.exit(main())
+
+if __name__ == '__main__':
+    main()

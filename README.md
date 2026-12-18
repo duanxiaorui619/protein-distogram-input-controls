@@ -1,69 +1,37 @@
 # Protein distogram input controls
 
 **How Training Endpoints and the Aggregation of Calibration Errors Affect Protein Distogram Evaluation**  
-Rui Duan, College of Chemistry, Beijing Normal University
+Rui Duan · College of Chemistry, Beijing Normal University
 
-[Start with the validation data and code](validation/README.md) for the 300-chain holdout, the expanded training set, the reanalysis of 512 historical chains and the figures and tables. All paths in that guide are relative to `validation/`. Use the commit cited in the article for an exact snapshot.
+This repository accompanies a comparison of two protein distance predictors. One receives the amino acid sequence. The other receives a repeated token and retains chain length and position. On the 300-chain holdout, the mean loss gap narrowed between epochs 20 and 40 even though **both losses increased**. The contact calibration ranking also depended on whether residue pairs were pooled across chains.
 
-## Historical analysis (v1.0.1)
+## Reproduce the current paper
 
-The remainder of this page describes the earlier study, *How evaluation choices reshape input-control contrasts in protein distograms*. Its software, figures, sample names and verification limits refer to that version. In particular, the historical recent-PDB sample and the independent holdout are different sets of 300 chains.
+[Download this branch as a ZIP](https://github.com/duanxiaorui619/protein-distogram-input-controls/archive/refs/heads/main.zip) and extract it, or clone the repository. Open a terminal in the directory containing `requirements.txt` and `validation/`. In a clean Python 3.12 environment, run
 
-[GitHub v1.0.1](https://github.com/duanxiaorui619/protein-distogram-input-controls/tree/v1.0.1) · [Zenodo v1.0.1](https://doi.org/10.5281/zenodo.24051170). The archive predates the new validation data and scripts.
-
-| Directory | Contents |
-|---|---|
-| `data/reference/` | Saved scalar results for the three analysis families P1/P2/P3: per-protein effects, 10,000-replicate bootstrap estimates, primary results, interval provenance, seed variation, pairing audit, cluster influence and the long-format result table |
-| `data/scalars/` | Per-protein audit tables for the frozen perturbation and external evaluation (P2, S2 corrected, recent-PDB per seed) |
-| `data/manifests/` | FHS-512 manifest, training-set manifests (128/256/512/1024), dev66, external274 and the 300-chain recent-PDB manifest |
-| `data/calibration/` | Calibration/ECE results table |
-| `data/r0_source/` | R0 source tables used for the dependency and capacity checks |
-| `data/external_volumes/` | SHA-256 and member indexes for the external ~20 GB prediction archives (not included) |
-| `code/` | Training, evaluation, calibration, decoder, statistics, perturbation and replay scripts used for the study |
-| `models/` | Model definition, strict loader, 24 configuration files and 18 unique frozen checkpoints (203,597 or 88,362 parameters) |
-| `results/` | Generated replay tables, replay comparison, model-check ledger and one example run record |
-| `figures/` | Figure source data and the script that produced the revised figures |
-| `docs/` | Data dictionary, reproduction guide, limitations and supplementary material source |
-| `reproduction/` | One-click replay/model/document scripts and reproduction-level declarations |
-| `audit/` | Dependency-impact table, data-volume hashes and model-check report |
-
-### Quick start (saved-result replay, no model inference)
-
-```bash
+```sh
 python -m pip install -r requirements.txt
-python code/run_all.py      # replays the saved scalar tables and reproduces the reported intervals
+python -B -X utf8 validation/reproduce.py
 ```
 
-Expected: the three family intervals match the values in `data/reference/PRIMARY_RESULTS.csv` and the manuscript (P1 [0.0165, 0.0442], P2 [0.0368, 0.0510], P3 [0.0502, 0.0809]).
+This CPU route uses the saved data. After installation it needs no network access, account, GPU or model training. It verifies checksums, replays selection from recorded search results, recomputes losses and intervals, and checks the numbers used in the main plots and tables. Look for the final **PASS** line. To include all ten figures, run the second command with `--figures`. The plots go to `validation/review/S4/rendered/`.
 
-### Model loading check (functional check only)
+| Check | Expected result | Source |
+|---|---|---|
+| Sequence advantage, Table 2 and Figure 2 | +0.07470 at epoch 20 and +0.03682 at epoch 40, in nats | [Losses and intervals](validation/review/S3/README.md) |
+| Paired change, Figures 2 and 3 | −0.03789 nats, 95% interval [−0.05884, −0.02061]. Of 300 chains, 150 declined and 150 increased. | [Per-chain plot values](validation/review/S4/figures/Figure3_AB.csv) |
+| Contact calibration, Table 3 | Lower pooled error for the control, lower mean within-chain error for native input. Two of three seeds showed this reversal. | [Calibration by seed](validation/review/S3/calibration.csv) |
+| Independent scoring from weights | 13,344 Pair-track scores and 36,000 contact-bin rows in the reference GPU environment | [Setup and numerical limits](validation/README.md#score-from-model-weights) |
 
-```bash
-python code/run_models.py   # strict-loads the 18 frozen checkpoints and runs one CPU forward each
-```
+These examples use Pair-track trained on 1,024 chains and the independent holdout. The calibration comparison uses epoch 20. The [reviewer guide](validation/README.md) also covers the 1,536-chain training set, historical controls, data dictionaries and troubleshooting. CPU inference can differ from the GPU reference even when all file checks pass.
 
-This is a functional check. The saved example output was produced on a different backend and is **not** bitwise reproduced; see `docs/LIMITATIONS.md`.
+## Which version should I use?
 
-### Data and code roles
+* **Current paper.** [validation/](validation/) contains the material for this study. Its [cited snapshot](https://github.com/duanxiaorui619/protein-distogram-input-controls/tree/eb759dee4171836e01f26221dc83a9f1af741285/validation) corresponds to commit `eb759dee4171836e01f26221dc83a9f1af741285`. The 179 files under `validation/review/` and `validation/S5/` match the contents of the two manuscript archives. This branch adds a runner and documentation around those files. The runner is absent from the cited snapshot. [Commands for that snapshot](validation/README.md#use-the-cited-snapshot-or-the-journal-archives) work without it.
+* **Earlier exploratory work.** The [v1.0.1 tag](https://github.com/duanxiaorui619/protein-distogram-input-controls/tree/v1.0.1) and [Zenodo archive](https://doi.org/10.5281/zenodo.24051170) predate this validation. The earlier recent-PDB set and the current holdout are different groups of 300 chains. The top-level `code/`, `data/`, `models/`, `figures/`, `docs/`, `results/`, `audit/` and `reproduction/` preserve the earlier analysis. Use the [historical replay guide](docs/REPRODUCE.md) for those directories. Historical paper drafts and figure numbers refer to that earlier work.
 
-- **Raw data**: public Protein Data Bank entries and the saved scalar tables in `data/`. No human or animal data were generated.
-- **Large prediction archives**: five external `DATA_BUNDLE_*.zip` archives (~18.8 GiB) are **not** in this repository. They belong to an unexecuted confirmation stage and are not required for any reported table or figure. Their SHA-256 hashes and member indexes are in `data/external_volumes/`.
-- **Historical training**: the original GPU runs are not re-run here; the frozen checkpoints and the saved results are provided so that the reported tables and figures can be replayed.
+## Citation and reuse
 
-### Reproduction levels
+Cite Rui Duan, *Data and code for How Training Endpoints and the Aggregation of Calibration Errors Affect Protein Distogram Evaluation* (2026), with the GitHub URL and the exact commit used. Record the checkout commit as well if you use the new runner. The Zenodo DOI above covers the earlier release only.
 
-- **L1 — saved-result replay and figures: PASS** (the three bootstrap families match the archived values).
-- **L2 — model loading/functional inference: functional PASS; saved-example fidelity NOT_ESTABLISHED** (backend differences).
-- **L3 — full historical training: NOT_AVAILABLE / NOT_REPRODUCED.**
-
-See `docs/LIMITATIONS.md` and `reproduction/REPRODUCTION_LEVELS.md`.
-
-### License
-
-- Code: MIT (`LICENSE`).
-- Data, tables, figures and model weights: Creative Commons Attribution 4.0 International (`LICENSE-DATA`).
-- Derived coordinates originate from public Protein Data Bank entries; attribution to the PDB and the original structure authors is requested.
-
-### Citation
-
-For the historical analysis, cite the archived release DOI above. For the validation study, cite the exact GitHub commit used.
+[MIT](LICENSE) applies to code. [CC BY 4.0](LICENSE-DATA) applies to the data, tables, figures and weights. Please credit the Protein Data Bank and the original structure authors when using derived coordinates. Chain and entry identifiers are in [chains.csv](validation/S5/data/chains.csv).

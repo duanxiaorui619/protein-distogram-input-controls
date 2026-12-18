@@ -1,11 +1,3 @@
-# Python dependencies for the saved-result replay, model checks and figure build.
-# The historical training runs used PyTorch 2.5.0+cu124 on an RTX 4060 Laptop GPU
-# (see docs/LIMITATIONS.md); this file pins only what is needed to reproduce the
-# saved-scalar analyses and the published figures.
-python>=3.11
-numpy==2.3.2
-pandas>=2.0
-scipy>=1.10
-matplotlib==3.10.6
-pymupdf>=1.24
-torch==2.5.0
+# Current validation, tested on Python 3.12.14. For optional inference see validation/README.md.
+numpy==2.3.5
+reportlab==4.4.9

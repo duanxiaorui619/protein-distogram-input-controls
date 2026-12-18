@@ -2,8 +2,11 @@ Data, tables, figures and model weights in this repository are made available
 under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
 
-Attribution: Rui Duan (2026), "How evaluation choices reshape input-control
-contrasts in protein distograms", GitHub/Zenodo archive.
+For validation/ credit Rui Duan (2026), "How Training Endpoints and the
+Aggregation of Calibration Errors Affect Protein Distogram Evaluation",
+with the GitHub commit used. For earlier materials credit Rui Duan (2026),
+"How evaluation choices reshape input-control contrasts in protein
+distograms", Zenodo v1.0.1, DOI 10.5281/zenodo.24051170.
 
 The derived coordinates originate from public Protein Data Bank entries;
 attribution to the PDB and the original structure authors is requested.
