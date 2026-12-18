@@ -9,6 +9,12 @@ This is the source set for the current numbering. For the earlier files and thei
 3. Run `python plot_main.py` and `python plot_supplement.py`. Each writes PDF and SVG files in rendered/ and replaces previous outputs of the same name there. Expect 3 main figures and 7 supplementary figures in each format. No training or network calls are made by the scripts. Use a clean working copy and run without Python optimisation flags.
 4. Arial regular and bold give the original typesetting. The scripts also look for Liberation Sans and DejaVu Sans. If necessary, point FIGURE_FONT_DIR to the folder with the two font files. Fonts are not redistributed. SVG readers may substitute fonts. Typesetting can vary with the font or library version. For exact layout comparisons prefer the PDF.
 
+## Artwork and version
+
+These scripts draw the final artwork using the same 10 input CSVs and 51 table panels as the earlier release. Use Arial for the reference layout. The indigo circles and teal diamonds distinguish the two sets in the main comparisons. The manuscript and supplement contain the formatted tables. The table CSVs preserve their contents without styling.
+
+For the optional graphical abstract, install Pillow and run `python plot_main.py --graphical-abstract` from this directory. This writes the three main figures and `rendered/Graphical_Abstract.png`. It needs the sibling `S3/scores.csv` and `S3/calibration.csv`. The ten numbered figures do not require Pillow.
+
 ## Find a result
 
 - Figure 1 and Figure S1 are input and design schematics. Their labels and illustrative segment are specified in the corresponding plot programs. The letters are schematic. No example structure is selected by the code.
